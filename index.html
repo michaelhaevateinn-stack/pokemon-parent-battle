@@ -138,17 +138,30 @@ html,body,main,button,a,[role="button"],[onclick]{touch-action:manipulation}
 .actions .btn.movebtn[data-move-type] .effect-label.effect-none,.actions .btn.movebtn[data-move-type] .move-meta{color:#405B74}
 .actions .btn.movebtn[data-move-type]:disabled{opacity:.45;box-shadow:none;cursor:not-allowed}
 .actions .btn.movebtn[data-move-type]:focus-visible{outline:2px solid #17334d;outline-offset:2px}
-</style></head><body><main><section id="homePage" class="home-screen"><div class="home-logo"><span class="pokeball-mark">◉</span><span>POCKET<br><strong>BATTLE <em>DX</em></strong></span></div><div class="home-mons" id="homeMons"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png" alt="ピカチュウ"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png" alt="リザードン"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/448.png" alt="ルカリオ"></div><div class="home-actions"><button class="btn home-primary" id="homeStart">👥 2人で対戦</button><button class="btn home-primary" id="cpuStart">🤖 CPUと対戦</button><button class="btn home-primary" id="storyStart">🏅 ストーリーモード</button><button class="btn secondary" id="adminStart">🔑 管理者モード</button><label class="home-cry-toggle"><input type="checkbox" id="homeSoundOn"> 🔊 ポケモンの鳴き声 ON/OFF</label><button class="btn secondary" id="homeSettings">⚙ 設定</button><button class="btn secondary" id="homeRecords">🏆 対戦記録</button><button class="btn secondary" id="homeChanges">📝 更新履歴</button></div><p class="home-foot">FAMILY BATTLE SYSTEM · v4.10.19</p></section><section id="storyPage" class="panel hide"><button class="btn secondary goHome">← タイトルへ</button><h2 id="storyHeading">🏅 ストーリーモード</h2><p class="muted">地方を選んでジムリーダーに挑戦！ 勝つとクリア記録が残るよ。</p><div id="storyRegions" class="story-regions"></div><div id="storyDetails" class="story-details"></div></section><section id="changesPage" class="panel hide"><button class="btn secondary goHome">← タイトルへ</button><h2>📝 更新履歴</h2><p class="muted">変更内容と未解決事項をバージョンごとに記録します。</p><div class="history-entry"><b>v4.10.19</b><p>バトル中の技パネル全体を技のタイプ別に色分け。</p></div><div class="history-entry"><b>v4.10.18</b><p>ふんどのこぶしとおはかまいりの威力変化に対応。ハカドッグとイダイトウにおはかまいりを収録。</p></div><div class="history-entry"><b>v4.10.17</b><p>オーガポンのツタこんぼうが選んだおめんに応じてタイプを変えるよう修正。ボルケニオン・レジエレキの専用技を通信失敗時も維持。アクセルブレイクとイナズマドライブは、ばつぐん時に強化。エレクトロビームを追加し、ときのほうこうの反動とダイマックスに強い3技の効果を再現。</p></div><div class="history-entry"><b>v4.10.16</b><p>ジオコントロール・サイコブレイク・ドラゴンエナジー・DDラリアットの効果を修正。ヒスイ御三家にそれぞれの専用技を追加。</p></div><div class="history-entry"><b>v4.10.15</b><p>ギラティナ・ダークライ・ラティアス・ラティオス・マギアナに看板技を追加。メガシンカ前から一致技を用意し、対戦時に両者のフォルムが混ざる不具合を修正。</p></div><div class="history-entry"><b>v4.10.14</b><p>レシラム・ゼクロムと白黒キュレムの技を更新。クロス技の連携と白黒キュレムの溜め技に対応。</p></div><div class="history-entry"><b>v4.10.13.1</b><p>おいうちに対応。相手が交代するとき、交代前の相手に威力2倍で攻撃する。</p></div><div class="history-entry"><b>v4.10.13</b><p>ヤリドヴィッヒの立ち絵を2Dイラストに更新。</p></div><div class="history-entry"><b>v4.10.12</b><p>だいきせんようにオノノリザードンを追加。専用技はようがんおの。</p></div><div class="history-entry"><b>v4.10.11</b><p>だいきせんようにヤリドヴィッヒを追加。専用技はすいじょうきばくはつ。</p></div><div class="history-entry"><b>v4.10.10</b><p>ゴサメタモンが技で相手を倒すと、すぐに元のすがたに戻るよう変更。</p></div><div class="history-entry"><b>v4.10.9</b><p>メタモルフォーゼの変身先を選ぶ画面を、スマホでも画面の手前に表示。</p></div><div class="history-entry"><b>v4.10.8</b><p>だいきせんようにゴサメタモンを追加。メタモルフォーゼで見た目と技を変えられる。</p></div><div class="history-entry"><b>v4.10.7</b><p>必中技が命中・回避ランクや霧の影響で外れないよう修正。技の説明に必中を表示。</p></div><div class="history-entry"><b>v4.10.6</b><p>トリックフラワーの必中・急所を修正。モモワロウにじゃどくのくさり、デカヌチャンにデカハンマーを収録。</p></div><div class="history-entry"><b>v4.10.5</b><p>クエスパトラの標準技にルミナコリジョンを追加。</p></div><div class="history-entry"><b>v4.10.4</b><p>ロケットずつきに対応。1ターン目にぼうぎょが上がり、次のターンに攻撃する。</p></div><div class="history-entry"><b>v4.10.3</b><p>もえつきるに対応。命中するとほのおタイプを失い、交代で元に戻る。</p></div><div class="history-entry"><b>v4.10.2</b><p>すてみタックルなどの反動を整数の割合で表示し、放置冒険と処理を統一。</p></div><div class="history-entry"><b>v4.10.1</b><p>既存の技の成功条件・追加効果・天候効果を調整。新しい技やセーブ仕様の追加はありません。</p></div><div class="history-entry"><b>v4.9.7</b><p>放置冒険と共通の技効果を導入。レベル・命中と回避・状態異常・能力変化をそろえ、げきりんとあばれるを追加。</p></div><div class="history-entry"><b>v4.9.6</b><p>どくや天候などでターン終了時に倒れた場合の交代を修正。倒れたポケモンがダイマックス解除で復活することがあった不具合も修正。</p></div><div class="history-entry"><b>v4.9.5</b><p>はなびらのまいと混乱の動きを更新。ガラル三鳥をガラルのすがたに修正。カプなどの3対2は相手2匹を表示。Lv.70の伝説ボスは追加HP2倍を廃止し、レベル補正の二重適用も修正。</p></div><div class="history-entry"><b>v4.9.4</b><p>カントーのブルー・グリーンの解放順を修正。グリーンが攻略順から漏れ、ブルーが重複して末尾に登録されていた不具合を解消。既存のクリア記録とFirebase同期は維持。</p></div><div class="history-entry"><b>v4.9.3</b><p>自動技構成でタイプ一致攻撃技を両タイプから優先採用。既存の技キャッシュも不足タイプを再評価。レシラムにドラゴン技を追加し、専用技を優先。Firebase同期・セーブデータは維持。</p></div><div class="history-entry"><b>v4.9.2</b><p>ムゲンダイナの技をダイマックスほう・ヘドロばくだん・かえんほうしゃ・ムゲンダイビームに固定。ムゲンダイビームの次ターン行動不能は実装しない。Firebase同期とセーブデータは維持。</p></div><div class="history-entry"><b>v4.9.1</b><p>ストーリーモードでリージョンフォーム指定が抜けていた問題を修正。クチナシのアローラペルシアン、ライチのアローラゴローニャ、ハプウのアローラダグトリオ、オニオンのガラルデスマス、ポプラのガラルマタドガス、メロンのガラルヒヒダルマを指定。対戦前の画像も該当フォルムへ変更。既存のFirebase同期とセーブキーは維持。</p></div><div class="history-entry"><b>v4.9.0</b><p>ジガルデのコアパニッシャーをメガシンカ時に「無に帰す光」へ確実に変更。技識別子を付与し、フェアリーへの命中・相手の能力ランク無視をダメージ計算に反映。専用技4枠と既存セーブデータは維持。</p></div><div class="history-entry"><b>v4.8.8</b><p>M次元ラッシュ版コルニとアンシャの公式立ち絵を公式配信元URLから表示するよう変更。画像読み込み失敗時は名前を表示し、別人の画像に置換しない。画像のZIP内同梱は未対応で、インターネット接続が必要。実機での画像表示は未検証。</p></div><div class="history-entry"><b>v4.8.7</b><p>パルデアの中に碧の仮面・藍の円盤、ZA（ミアレ）の中にM次元ラッシュをまとめるタブを追加。藍の円盤のスグリはチャンピオン姿のドット絵（kieran-champion.png）を優先。従来の対戦相手ID・クリア記録は維持。コルニとアンシャの公式立ち絵は画像ファイル未取得のため引き続き未収録。</p></div><div class="history-entry"><b>v4.8.6</b><p>ジム戦がないアローラ・パルデア・ヒスイ・ミアレのクリアメダルケースと獲得演出を非表示。ガラルは8巡のジム戦に対応したジムバッジケースを表示。クリア記録と対戦内容は変更なし。</p></div><div class="history-entry"><b>v4.8.4</b><p>カロス以降のバッジケース非表示を修正。カロスのジムバッジ8個、アローラ・ガラル・パルデア・ヒスイ・ミアレの独自クリアメダルを追加。勝利演出でバッジ名が未定義となる不具合も修正。従来のクリア記録は維持。</p></div><div class="history-entry"><b>v4.8.3</b><p>ミアレ編のグリーズ・マスカットについて、ポケモン公式サイトに掲載された本人のゲーム画像を直接参照するよう変更。Showdown画像未登録時の名前表示を解消する対応。外部サイトへの通信が必要で、iPhone実機での読み込みは未確認。</p></div><div class="history-entry"><b>v4.8.0</b><p>ミアレ編のトレーナー画像を日本語名・英語名・公開スプライト一覧で照合して更新。デウロ、ピュール、ムク、シロー、ジプソ、ハルジオ、ユカリ、グリを含む14人の参照先を設定。グリーズ、マスカットは公開画像一覧に該当スプライトを確認できず名前表示を継続（未解決）。誤った別人画像への置換は行わない。実機表示は未確認。</p></div><div class="history-entry"><b>v4.7.9</b><p>更新履歴を整理。v4.7.4〜v4.7.8の変更と、ミアレ編の未解決の顔画像問題を明記。画像の実機表示は未検証。</p></div><div class="history-entry"><b>v4.7.8</b><p>ヒスイのキクイ画像IDを修正。ミアレ編の一部トレーナー画像候補を追加。未登録画像は名前表示へ変更。未解決：デウロ、ピュールなどミアレ編の一部は画像が出ない。</p></div><div class="history-entry"><b>v4.7.7</b><p>ヒスイのトレーナー画像対応付けを修正。画像取得失敗時にエースポケモンを表示する代替処理を廃止。</p></div><div class="history-entry"><b>v4.7.6</b><p>トレーナー画像の読み込み処理を変更。伝説チャレンジを地方別の折りたたみ表示に変更。</p></div><div class="history-entry"><b>v4.7.5</b><p>ジガルデ専用技4種とメガジガルデの無に帰す光、ガブリアスのじしんを優先技に追加。</p></div><div class="history-entry"><b>v4.7.4</b><p>ゼルネアスのジオコントロールを使用可能に変更。イベルタルのデスウイング設定を確認。</p></div><div class="history-entry"><b>v4.7.3</b><p>メガシンカ後の姿を通常の選出画面から除外。メガシンカは対戦中に発動する方式に統一。ゲンシカイキやリージョンフォームは引き続き直接選択可能。</p></div><div class="history-entry"><b>v4.7.2</b><p>カロス以降のストーリー表示がバッジ定義不足で停止する不具合を修正。</p></div><div class="history-entry"><b>v4.7.1</b><p>カエデのエース名をヒメグマ（むしテラスタル）に修正。タイプ選択の先頭をノーマル→くさ→ほのお→みず→でんきに変更。</p></div><div class="history-entry"><b>v4.7.0</b><p>伝説チャレンジ67戦を9地方別に追加。全ストーリー制覇で解放。準伝説グループはLv.50、単独ボスはLv.70・HP2倍。ゲンシカイキなどのフォームを通常選出にも追加（対応に一部制限あり）。</p></div><div class="history-entry"><b>v4.6.0</b><p>ヒスイ編9戦とミアレ編16戦、カルネ・シロナ撃破後の解放、専用メガ・ぬし仕様、変身タイミング、キョダイ表記を更新。伝説チャレンジにジガルデ・ダークライを追加。</p></div><div class="history-entry"><b>v4.5.3</b><p>トレーナー画像対応表を9地方へ拡張。全公開ポケモンの日本語名取得、ストーリー特殊変身の重複防止、ぬしの金色HPゲージと常時表示を追加。</p></div><div class="history-entry"><b>v4.5.3</b><p>ストーリー進行リセットを削除。敵エースのメガシンカ・ダイマックス・テラスタル、アローラのぬしHP補正を実装。</p></div><div class="history-entry"><b>v4.5.1</b><p>管理者モード追加。パスワード入力で全地方・全トレーナーを自由に選択でき、クリア実績・バッジ・勝数は更新しません。</p></div><div class="history-entry"><b>v4.5.0</b><p>カロス・アローラ・ガラル・パルデアを追加し、9地方のジム・試練を横断攻略。悪の組織・四天王・チャンピオンも地方横断。対戦前の特殊ルール説明を追加。</p></div><div class="history-entry"><b>v4.4.0</b><p>ホウエン・シンオウ・イッシュ地方のジムリーダー、悪の組織ボス、四天王、チャンピオンを追加。5地方の同じジム番号を順番に攻略。特別ボスは手持ち3匹公開。Nはレシラム・ゼクロム・ゾロアーク（エース）。各地方のバッジケースを追加。</p></div><div class="history-entry"><b>v4.3.0</b><p>ジョウト地方のジム8人・アポロ・四天王4人・ワタルを追加。タケシ→ハヤト→カスミ→ツクシ…と地方を交互に進行。地方選択にNEW表示、次の挑戦相手案内を追加。アポロとチャンピオン・ワタルは手持ち3匹を公開。</p></div><div class="history-entry"><b>v4.1.0</b><p>カントー編全14戦（ジム8人・ロケット団サカキ・四天王4人・グリーン）を追加。勝利で次の対戦相手が解放。グリーン戦は御三家3匹を事前公開。ストーリー進行状況リセットボタンを追加。</p></div><div class="history-entry"><b>v4.0.0</b><p>ストーリーモード試作版。地方選択、タケシ戦（イシツブテ・ゴローン・エースのイワーク）、エース紹介、3匹選択、勝利記録保存を追加。ほかの地方は今後解禁。</p></div><div class="history-entry"><b>v3.1.0</b><p>Z-A／M次元ラッシュの新メガシンカ48種類を選択候補に追加。タイプ・種族値・画像の取得を拡張（一部の数値と画像は暫定・未収録）。ルカリオZ、ガブリアスZ、アブソルZなどのタップ選択にも対応。</p></div><div class="history-entry"><b>v3.0.2</b><p>CPU難易度の説明と、メガリザードン・メガミュウツーのX/Yタップ選択を追加。</p></div><div class="history-entry"><b>v3.0.1</b><p>タイトル画面で鳴き声のON/OFFを設定可能に。対戦中の設定と連動し、次回起動時も保存。</p></div><div class="history-entry"><b>v3.0.0</b><p>CPU対戦モードを追加。3段階の難易度、ランダム3匹、技選択・交代・特殊進化に対応。</p></div><div class="history-entry"><b>v2.0.2</b><p>鳴き声だけを残し、攻撃・ダメージ・勝利などの効果音とテストボタンを削除。更新履歴を最新まで整理。</p></div><div class="history-entry"><b>v2.0.1</b><p>GitHub PagesでWAV音声をindex.htmlと同じ階層から読み込むよう変更。</p></div><div class="history-entry"><b>v2.0.0</b><p>効果音をWAVファイル方式に変更し、再生エラー表示を追加。</p></div><div class="history-entry"><b>v1.9.9</b><p>iPhone向け効果音の再生方式を変更。</p></div><div class="history-entry"><b>v1.9.8</b><p>技選択時の対戦画面への自動スクロールと、効果音のテスト機能を追加。</p></div><div class="history-entry"><b>v1.9.7</b><p>タイプ相性の◎・◎◎などの表示を復活。本家風の相性・急所メッセージに変更。</p></div><div class="history-entry"><b>v1.9.6</b><p>ポケモン登場時の「いけ！」メッセージと鳴き声、技のⓘ説明ボタンを追加。</p></div><div class="history-entry"><b>v1.9.5</b><p>モンスターボール演出を削除。鳴き声と基本演出は維持。</p></div><div class="history-entry"><b>v1.9.4</b><p>相手ポケモンが倒れた後の表示とHPバーの不要な再アニメーションを修正。</p></div><div class="history-entry"><b>v1.9.3</b><p>こんらん、もうどく、一撃必殺、技の説明、HP・勝利演出、鳴き声などを追加。</p></div><div class="history-entry"><b>v1.9.2</b><p>能力ランク変化、急所、まもる、ひるみ、回復技などを調整。</p></div><div class="history-entry"><b>v1.9.1</b><p>吸収技とシャカシャカほうのHP回復処理を追加。</p></div><div class="history-entry"><b>v1.9.0</b><p>御三家などの専用技を優先して採用。</p></div><div class="history-entry"><b>v1.8.4</b><p>ソーラービーム、はかいこうせん、ギガインパクト、御三家究極技などを即撃ちで復帰。溜め・反動休みは省略し、がまんなど複数ターン処理が必要な技は引き続き除外。</p></div><div class="history-entry"><b>v1.8.1</b><p>フォルムとスタジアムを画像・カードで選択。フォルムの姿を選択画面とバトル画面に反映。</p></div><div class="history-entry"><b>v1.7.8</b><p>フォルム選択欄が画面に存在しなかった不具合を修正。デオキシス、ザシアンなどの姿を選択可能に。</p></div><div class="history-entry"><b>v1.7.7</b><p>技に物理・特殊・変化アイコンを追加。対戦中に攻撃・防御の種族値を比較表示。スタジアムを先に選択、効果を常時表示。対戦記録の修正・リセット、タイトル文言の整理。</p></div><div class="history-entry"><b>v1.7.6</b><p>専用技・御三家の究極技を優先。技の追加効果と状態異常を調整。メガリザードン・メガミュウツーのX/Y分岐を追加。</p></div><div class="history-entry"><b>v1.7.5</b><p>技の候補をレベル100までに覚えるレベルアップ技へ拡張。伝説ポケモンの高レベル習得技にも対応。バトルレベルは50のまま。</p></div><div class="history-entry"><b>v1.7.4</b><p>レベル100までのレベルアップ習得技をPokéAPIから取得。技名・PP・威力・命中率を反映。メガシンカ・キョダイマックスの画像取得を追加（一部画像未収録）。</p></div><div class="history-entry"><b>v1.7.3</b><p>バトル開始のデータ検証・エラー表示を強化。技変更を廃止し、ポケモン別の自動4技に変更。</p></div><div class="history-entry"><b>v1.7.2</b><p>重複ヘッダーを削除。日本語名の取得を強化し、表示前の読み込み・再取得機能を追加。履歴画面を新設。</p></div><div class="history-entry"><b>v1.7.1</b><p>世代選択と設定画面の表示を修正。</p></div><div class="history-entry"><b>v1.7</b><p>8種類のスタジアム、天候、洞窟のステルスロック、異次元、フォルム選択の一部を追加。</p></div><div class="history-entry"><b>v1.6</b><p>タイトル画面とスタジアム風デザインを追加。</p></div><div class="history-entry"><b>v1.5</b><p>チーム保存、技変更、状態異常、メガシンカ・キョダイマックスの試作。</p></div></section><section id="recordsPage" class="panel hide"><h2>🏆 対戦記録</h2><div id="recordContents"></div><div class="record-editor"><h3>✏️ 勝数を修正</h3><div class="setting-grid"><label id="recordLabel0">プレイヤー1<input id="recordWin0" type="number" min="0" step="1" inputmode="numeric"></label><label id="recordLabel1">プレイヤー2<input id="recordWin1" type="number" min="0" step="1" inputmode="numeric"></label></div><div class="teamtools"><button class="btn secondary" id="saveRecords">勝数を保存</button><button class="btn secondary" id="resetRecords">全記録をリセット</button></div><p id="recordStatus" class="status"></p></div><button class="btn secondary goHome">← タイトルへ</button></section><section id="settingsPage" class="panel hide"><button class="btn secondary goHome">← タイトルへ</button><div class="settings-heading"><span class="settings-symbol">⚙️</span><div><h2>バトル設定</h2><p>対戦する人と登場するポケモンを決めよう！</p></div></div><div class="settings-subtitle">🤖 CPU対戦の強さ</div><label class="setting-row">難易度 <select id="cpuDifficulty"><option value="easy">かんたん</option><option value="normal">ふつう</option><option value="hard">つよい</option></select></label><p id="cpuDifficultyHelp" class="cpu-difficulty-help" aria-live="polite"></p><div class="settings-subtitle">👥 プレイヤー</div><div class="setting-grid"><label>プレイヤー1<input id="name0" maxlength="16" placeholder="パパ"></label><label>プレイヤー2<input id="name1" maxlength="16" placeholder="だいき"></label></div><div class="settings-subtitle">📚 出場するシリーズ</div><p class="muted">好きな世代を複数選べるよ！</p><div class="gen-shortcuts"><button type="button" id="allGens" class="btn secondary">全部選ぶ</button><button type="button" id="firstGen" class="btn secondary">初代だけ</button></div><div id="genOptions" class="gens"></div><div class="settings-subtitle">✨ その他の設定</div><label class="setting-row final-option"><input type="checkbox" id="finalOnly"><span>最終進化のポケモンのみ<small>進化途中のポケモンを一覧から除外</small></span></label><p class="status">※最終進化判定はポケモン選択時に確認します。メガシンカ等は対象外。</p><p id="settingStatus" class="status"></p><button class="btn" id="saveSettings">設定を保存してタイトルへ →</button></section><section id="stadiumPage" class="panel hide"><button class="btn secondary goHome">← タイトルへ</button><h2>🏟️ まずスタジアムを選ぼう！</h2><div class="stadium-card"><h2>🏟️ スタジアムを選ぼう</h2><p class="muted">背景とバトル効果が変わるよ。迷ったら通常がおすすめ！</p><div id="stadiumCards" class="stadium-grid" aria-label="スタジアムを選ぶ"></div><select id="stadiumSelect" class="visually-hidden" aria-label="スタジアム"><option value="normal">🏟️ 通常スタジアム</option><option value="desert">🏜️ 砂漠</option><option value="sea">🌊 海</option><option value="volcano">🌋 火山</option><option value="snow">🏔️ 雪山</option><option value="fog">🌫️ 霧の森</option><option value="cave">🪨 洞窟</option><option value="dimension">🌌 異次元空間</option></select><p id="stadiumDesc" aria-live="polite">追加効果なし。基本のポケモンバトル。</p></div><p class="center"><button class="btn" id="confirmStadium">このスタジアムで対戦 →</button></p></section><section id="setup" class="panel hide"><button class="btn secondary goHome">← タイトルへ</button><h2 id="pickTitle">3匹選ぼう！</h2><p class="muted">好きなポケモンをタップ（3/3まで）。一覧はすぐ表示。選んだ6匹だけ通信して、次回のために保存します。</p><div class="filter-row"><label>シリーズ<select id="filterGen"><option value="all">すべてのシリーズ</option></select></label><label>タイプ<select id="filterType"><option value="all">すべてのタイプ</option></select></label></div><input class="search" id="searchBox" placeholder="🔎 名前で検索（例：ピカチュウ）" aria-label="名前で検索"><label>ポケモンを探す <select id="pokemonSelect"><option value="">一覧から選択</option></select></label><p id="selectionInfo" class="muted"></p><div id="formPickerArea" class="form-picker-area" aria-live="polite"></div><div class="teamtools"><button class="btn secondary" id="saveTeam">💾 この3匹を保存</button><button class="btn secondary" id="loadTeam">📂 保存した3匹を使う</button></div><p id="teamStatus" class="muted"></p><div class="pickgrid"><div id="choices" class="grid"></div></div><p class="center"><button class="btn" id="confirmPick" disabled>決定</button></p><p class="loading" id="loadMsg">ポケモンのデータを準備中…</p><button class="btn secondary" id="retryNames" type="button">🔄 日本語名を再取得</button></section><section id="game" class="hide"><div class="panel"><div class="topbar"><h2 id="turnTitle"></h2><span id="roundNumber" class="round">ROUND 1</span></div><div class="weather-hud" id="weatherHud">🏟️ 通常スタジアム</div><div id="weatherEffect" class="weather-effect"></div><div class="arena" id="arenaScene" data-stadium="normal"><div id="effect" class="effect"></div><div class="fighter" id="enemy"></div><div class="fighter reverse" id="ally"></div></div><div id="battleCompare" class="battle-compare"></div><div id="battlefeed" class="battlefeed">バトル開始！</div><div class="game-controls"><label class="toggle"><input type="checkbox" id="soundOn"> 🔊 ポケモンの鳴き声</label><label class="toggle"><input type="checkbox" id="fastMode"> 演出を短縮</label></div></div><div class="panel"><h2 id="actionTitle">行動を選ぼう</h2><div id="specialArea" class="special-actions"></div><div id="itemArea" class="item-action"></div><div id="moves" class="actions"></div><h2>ポケモンを交代</h2><div id="switches" class="switches"></div></div><div class="panel"><h2>バトル記録</h2><div class="log" id="log" aria-live="polite"></div></div></section><p class="center" id="restartWrap"><button class="btn secondary" id="restart">タイトルへ戻る</button></p></main><div id="itemTargetOverlay" class="item-target-overlay" hidden><div class="item-target-dialog" role="dialog" aria-modal="true" aria-labelledby="itemTargetTitle"><h2 id="itemTargetTitle">🧴 かいふくのくすり</h2><p>回復するポケモンを選ぼう（使うと1ターン消費）</p><div id="itemTargets" class="item-targets"></div><button type="button" id="itemCancel" class="btn secondary item-cancel">やめる</button></div></div><div id="megaChoiceOverlay" class="item-target-overlay" hidden><div class="item-target-dialog" role="dialog" aria-modal="true" aria-labelledby="megaChoiceTitle"><h2 id="megaChoiceTitle">✨ メガシンカ先を選ぼう</h2><p>好きな姿をタップしてね</p><div id="megaChoiceOptions" class="mega-choice-grid"></div><button type="button" id="megaChoiceCancel" class="btn secondary item-cancel">やめる</button></div></div><div id="moveInfo" class="item-target-overlay" hidden><div class="item-target-dialog" role="dialog" aria-modal="true" aria-labelledby="moveInfoTitle"><h2 id="moveInfoTitle"></h2><p id="moveInfoBody"></p><button type="button" id="moveInfoClose" class="btn secondary item-cancel">とじる</button></div></div><div id="overlay"><div class="modal-inner"><h2 id="overlayTitle"></h2><p id="overlayText"></p><div id="forcedChoices" class="forced-choices" hidden></div><button id="overlayButton" class="btn">OK！</button></div></div><script>
+</style></head><body><main><section id="homePage" class="home-screen"><div class="home-logo"><span class="pokeball-mark">◉</span><span>POCKET<br><strong>BATTLE <em>DX</em></strong></span></div><div class="home-mons" id="homeMons"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png" alt="ピカチュウ"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png" alt="リザードン"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/448.png" alt="ルカリオ"></div><div class="home-actions"><button class="btn home-primary" id="homeStart">👥 2人で対戦</button><button class="btn home-primary" id="cpuStart">🤖 CPUと対戦</button><button class="btn home-primary" id="storyStart">🏅 ストーリーモード</button><button class="btn secondary" id="adminStart">🔑 管理者モード</button><label class="home-cry-toggle"><input type="checkbox" id="homeSoundOn"> 🔊 ポケモンの鳴き声 ON/OFF</label><button class="btn secondary" id="homeSettings">⚙ 設定</button><button class="btn secondary" id="homeRecords">🏆 対戦記録</button><button class="btn secondary" id="homeChanges">📝 更新履歴</button></div><p class="home-foot">FAMILY BATTLE SYSTEM · v4.11.0</p></section><section id="storyPage" class="panel hide"><button class="btn secondary goHome">← タイトルへ</button><h2 id="storyHeading">🏅 ストーリーモード</h2><p class="muted">地方を選んでジムリーダーに挑戦！ 勝つとクリア記録が残るよ。</p><div id="storyRegions" class="story-regions"></div><div id="storyDetails" class="story-details"></div></section><section id="changesPage" class="panel hide"><button class="btn secondary goHome">← タイトルへ</button><h2>📝 更新履歴</h2><p class="muted">変更内容と未解決事項をバージョンごとに記録します。</p><div class="history-entry"><b>v4.11.0</b><p>技の効果と説明を更新。壁や強制交代、条件つきの技に対応し、CPUが先制技・回復・能力アップ・交代を考えて戦うようになったよ。</p></div><div class="history-entry"><b>v4.10.19</b><p>バトル中の技パネル全体を技のタイプ別に色分け。</p></div><div class="history-entry"><b>v4.10.18</b><p>ふんどのこぶしとおはかまいりの威力変化に対応。ハカドッグとイダイトウにおはかまいりを収録。</p></div><div class="history-entry"><b>v4.10.17</b><p>オーガポンのツタこんぼうが選んだおめんに応じてタイプを変えるよう修正。ボルケニオン・レジエレキの専用技を通信失敗時も維持。アクセルブレイクとイナズマドライブは、ばつぐん時に強化。エレクトロビームを追加し、ときのほうこうの反動とダイマックスに強い3技の効果を再現。</p></div><div class="history-entry"><b>v4.10.16</b><p>ジオコントロール・サイコブレイク・ドラゴンエナジー・DDラリアットの効果を修正。ヒスイ御三家にそれぞれの専用技を追加。</p></div><div class="history-entry"><b>v4.10.15</b><p>ギラティナ・ダークライ・ラティアス・ラティオス・マギアナに看板技を追加。メガシンカ前から一致技を用意し、対戦時に両者のフォルムが混ざる不具合を修正。</p></div><div class="history-entry"><b>v4.10.14</b><p>レシラム・ゼクロムと白黒キュレムの技を更新。クロス技の連携と白黒キュレムの溜め技に対応。</p></div><div class="history-entry"><b>v4.10.13.1</b><p>おいうちに対応。相手が交代するとき、交代前の相手に威力2倍で攻撃する。</p></div><div class="history-entry"><b>v4.10.13</b><p>ヤリドヴィッヒの立ち絵を2Dイラストに更新。</p></div><div class="history-entry"><b>v4.10.12</b><p>だいきせんようにオノノリザードンを追加。専用技はようがんおの。</p></div><div class="history-entry"><b>v4.10.11</b><p>だいきせんようにヤリドヴィッヒを追加。専用技はすいじょうきばくはつ。</p></div><div class="history-entry"><b>v4.10.10</b><p>ゴサメタモンが技で相手を倒すと、すぐに元のすがたに戻るよう変更。</p></div><div class="history-entry"><b>v4.10.9</b><p>メタモルフォーゼの変身先を選ぶ画面を、スマホでも画面の手前に表示。</p></div><div class="history-entry"><b>v4.10.8</b><p>だいきせんようにゴサメタモンを追加。メタモルフォーゼで見た目と技を変えられる。</p></div><div class="history-entry"><b>v4.10.7</b><p>必中技が命中・回避ランクや霧の影響で外れないよう修正。技の説明に必中を表示。</p></div><div class="history-entry"><b>v4.10.6</b><p>トリックフラワーの必中・急所を修正。モモワロウにじゃどくのくさり、デカヌチャンにデカハンマーを収録。</p></div><div class="history-entry"><b>v4.10.5</b><p>クエスパトラの標準技にルミナコリジョンを追加。</p></div><div class="history-entry"><b>v4.10.4</b><p>ロケットずつきに対応。1ターン目にぼうぎょが上がり、次のターンに攻撃する。</p></div><div class="history-entry"><b>v4.10.3</b><p>もえつきるに対応。命中するとほのおタイプを失い、交代で元に戻る。</p></div><div class="history-entry"><b>v4.10.2</b><p>すてみタックルなどの反動を整数の割合で表示し、放置冒険と処理を統一。</p></div><div class="history-entry"><b>v4.10.1</b><p>既存の技の成功条件・追加効果・天候効果を調整。新しい技やセーブ仕様の追加はありません。</p></div><div class="history-entry"><b>v4.9.7</b><p>放置冒険と共通の技効果を導入。レベル・命中と回避・状態異常・能力変化をそろえ、げきりんとあばれるを追加。</p></div><div class="history-entry"><b>v4.9.6</b><p>どくや天候などでターン終了時に倒れた場合の交代を修正。倒れたポケモンがダイマックス解除で復活することがあった不具合も修正。</p></div><div class="history-entry"><b>v4.9.5</b><p>はなびらのまいと混乱の動きを更新。ガラル三鳥をガラルのすがたに修正。カプなどの3対2は相手2匹を表示。Lv.70の伝説ボスは追加HP2倍を廃止し、レベル補正の二重適用も修正。</p></div><div class="history-entry"><b>v4.9.4</b><p>カントーのブルー・グリーンの解放順を修正。グリーンが攻略順から漏れ、ブルーが重複して末尾に登録されていた不具合を解消。既存のクリア記録とFirebase同期は維持。</p></div><div class="history-entry"><b>v4.9.3</b><p>自動技構成でタイプ一致攻撃技を両タイプから優先採用。既存の技キャッシュも不足タイプを再評価。レシラムにドラゴン技を追加し、専用技を優先。Firebase同期・セーブデータは維持。</p></div><div class="history-entry"><b>v4.9.2</b><p>ムゲンダイナの技をダイマックスほう・ヘドロばくだん・かえんほうしゃ・ムゲンダイビームに固定。ムゲンダイビームの次ターン行動不能は実装しない。Firebase同期とセーブデータは維持。</p></div><div class="history-entry"><b>v4.9.1</b><p>ストーリーモードでリージョンフォーム指定が抜けていた問題を修正。クチナシのアローラペルシアン、ライチのアローラゴローニャ、ハプウのアローラダグトリオ、オニオンのガラルデスマス、ポプラのガラルマタドガス、メロンのガラルヒヒダルマを指定。対戦前の画像も該当フォルムへ変更。既存のFirebase同期とセーブキーは維持。</p></div><div class="history-entry"><b>v4.9.0</b><p>ジガルデのコアパニッシャーをメガシンカ時に「無に帰す光」へ確実に変更。技識別子を付与し、フェアリーへの命中・相手の能力ランク無視をダメージ計算に反映。専用技4枠と既存セーブデータは維持。</p></div><div class="history-entry"><b>v4.8.8</b><p>M次元ラッシュ版コルニとアンシャの公式立ち絵を公式配信元URLから表示するよう変更。画像読み込み失敗時は名前を表示し、別人の画像に置換しない。画像のZIP内同梱は未対応で、インターネット接続が必要。実機での画像表示は未検証。</p></div><div class="history-entry"><b>v4.8.7</b><p>パルデアの中に碧の仮面・藍の円盤、ZA（ミアレ）の中にM次元ラッシュをまとめるタブを追加。藍の円盤のスグリはチャンピオン姿のドット絵（kieran-champion.png）を優先。従来の対戦相手ID・クリア記録は維持。コルニとアンシャの公式立ち絵は画像ファイル未取得のため引き続き未収録。</p></div><div class="history-entry"><b>v4.8.6</b><p>ジム戦がないアローラ・パルデア・ヒスイ・ミアレのクリアメダルケースと獲得演出を非表示。ガラルは8巡のジム戦に対応したジムバッジケースを表示。クリア記録と対戦内容は変更なし。</p></div><div class="history-entry"><b>v4.8.4</b><p>カロス以降のバッジケース非表示を修正。カロスのジムバッジ8個、アローラ・ガラル・パルデア・ヒスイ・ミアレの独自クリアメダルを追加。勝利演出でバッジ名が未定義となる不具合も修正。従来のクリア記録は維持。</p></div><div class="history-entry"><b>v4.8.3</b><p>ミアレ編のグリーズ・マスカットについて、ポケモン公式サイトに掲載された本人のゲーム画像を直接参照するよう変更。Showdown画像未登録時の名前表示を解消する対応。外部サイトへの通信が必要で、iPhone実機での読み込みは未確認。</p></div><div class="history-entry"><b>v4.8.0</b><p>ミアレ編のトレーナー画像を日本語名・英語名・公開スプライト一覧で照合して更新。デウロ、ピュール、ムク、シロー、ジプソ、ハルジオ、ユカリ、グリを含む14人の参照先を設定。グリーズ、マスカットは公開画像一覧に該当スプライトを確認できず名前表示を継続（未解決）。誤った別人画像への置換は行わない。実機表示は未確認。</p></div><div class="history-entry"><b>v4.7.9</b><p>更新履歴を整理。v4.7.4〜v4.7.8の変更と、ミアレ編の未解決の顔画像問題を明記。画像の実機表示は未検証。</p></div><div class="history-entry"><b>v4.7.8</b><p>ヒスイのキクイ画像IDを修正。ミアレ編の一部トレーナー画像候補を追加。未登録画像は名前表示へ変更。未解決：デウロ、ピュールなどミアレ編の一部は画像が出ない。</p></div><div class="history-entry"><b>v4.7.7</b><p>ヒスイのトレーナー画像対応付けを修正。画像取得失敗時にエースポケモンを表示する代替処理を廃止。</p></div><div class="history-entry"><b>v4.7.6</b><p>トレーナー画像の読み込み処理を変更。伝説チャレンジを地方別の折りたたみ表示に変更。</p></div><div class="history-entry"><b>v4.7.5</b><p>ジガルデ専用技4種とメガジガルデの無に帰す光、ガブリアスのじしんを優先技に追加。</p></div><div class="history-entry"><b>v4.7.4</b><p>ゼルネアスのジオコントロールを使用可能に変更。イベルタルのデスウイング設定を確認。</p></div><div class="history-entry"><b>v4.7.3</b><p>メガシンカ後の姿を通常の選出画面から除外。メガシンカは対戦中に発動する方式に統一。ゲンシカイキやリージョンフォームは引き続き直接選択可能。</p></div><div class="history-entry"><b>v4.7.2</b><p>カロス以降のストーリー表示がバッジ定義不足で停止する不具合を修正。</p></div><div class="history-entry"><b>v4.7.1</b><p>カエデのエース名をヒメグマ（むしテラスタル）に修正。タイプ選択の先頭をノーマル→くさ→ほのお→みず→でんきに変更。</p></div><div class="history-entry"><b>v4.7.0</b><p>伝説チャレンジ67戦を9地方別に追加。全ストーリー制覇で解放。準伝説グループはLv.50、単独ボスはLv.70・HP2倍。ゲンシカイキなどのフォームを通常選出にも追加（対応に一部制限あり）。</p></div><div class="history-entry"><b>v4.6.0</b><p>ヒスイ編9戦とミアレ編16戦、カルネ・シロナ撃破後の解放、専用メガ・ぬし仕様、変身タイミング、キョダイ表記を更新。伝説チャレンジにジガルデ・ダークライを追加。</p></div><div class="history-entry"><b>v4.5.3</b><p>トレーナー画像対応表を9地方へ拡張。全公開ポケモンの日本語名取得、ストーリー特殊変身の重複防止、ぬしの金色HPゲージと常時表示を追加。</p></div><div class="history-entry"><b>v4.5.3</b><p>ストーリー進行リセットを削除。敵エースのメガシンカ・ダイマックス・テラスタル、アローラのぬしHP補正を実装。</p></div><div class="history-entry"><b>v4.5.1</b><p>管理者モード追加。パスワード入力で全地方・全トレーナーを自由に選択でき、クリア実績・バッジ・勝数は更新しません。</p></div><div class="history-entry"><b>v4.5.0</b><p>カロス・アローラ・ガラル・パルデアを追加し、9地方のジム・試練を横断攻略。悪の組織・四天王・チャンピオンも地方横断。対戦前の特殊ルール説明を追加。</p></div><div class="history-entry"><b>v4.4.0</b><p>ホウエン・シンオウ・イッシュ地方のジムリーダー、悪の組織ボス、四天王、チャンピオンを追加。5地方の同じジム番号を順番に攻略。特別ボスは手持ち3匹公開。Nはレシラム・ゼクロム・ゾロアーク（エース）。各地方のバッジケースを追加。</p></div><div class="history-entry"><b>v4.3.0</b><p>ジョウト地方のジム8人・アポロ・四天王4人・ワタルを追加。タケシ→ハヤト→カスミ→ツクシ…と地方を交互に進行。地方選択にNEW表示、次の挑戦相手案内を追加。アポロとチャンピオン・ワタルは手持ち3匹を公開。</p></div><div class="history-entry"><b>v4.1.0</b><p>カントー編全14戦（ジム8人・ロケット団サカキ・四天王4人・グリーン）を追加。勝利で次の対戦相手が解放。グリーン戦は御三家3匹を事前公開。ストーリー進行状況リセットボタンを追加。</p></div><div class="history-entry"><b>v4.0.0</b><p>ストーリーモード試作版。地方選択、タケシ戦（イシツブテ・ゴローン・エースのイワーク）、エース紹介、3匹選択、勝利記録保存を追加。ほかの地方は今後解禁。</p></div><div class="history-entry"><b>v3.1.0</b><p>Z-A／M次元ラッシュの新メガシンカ48種類を選択候補に追加。タイプ・種族値・画像の取得を拡張（一部の数値と画像は暫定・未収録）。ルカリオZ、ガブリアスZ、アブソルZなどのタップ選択にも対応。</p></div><div class="history-entry"><b>v3.0.2</b><p>CPU難易度の説明と、メガリザードン・メガミュウツーのX/Yタップ選択を追加。</p></div><div class="history-entry"><b>v3.0.1</b><p>タイトル画面で鳴き声のON/OFFを設定可能に。対戦中の設定と連動し、次回起動時も保存。</p></div><div class="history-entry"><b>v3.0.0</b><p>CPU対戦モードを追加。3段階の難易度、ランダム3匹、技選択・交代・特殊進化に対応。</p></div><div class="history-entry"><b>v2.0.2</b><p>鳴き声だけを残し、攻撃・ダメージ・勝利などの効果音とテストボタンを削除。更新履歴を最新まで整理。</p></div><div class="history-entry"><b>v2.0.1</b><p>GitHub PagesでWAV音声をindex.htmlと同じ階層から読み込むよう変更。</p></div><div class="history-entry"><b>v2.0.0</b><p>効果音をWAVファイル方式に変更し、再生エラー表示を追加。</p></div><div class="history-entry"><b>v1.9.9</b><p>iPhone向け効果音の再生方式を変更。</p></div><div class="history-entry"><b>v1.9.8</b><p>技選択時の対戦画面への自動スクロールと、効果音のテスト機能を追加。</p></div><div class="history-entry"><b>v1.9.7</b><p>タイプ相性の◎・◎◎などの表示を復活。本家風の相性・急所メッセージに変更。</p></div><div class="history-entry"><b>v1.9.6</b><p>ポケモン登場時の「いけ！」メッセージと鳴き声、技のⓘ説明ボタンを追加。</p></div><div class="history-entry"><b>v1.9.5</b><p>モンスターボール演出を削除。鳴き声と基本演出は維持。</p></div><div class="history-entry"><b>v1.9.4</b><p>相手ポケモンが倒れた後の表示とHPバーの不要な再アニメーションを修正。</p></div><div class="history-entry"><b>v1.9.3</b><p>こんらん、もうどく、一撃必殺、技の説明、HP・勝利演出、鳴き声などを追加。</p></div><div class="history-entry"><b>v1.9.2</b><p>能力ランク変化、急所、まもる、ひるみ、回復技などを調整。</p></div><div class="history-entry"><b>v1.9.1</b><p>吸収技とシャカシャカほうのHP回復処理を追加。</p></div><div class="history-entry"><b>v1.9.0</b><p>御三家などの専用技を優先して採用。</p></div><div class="history-entry"><b>v1.8.4</b><p>ソーラービーム、はかいこうせん、ギガインパクト、御三家究極技などを即撃ちで復帰。溜め・反動休みは省略し、がまんなど複数ターン処理が必要な技は引き続き除外。</p></div><div class="history-entry"><b>v1.8.1</b><p>フォルムとスタジアムを画像・カードで選択。フォルムの姿を選択画面とバトル画面に反映。</p></div><div class="history-entry"><b>v1.7.8</b><p>フォルム選択欄が画面に存在しなかった不具合を修正。デオキシス、ザシアンなどの姿を選択可能に。</p></div><div class="history-entry"><b>v1.7.7</b><p>技に物理・特殊・変化アイコンを追加。対戦中に攻撃・防御の種族値を比較表示。スタジアムを先に選択、効果を常時表示。対戦記録の修正・リセット、タイトル文言の整理。</p></div><div class="history-entry"><b>v1.7.6</b><p>専用技・御三家の究極技を優先。技の追加効果と状態異常を調整。メガリザードン・メガミュウツーのX/Y分岐を追加。</p></div><div class="history-entry"><b>v1.7.5</b><p>技の候補をレベル100までに覚えるレベルアップ技へ拡張。伝説ポケモンの高レベル習得技にも対応。バトルレベルは50のまま。</p></div><div class="history-entry"><b>v1.7.4</b><p>レベル100までのレベルアップ習得技をPokéAPIから取得。技名・PP・威力・命中率を反映。メガシンカ・キョダイマックスの画像取得を追加（一部画像未収録）。</p></div><div class="history-entry"><b>v1.7.3</b><p>バトル開始のデータ検証・エラー表示を強化。技変更を廃止し、ポケモン別の自動4技に変更。</p></div><div class="history-entry"><b>v1.7.2</b><p>重複ヘッダーを削除。日本語名の取得を強化し、表示前の読み込み・再取得機能を追加。履歴画面を新設。</p></div><div class="history-entry"><b>v1.7.1</b><p>世代選択と設定画面の表示を修正。</p></div><div class="history-entry"><b>v1.7</b><p>8種類のスタジアム、天候、洞窟のステルスロック、異次元、フォルム選択の一部を追加。</p></div><div class="history-entry"><b>v1.6</b><p>タイトル画面とスタジアム風デザインを追加。</p></div><div class="history-entry"><b>v1.5</b><p>チーム保存、技変更、状態異常、メガシンカ・キョダイマックスの試作。</p></div></section><section id="recordsPage" class="panel hide"><h2>🏆 対戦記録</h2><div id="recordContents"></div><div class="record-editor"><h3>✏️ 勝数を修正</h3><div class="setting-grid"><label id="recordLabel0">プレイヤー1<input id="recordWin0" type="number" min="0" step="1" inputmode="numeric"></label><label id="recordLabel1">プレイヤー2<input id="recordWin1" type="number" min="0" step="1" inputmode="numeric"></label></div><div class="teamtools"><button class="btn secondary" id="saveRecords">勝数を保存</button><button class="btn secondary" id="resetRecords">全記録をリセット</button></div><p id="recordStatus" class="status"></p></div><button class="btn secondary goHome">← タイトルへ</button></section><section id="settingsPage" class="panel hide"><button class="btn secondary goHome">← タイトルへ</button><div class="settings-heading"><span class="settings-symbol">⚙️</span><div><h2>バトル設定</h2><p>対戦する人と登場するポケモンを決めよう！</p></div></div><div class="settings-subtitle">🤖 CPU対戦の強さ</div><label class="setting-row">難易度 <select id="cpuDifficulty"><option value="easy">かんたん</option><option value="normal">ふつう</option><option value="hard">つよい</option></select></label><p id="cpuDifficultyHelp" class="cpu-difficulty-help" aria-live="polite"></p><div class="settings-subtitle">👥 プレイヤー</div><div class="setting-grid"><label>プレイヤー1<input id="name0" maxlength="16" placeholder="パパ"></label><label>プレイヤー2<input id="name1" maxlength="16" placeholder="だいき"></label></div><div class="settings-subtitle">📚 出場するシリーズ</div><p class="muted">好きな世代を複数選べるよ！</p><div class="gen-shortcuts"><button type="button" id="allGens" class="btn secondary">全部選ぶ</button><button type="button" id="firstGen" class="btn secondary">初代だけ</button></div><div id="genOptions" class="gens"></div><div class="settings-subtitle">✨ その他の設定</div><label class="setting-row final-option"><input type="checkbox" id="finalOnly"><span>最終進化のポケモンのみ<small>進化途中のポケモンを一覧から除外</small></span></label><p class="status">※最終進化判定はポケモン選択時に確認します。メガシンカ等は対象外。</p><p id="settingStatus" class="status"></p><button class="btn" id="saveSettings">設定を保存してタイトルへ →</button></section><section id="stadiumPage" class="panel hide"><button class="btn secondary goHome">← タイトルへ</button><h2>🏟️ まずスタジアムを選ぼう！</h2><div class="stadium-card"><h2>🏟️ スタジアムを選ぼう</h2><p class="muted">背景とバトル効果が変わるよ。迷ったら通常がおすすめ！</p><div id="stadiumCards" class="stadium-grid" aria-label="スタジアムを選ぶ"></div><select id="stadiumSelect" class="visually-hidden" aria-label="スタジアム"><option value="normal">🏟️ 通常スタジアム</option><option value="desert">🏜️ 砂漠</option><option value="sea">🌊 海</option><option value="volcano">🌋 火山</option><option value="snow">🏔️ 雪山</option><option value="fog">🌫️ 霧の森</option><option value="cave">🪨 洞窟</option><option value="dimension">🌌 異次元空間</option></select><p id="stadiumDesc" aria-live="polite">追加効果なし。基本のポケモンバトル。</p></div><p class="center"><button class="btn" id="confirmStadium">このスタジアムで対戦 →</button></p></section><section id="setup" class="panel hide"><button class="btn secondary goHome">← タイトルへ</button><h2 id="pickTitle">3匹選ぼう！</h2><p class="muted">好きなポケモンをタップ（3/3まで）。一覧はすぐ表示。選んだ6匹だけ通信して、次回のために保存します。</p><div class="filter-row"><label>シリーズ<select id="filterGen"><option value="all">すべてのシリーズ</option></select></label><label>タイプ<select id="filterType"><option value="all">すべてのタイプ</option></select></label></div><input class="search" id="searchBox" placeholder="🔎 名前で検索（例：ピカチュウ）" aria-label="名前で検索"><label>ポケモンを探す <select id="pokemonSelect"><option value="">一覧から選択</option></select></label><p id="selectionInfo" class="muted"></p><div id="formPickerArea" class="form-picker-area" aria-live="polite"></div><div class="teamtools"><button class="btn secondary" id="saveTeam">💾 この3匹を保存</button><button class="btn secondary" id="loadTeam">📂 保存した3匹を使う</button></div><p id="teamStatus" class="muted"></p><div class="pickgrid"><div id="choices" class="grid"></div></div><p class="center"><button class="btn" id="confirmPick" disabled>決定</button></p><p class="loading" id="loadMsg">ポケモンのデータを準備中…</p><button class="btn secondary" id="retryNames" type="button">🔄 日本語名を再取得</button></section><section id="game" class="hide"><div class="panel"><div class="topbar"><h2 id="turnTitle"></h2><span id="roundNumber" class="round">ROUND 1</span></div><div class="weather-hud" id="weatherHud">🏟️ 通常スタジアム</div><div id="weatherEffect" class="weather-effect"></div><div class="arena" id="arenaScene" data-stadium="normal"><div id="effect" class="effect"></div><div class="fighter" id="enemy"></div><div class="fighter reverse" id="ally"></div></div><div id="battleCompare" class="battle-compare"></div><div id="battlefeed" class="battlefeed">バトル開始！</div><div class="game-controls"><label class="toggle"><input type="checkbox" id="soundOn"> 🔊 ポケモンの鳴き声</label><label class="toggle"><input type="checkbox" id="fastMode"> 演出を短縮</label></div></div><div class="panel"><h2 id="actionTitle">行動を選ぼう</h2><div id="specialArea" class="special-actions"></div><div id="itemArea" class="item-action"></div><div id="moves" class="actions"></div><h2>ポケモンを交代</h2><div id="switches" class="switches"></div></div><div class="panel"><h2>バトル記録</h2><div class="log" id="log" aria-live="polite"></div></div></section><p class="center" id="restartWrap"><button class="btn secondary" id="restart">タイトルへ戻る</button></p></main><div id="itemTargetOverlay" class="item-target-overlay" hidden><div class="item-target-dialog" role="dialog" aria-modal="true" aria-labelledby="itemTargetTitle"><h2 id="itemTargetTitle">🧴 かいふくのくすり</h2><p>回復するポケモンを選ぼう（使うと1ターン消費）</p><div id="itemTargets" class="item-targets"></div><button type="button" id="itemCancel" class="btn secondary item-cancel">やめる</button></div></div><div id="megaChoiceOverlay" class="item-target-overlay" hidden><div class="item-target-dialog" role="dialog" aria-modal="true" aria-labelledby="megaChoiceTitle"><h2 id="megaChoiceTitle">✨ メガシンカ先を選ぼう</h2><p>好きな姿をタップしてね</p><div id="megaChoiceOptions" class="mega-choice-grid"></div><button type="button" id="megaChoiceCancel" class="btn secondary item-cancel">やめる</button></div></div><div id="moveInfo" class="item-target-overlay" hidden><div class="item-target-dialog" role="dialog" aria-modal="true" aria-labelledby="moveInfoTitle"><h2 id="moveInfoTitle"></h2><p id="moveInfoBody"></p><button type="button" id="moveInfoClose" class="btn secondary item-cancel">とじる</button></div></div><div id="overlay"><div class="modal-inner"><h2 id="overlayTitle"></h2><p id="overlayText"></p><div id="forcedChoices" class="forced-choices" hidden></div><button id="overlayButton" class="btn">OK！</button></div></div><script>
 // Shared Pokémon move rules v5. One source for both applications.
 const SharedMoveEffects = (() => {
   'use strict';
-  const rows = {"absorb":{"drain":0.5},"acid-spray":{"target":{"special-defense":-2}},"agility":{"self":{"speed":2}},"air-slash":{"flinch":30},"amnesia":{"self":{"special-defense":2}},"aqua-step":{"self":{"speed":1}},"arm-cannon":{"self":{"defense":-1,"special-defense":-1}},"barrier":{"self":{"defense":2}},"bite":{"flinch":30},"blizzard":{"status":"freeze","chance":10},"body-slam":{"status":"paralysis","chance":30},"brave-bird":{},"bulk-up":{"self":{"attack":1,"defense":1}},"bulldoze":{"target":{"speed":-1}},"calm-mind":{"self":{"special-attack":1,"special-defense":1}},"charm":{"target":{"attack":-2}},"close-combat":{"self":{"defense":-1,"special-defense":-1}},"coil":{"self":{"attack":1,"defense":1,"accuracy":1}},"confuse-ray":{"confuse":100,"accuracy":100},"cotton-spore":{"target":{"speed":-2}},"crunch":{"target":{"defense":-1},"chance":20},"dark-pulse":{"flinch":20},"defense-curl":{"self":{"defense":1}},"detect":{"protect":true,"priority":4},"discharge":{"status":"paralysis","chance":30},"double-edge":{},"double-team":{"self":{"evasion":1}},"draco-meteor":{"self":{"special-attack":-2}},"dragon-ascent":{"self":{"defense":-1,"special-defense":-1}},"dragon-dance":{"self":{"attack":1,"speed":1}},"drain-punch":{"drain":0.5},"draining-kiss":{"drain":0.75},"dream-eater":{"drain":0.5,"requiresSleep":true},"drum-beating":{"target":{"speed":-1}},"earth-power":{"target":{"special-defense":-1},"chance":10},"ember":{"status":"burn","chance":10},"energy-ball":{"target":{"special-defense":-1},"chance":10},"fake-out":{"flinch":100,"priority":3},"fake-tears":{"target":{"special-defense":-2}},"feather-dance":{"target":{"attack":-2}},"fiery-wrath":{"flinch":20},"fire-blast":{"status":"burn","chance":10},"flame-charge":{"self":{"speed":1}},"flamethrower":{"status":"burn","chance":10},"flare-blitz":{"status":"burn","chance":10},"flash":{"target":{"accuracy":-1}},"flash-cannon":{"target":{"special-defense":-1},"chance":10},"flower-shield":{"self":{"defense":1}},"focus-blast":{"target":{"special-defense":-1},"chance":10},"freezing-glare":{"status":"freeze","chance":10},"geomancy":{"self":{"special-attack":2,"special-defense":2,"speed":2}},"giga-drain":{"drain":0.5},"growl":{"target":{"attack":-1}},"growth":{"self":{"attack":1,"special-attack":1}},"hammer-arm":{"self":{"speed":-1}},"harden":{"self":{"defense":1}},"head-smash":{},"headbutt":{"flinch":30},"heal-order":{"recover":0.5},"hone-claws":{"self":{"attack":1,"accuracy":1}},"horn-leech":{"drain":0.5},"howl":{"self":{"attack":1}},"hypnosis":{"status":"sleep","chance":100},"ice-beam":{"status":"freeze","chance":10},"ice-hammer":{"self":{"speed":-1}},"ice-punch":{"status":"freeze","chance":10},"icy-wind":{"target":{"speed":-1}},"iron-defense":{"self":{"defense":2}},"iron-head":{"flinch":30},"iron-tail":{"target":{"defense":-1},"chance":30},"kinesis":{"target":{"accuracy":-1}},"leaf-storm":{"self":{"special-attack":-2}},"leech-life":{"drain":0.5},"leer":{"target":{"defense":-1}},"liquidation":{"target":{"defense":-1},"chance":20},"lumina-crash":{"target":{"special-defense":-2}},"luster-purge":{"target":{"special-defense":-1},"chance":50},"make-it-rain":{"self":{"special-attack":-1}},"malignant-chain":{"status":"toxic","chance":50},"matcha-gotcha":{"status":"burn","chance":20},"meditate":{"self":{"attack":1}},"mega-drain":{"drain":0.5},"metal-sound":{"target":{"special-defense":-2}},"milk-drink":{"recover":0.5},"minimize":{"self":{"evasion":2}},"mist-ball":{"target":{"special-attack":-1},"chance":50},"moonblast":{"target":{"special-attack":-1},"chance":30},"moonlight":{"recover":0.5},"morning-sun":{"recover":0.5},"mud-shot":{"target":{"speed":-1}},"mystical-fire":{"target":{"special-attack":-1},"chance":100},"nasty-plot":{"self":{"special-attack":2}},"night-shade":{"fixedLevel":true,"type":"ghost","category":"special","accuracy":100,"priority":0},"oblivion-wing":{"drain":0.75},"outrage":{"rampage":true,"type":"dragon","category":"physical","power":120,"accuracy":100,"priority":0},"overheat":{"self":{"special-attack":-2}},"parabolic-charge":{"drain":0.5},"petal-dance":{"rampage":true,"type":"grass","category":"special","power":120,"accuracy":100,"priority":0},"poison-jab":{"status":"poison","chance":30},"poison-powder":{"status":"poison","chance":100},"power-up-punch":{"self":{"attack":1}},"protect":{"protect":true,"priority":4},"psychic":{"target":{"special-defense":-1},"chance":10},"quiver-dance":{"self":{"special-attack":1,"special-defense":1,"speed":1}},"razor-shell":{"target":{"defense":-1},"chance":50},"recover":{"recover":0.5},"rock-slide":{"flinch":30},"rock-smash":{"target":{"defense":-1},"chance":50},"rock-tomb":{"target":{"speed":-1}},"roost":{"recover":0.5},"sand-attack":{"target":{"accuracy":-1}},"scale-shot":{"self":{"defense":-1,"speed":1}},"scary-face":{"target":{"speed":-2}},"screech":{"target":{"defense":-2}},"seismic-toss":{"fixedLevel":true,"type":"fighting","category":"physical","accuracy":100,"priority":0},"shadow-ball":{"target":{"special-defense":-1},"chance":20},"sharpen":{"self":{"attack":1}},"shell-smash":{"self":{"attack":2,"special-attack":2,"speed":2,"defense":-1,"special-defense":-1}},"shore-up":{"recover":0.5},"sing":{"status":"sleep","chance":100},"slack-off":{"recover":0.5},"sleep-powder":{"status":"sleep","chance":100},"sludge":{"status":"poison","chance":30},"sludge-bomb":{"status":"poison","chance":30},"smokescreen":{"target":{"accuracy":-1}},"snarl":{"target":{"special-attack":-1}},"soft-boiled":{"recover":0.5},"spore":{"status":"sleep","chance":100},"stomp":{"flinch":30},"string-shot":{"target":{"speed":-2}},"struggle-bug":{"target":{"special-attack":-1}},"stun-spore":{"status":"paralysis","chance":100},"sucker-punch":{"priority":1},"superpower":{"self":{"attack":-1,"defense":-1}},"supersonic":{"confuse":100},"sweet-kiss":{"confuse":100},"swords-dance":{"self":{"attack":2}},"synthesis":{"recover":0.5},"tail-glow":{"self":{"special-attack":3}},"tail-whip":{"target":{"defense":-1}},"take-down":{},"teeter-dance":{"confuse":100},"thrash":{"rampage":true,"type":"normal","category":"physical","power":120,"accuracy":100,"priority":0},"thunder":{"status":"paralysis","chance":30},"thunder-punch":{"status":"paralysis","chance":10},"thunder-wave":{"status":"paralysis","chance":100},"thunderbolt":{"status":"paralysis","chance":10},"thunderous-kick":{"target":{"defense":-1}},"tickle":{"target":{"attack":-1,"defense":-1}},"torch-song":{"self":{"special-attack":1}},"toxic":{"status":"toxic","chance":100,"accuracy":90},"v-create":{"self":{"defense":-1,"special-defense":-1,"speed":-1}},"volt-tackle":{"status":"paralysis","chance":10},"waterfall":{"flinch":20},"wild-charge":{},"will-o-wisp":{"status":"burn","chance":100},"withdraw":{"self":{"defense":1}},"wood-hammer":{},"work-up":{"self":{"attack":1,"special-attack":1}},"zen-headbutt":{"flinch":20}};
+  const rows = {"focus-punch":{"type":"fighting","category":"physical","power":150,"accuracy":100,"priority":-3},"wicked-blow":{"type":"dark","category":"physical","power":80,"accuracy":100,"priority":0},"surging-strikes":{"type":"water","category":"physical","power":25,"accuracy":100,"priority":0},"signal-beam":{"type":"bug","category":"special","power":75,"accuracy":100,"confuse":10},"silver-wind":{"chance":10,"self":{"attack":1,"defense":1,"special-attack":1,"special-defense":1,"speed":1}},"absorb":{"drain":0.5},"acid-spray":{"target":{"special-defense":-2}},"agility":{"self":{"speed":2}},"air-slash":{"flinch":30},"extrasensory":{"flinch":10},"amnesia":{"self":{"special-defense":2}},"aqua-step":{"self":{"speed":1}},"arm-cannon":{"self":{"defense":-1,"special-defense":-1}},"barrier":{"self":{"defense":2}},"bite":{"flinch":30},"blizzard":{"status":"freeze","chance":10},"body-slam":{"status":"paralysis","chance":30},"brave-bird":{},"bulk-up":{"self":{"attack":1,"defense":1}},"bulldoze":{"target":{"speed":-1}},"calm-mind":{"self":{"special-attack":1,"special-defense":1}},"charm":{"target":{"attack":-2}},"close-combat":{"self":{"defense":-1,"special-defense":-1}},"coil":{"self":{"attack":1,"defense":1,"accuracy":1}},"confuse-ray":{"confuse":100,"accuracy":100},"cotton-spore":{"target":{"speed":-2}},"crunch":{"target":{"defense":-1},"chance":20},"dark-pulse":{"flinch":20},"defense-curl":{"self":{"defense":1}},"detect":{"protect":true,"priority":4},"discharge":{"status":"paralysis","chance":30},"double-edge":{},"double-team":{"self":{"evasion":1}},"draco-meteor":{"self":{"special-attack":-2}},"dragon-ascent":{"self":{"defense":-1,"special-defense":-1}},"dragon-dance":{"self":{"attack":1,"speed":1}},"drain-punch":{"drain":0.5},"draining-kiss":{"drain":0.75},"dream-eater":{"drain":0.5,"requiresSleep":true},"drum-beating":{"target":{"speed":-1}},"earth-power":{"target":{"special-defense":-1},"chance":10},"ember":{"status":"burn","chance":10},"energy-ball":{"target":{"special-defense":-1},"chance":10},"fake-out":{"flinch":100,"priority":3},"fake-tears":{"target":{"special-defense":-2}},"feather-dance":{"target":{"attack":-2}},"fiery-wrath":{"flinch":20},"fire-blast":{"status":"burn","chance":10},"flame-charge":{"self":{"speed":1}},"flamethrower":{"status":"burn","chance":10},"flare-blitz":{"status":"burn","chance":10},"flash":{"target":{"accuracy":-1}},"flash-cannon":{"target":{"special-defense":-1},"chance":10},"flower-shield":{"self":{"defense":1}},"focus-blast":{"target":{"special-defense":-1},"chance":10},"freezing-glare":{"status":"freeze","chance":10},"geomancy":{"self":{"special-attack":2,"special-defense":2,"speed":2}},"giga-drain":{"drain":0.5},"growl":{"target":{"attack":-1}},"growth":{"self":{"attack":1,"special-attack":1}},"hammer-arm":{"self":{"speed":-1}},"harden":{"self":{"defense":1}},"head-smash":{},"headbutt":{"flinch":30},"heal-order":{"recover":0.5},"hone-claws":{"self":{"attack":1,"accuracy":1}},"horn-leech":{"drain":0.5},"howl":{"self":{"attack":1}},"hypnosis":{"status":"sleep","chance":100},"ice-beam":{"status":"freeze","chance":10},"freeze-dry":{"type":"ice","category":"special","power":70,"accuracy":100,"status":"freeze","chance":10},"ice-hammer":{"self":{"speed":-1}},"ice-punch":{"status":"freeze","chance":10},"icy-wind":{"target":{"speed":-1}},"iron-defense":{"self":{"defense":2}},"iron-head":{"flinch":30},"iron-tail":{"target":{"defense":-1},"chance":30},"kinesis":{"target":{"accuracy":-1}},"leaf-storm":{"self":{"special-attack":-2}},"leech-life":{"drain":0.5},"leer":{"target":{"defense":-1}},"liquidation":{"target":{"defense":-1},"chance":20},"lumina-crash":{"target":{"special-defense":-2}},"luster-purge":{"target":{"special-defense":-1},"chance":50},"make-it-rain":{"self":{"special-attack":-1}},"malignant-chain":{"status":"toxic","chance":50},"matcha-gotcha":{"status":"burn","chance":20},"meditate":{"self":{"attack":1}},"mega-drain":{"drain":0.5},"metal-sound":{"target":{"special-defense":-2}},"milk-drink":{"recover":0.5},"minimize":{"self":{"evasion":2}},"mist-ball":{"target":{"special-attack":-1},"chance":50},"moonblast":{"target":{"special-attack":-1},"chance":30},"moonlight":{"recover":0.5},"morning-sun":{"recover":0.5},"mud-shot":{"target":{"speed":-1}},"muddy-water":{"target":{"accuracy":-1},"chance":30},"mystical-fire":{"target":{"special-attack":-1},"chance":100},"nasty-plot":{"self":{"special-attack":2}},"night-shade":{"fixedLevel":true,"type":"ghost","category":"special","accuracy":100,"priority":0},"oblivion-wing":{"drain":0.75},"outrage":{"rampage":true,"type":"dragon","category":"physical","power":120,"accuracy":100,"priority":0},"ominous-wind":{"self":{"attack":1,"defense":1,"special-attack":1,"special-defense":1,"speed":1},"chance":10},"overheat":{"self":{"special-attack":-2}},"parabolic-charge":{"drain":0.5},"petal-dance":{"rampage":true,"type":"grass","category":"special","power":120,"accuracy":100,"priority":0},"poison-jab":{"status":"poison","chance":30},"poison-powder":{"status":"poison","chance":100},"power-up-punch":{"self":{"attack":1}},"protect":{"protect":true,"priority":4},"psychic":{"target":{"special-defense":-1},"chance":10},"quiver-dance":{"self":{"special-attack":1,"special-defense":1,"speed":1}},"razor-shell":{"target":{"defense":-1},"chance":50},"recover":{"recover":0.5},"rock-slide":{"flinch":30},"rock-smash":{"target":{"defense":-1},"chance":50},"rock-tomb":{"target":{"speed":-1}},"roost":{"recover":0.5},"sand-attack":{"target":{"accuracy":-1}},"scale-shot":{"self":{"defense":-1,"speed":1}},"scary-face":{"target":{"speed":-2}},"screech":{"target":{"defense":-2}},"seismic-toss":{"fixedLevel":true,"type":"fighting","category":"physical","accuracy":100,"priority":0},"shadow-ball":{"target":{"special-defense":-1},"chance":20},"sharpen":{"self":{"attack":1}},"shell-smash":{"self":{"attack":2,"special-attack":2,"speed":2,"defense":-1,"special-defense":-1}},"shore-up":{"recover":0.5},"sing":{"status":"sleep","chance":100},"slack-off":{"recover":0.5},"sleep-powder":{"status":"sleep","chance":100},"sludge":{"status":"poison","chance":30},"sludge-bomb":{"status":"poison","chance":30},"smokescreen":{"target":{"accuracy":-1}},"snarl":{"target":{"special-attack":-1}},"soft-boiled":{"recover":0.5},"spore":{"status":"sleep","chance":100},"stomp":{"flinch":30},"string-shot":{"target":{"speed":-2}},"struggle-bug":{"target":{"special-attack":-1}},"stun-spore":{"status":"paralysis","chance":100},"sucker-punch":{"priority":1},"superpower":{"self":{"attack":-1,"defense":-1}},"supersonic":{"confuse":100},"sweet-kiss":{"confuse":100},"swords-dance":{"self":{"attack":2}},"synthesis":{"recover":0.5},"tail-glow":{"self":{"special-attack":3}},"tail-whip":{"target":{"defense":-1}},"take-down":{},"teeter-dance":{"confuse":100},"thrash":{"rampage":true,"type":"normal","category":"physical","power":120,"accuracy":100,"priority":0},"thunder":{"status":"paralysis","chance":30},"thunder-punch":{"status":"paralysis","chance":10},"thunder-wave":{"status":"paralysis","chance":100},"thunderbolt":{"status":"paralysis","chance":10},"thunderous-kick":{"target":{"defense":-1}},"tickle":{"target":{"attack":-1,"defense":-1}},"torch-song":{"self":{"special-attack":1}},"toxic":{"status":"toxic","chance":100,"accuracy":90},"v-create":{"self":{"defense":-1,"special-defense":-1,"speed":-1}},"volt-tackle":{"status":"paralysis","chance":10},"waterfall":{"flinch":20},"wild-charge":{},"will-o-wisp":{"type":"fire","category":"status","power":0,"accuracy":85,"status":"burn","chance":100},"withdraw":{"self":{"defense":1}},"wood-hammer":{},"work-up":{"self":{"attack":1,"special-attack":1}},"zen-headbutt":{"flinch":20}};
   // Champions turn-based rules; these three entries have the same gameplay
   // values in both clients, independent of the species' regional learnset.
   Object.assign(rows,{
+    'spiky-shield':{protect:true,priority:4},
+    'first-impression':{type:'bug',category:'physical',power:90,accuracy:100,priority:2},
+    'beak-blast':{type:'flying',category:'physical',power:100,accuracy:100,priority:-3},
+    'rapid-spin':{power:50,self:{speed:1}},
+    'water-shuriken':{priority:1},'fury-cutter':{power:40},
+    magnitude:{type:'ground',category:'physical',power:70,accuracy:100},
+    present:{type:'normal',category:'physical',power:40,accuracy:90},
+    'bolt-beak':{power:85},'fishious-rend':{power:85},
+    'circle-throw':{priority:-6},
+    'bounce':{status:'paralysis',chance:30},
     'sucker-punch':{type:'dark',category:'physical',power:70,accuracy:100,priority:1,suckerPunch:true},
     'leech-seed':{type:'grass',category:'status',power:0,accuracy:90,priority:0,seed:true,leechSeed:true},
     swagger:{type:'normal',category:'status',power:0,accuracy:85,priority:0,target:{attack:2},confuse:100},
+    'last-resort':{type:'normal',category:'physical',power:140,accuracy:100,priority:0},
+    'dragon-tail':{type:'dragon',category:'physical',power:60,accuracy:90,priority:-6},
+    'sky-attack':{type:'flying',category:'physical',power:140,accuracy:90,priority:0,flinch:30},
   });
   const advanced = Object.create(null);
   const addAdvanced = (slug, rule, type, category, power, accuracy) => {
@@ -166,6 +179,8 @@ const SharedMoveEffects = (() => {
     ['fly','air','flying',90,95],['bounce','air','flying',85,85],
     ['dig','ground','ground',80,100],['dive','water','water',80,100],
   ]) addAdvanced(slug,{semi:phase},type,'physical',power,accuracy);
+  addAdvanced('phantom-force',{semi:'vanish',breakProtect:true},'ghost','physical',90,100);
+  addAdvanced('shadow-force',{semi:'vanish',breakProtect:true},'ghost','physical',120,100);
   for(const [slug,type,power] of [['future-sight','psychic',120],['doom-desire','steel',140]])
     addAdvanced(slug,{delayed:2},type,'special',power,100);
   for(const [slug,type] of [['rollout','rock'],['ice-ball','ice']])
@@ -178,7 +193,7 @@ const SharedMoveEffects = (() => {
   // Latest playable turn-based data, separate from regional learnsets.
   for(const [slug,type,category,power,accuracy,priority=0] of [
     ['brine','water','special',65,100],['venoshock','poison','special',65,100],
-    ['facade','normal','physical',70,100],['payback','dark','physical',50,100],
+    ['facade','normal','physical',70,100],['payback','dark','physical',50,100],['assurance','dark','physical',60,100],
     ['revenge','fighting','physical',60,100,-4],['avalanche','ice','physical',60,100,-4],
     ['wake-up-slap','fighting','physical',70,100],['smelling-salts','normal','physical',70,100],
     ['triple-kick','fighting','physical',10,90],['population-bomb','normal','physical',20,90],
@@ -210,7 +225,7 @@ const SharedMoveEffects = (() => {
   const protectChance = (chain) => (1 / 3) ** Math.max(0, Number(chain) || 0);
   const critChance = (slug) => {
     if (['flower-trick','frost-breath','storm-throw','surging-strikes','wicked-blow'].includes(slug)) return 1;
-    return ['slash','night-slash','leaf-blade','psycho-cut','cross-poison','shadow-claw','stone-edge','air-cutter','crabhammer','karate-chop','razor-leaf','cross-chop','drill-run','spacial-rend','attack-order','aeroblast','blaze-kick','poison-tail','snipe-shot'].includes(slug) ? 1 / 8 : 1 / 24;
+    return ['slash','night-slash','leaf-blade','psycho-cut','cross-poison','shadow-claw','stone-edge','air-cutter','crabhammer','karate-chop','razor-leaf','cross-chop','drill-run','spacial-rend','attack-order','aeroblast','blaze-kick','poison-tail','snipe-shot','sky-attack'].includes(slug) ? 1 / 8 : 1 / 24;
   };
   const normalize = (move) => {
     const rule = rules[move?.slug];
@@ -224,11 +239,23 @@ const SharedMoveEffects = (() => {
   // Stable existing behavior remains in rules above. Both clients use this matrix.
   const additions = Object.freeze({
     'fake-out': Object.freeze({firstTurn:true}),
+    'first-impression': Object.freeze({firstTurn:true}),
+    'axe-kick': Object.freeze({crashOnMiss:true}),
     'flower-trick': Object.freeze({neverMiss:true,alwaysCrit:true}),
+    'wicked-blow': Object.freeze({alwaysCrit:true}),
+    'surging-strikes': Object.freeze({alwaysCrit:true}),
+    'chip-away': Object.freeze({ignoreTargetStages:true}),
+    'darkest-lariat': Object.freeze({ignoreTargetStages:true}),
+    'jump-kick': Object.freeze({crashOnMiss:true}),
+    'high-jump-kick': Object.freeze({crashOnMiss:true}),
     'gigaton-hammer': Object.freeze({noConsecutive:true}),
     'hyper-beam': Object.freeze({recharge:true}),
     'giga-impact': Object.freeze({recharge:true}),
     'solar-beam': Object.freeze({charge:true}),
+    geomancy: Object.freeze({charge:true}),
+    'sky-attack': Object.freeze({charge:true}),
+    'freeze-shock': Object.freeze({charge:true}),
+    'ice-burn': Object.freeze({charge:true}),
     'skull-bash': Object.freeze({charge:true,chargeDefense:1}),
     toxic: Object.freeze({poisonNeverMiss:true}),
     roost: Object.freeze({roost:true}),
@@ -287,13 +314,17 @@ const SharedMoveEffects = (() => {
   const ignoresBurn = slug => slug==='facade';
   const curedTargetStatus = (slug,status) =>
     (slug==='wake-up-slap'&&status==='sleep')||(slug==='smelling-salts'&&status==='paralysis');
-  const conditionalPower = (slug,basePower,{targetHp,targetMaxHp,targetStatus,userStatus,targetActed,targetDamagedUser}={}) => {
+  const conditionalPower = (slug,basePower,{targetHp,targetMaxHp,targetStatus,userStatus,targetActed,targetDamagedUser,targetDamagedThisTurn,allyFaintedLastTurn}={}) => {
     let doubled;
     switch(slug) {
       case 'brine': doubled=targetMaxHp>0&&targetHp>=0&&targetHp*2<=targetMaxHp; break;
       case 'venoshock': doubled=matchesPoison(targetStatus); break;
       case 'facade': doubled=matchesPoison(userStatus)||userStatus==='burn'||userStatus==='paralysis'; break;
       case 'payback': doubled=targetActed===true; break;
+      case 'bolt-beak':
+      case 'fishious-rend': doubled=targetActed===false; break;
+      case 'assurance': doubled=targetDamagedThisTurn===true; break;
+      case 'retaliate': doubled=allyFaintedLastTurn===true; break;
       case 'revenge':
       case 'avalanche': doubled=targetDamagedUser===true; break;
       default: doubled=curedTargetStatus(slug,targetStatus);
@@ -336,6 +367,7 @@ const SharedMoveEffects = (() => {
     air:{gust:2,twister:2,thunder:1,hurricane:1,skyuppercut:1,'sky-uppercut':1,smackdown:1,'smack-down':1,'thousand-arrows':1},
     ground:{earthquake:2,magnitude:2},
     water:{surf:2,whirlpool:2},
+    vanish:{},
   };
   const semiMultiplier=(slug,phase)=>{
     if(!Object.hasOwn(semiHits,phase))return 1;
@@ -381,6 +413,136 @@ const SharedMoveEffects = (() => {
   return Object.freeze({version:10, alwaysHitSlug, skullBash, burnUp, canBurnUp, burnUpTypes, recoilRule, recoilSlug, recoilDamage, conditionalPower, ignoresBurn, curedTargetStatus, perHitRule, advancedRule, trapTurns, trapTick, trapBlocks, semiMultiplier, storedPower, rollingPower, ohkoChance, suckerPunchCanHit, canLeechSeed, leechSeedTick, fixedRules, incomingImmunity, weatherKind, weatherMove, movePower, healingFraction, conserveHp, secondaryKind, rules, normalize, damageBase, accuracyFactor, turns, toxicTick, confusionSelfHit, confusionDamage, protectChance, critChance});
 })();
 
+const DX_CONTACT_MOVES=new Set(["wicked-blow","surging-strikes","fishious-rend","bolt-beak","flip-turn","axe-kick","rage-fist","collision-course","gigaton-hammer","aqua-step","wave-crash","headlong-rush","dire-claw","psyblade","raging-bull","pound","karate-chop","double-slap","comet-punch","mega-punch","fire-punch","ice-punch","thunder-punch","scratch","vice-grip","guillotine","cut","wing-attack","fly","bind","slam","vine-whip","stomp","double-kick","mega-kick","jump-kick","rolling-kick","headbutt","horn-attack","fury-attack","horn-drill","tackle","body-slam","wrap","take-down","thrash","double-edge","bite","peck","drill-peck","submission","low-kick","counter","seismic-toss","strength","petal-dance","dig","quick-attack","rage","bide","lick","waterfall","clamp","skull-bash","constrict","high-jump-kick","leech-life","dizzy-punch","crabhammer","fury-swipes","hyper-fang","super-fang","slash","struggle","triple-kick","thief","flame-wheel","flail","reversal","mach-punch","feint-attack","outrage","rollout","false-swipe","spark","fury-cutter","steel-wing","return","frustration","dynamic-punch","megahorn","pursuit","rapid-spin","iron-tail","metal-claw","vital-throw","cross-chop","crunch","extreme-speed","rock-smash","fake-out","facade","focus-punch","smelling-salts","superpower","revenge","brick-break","knock-off","endeavor","dive","arm-thrust","blaze-kick","ice-ball","needle-arm","poison-fang","crush-claw","meteor-mash","astonish","shadow-punch","sky-uppercut","aerial-ace","dragon-claw","bounce","poison-tail","covet","volt-tackle","leaf-blade","wake-up-slap","hammer-arm","gyro-ball","pluck","u-turn","close-combat","payback","assurance","trump-card","wring-out","punishment","last-resort","sucker-punch","flare-blitz","force-palm","poison-jab","night-slash","aqua-tail","x-scissor","dragon-rush","drain-punch","brave-bird","giga-impact","bullet-punch","avalanche","shadow-claw","thunder-fang","ice-fang","fire-fang","shadow-sneak","zen-headbutt","rock-climb","power-whip","cross-poison","iron-head","grass-knot","bug-bite","wood-hammer","aqua-jet","head-smash","double-hit","crush-grip","shadow-force","storm-throw","heavy-slam","flame-charge","low-sweep","foul-play","chip-away","sky-drop","circle-throw","acrobatics","retaliate","dragon-tail","wild-charge","drill-run","dual-chop","heart-stamp","horn-leech","sacred-sword","razor-shell","heat-crash","steamroller","tail-slap","head-charge","gear-grind","bolt-strike","v-create","flying-press","fell-stinger","phantom-force","draining-kiss","play-rough","nuzzle","hold-back","infestation","power-up-punch","dragon-ascent","catastropika","first-impression","darkest-lariat","ice-hammer","high-horsepower","solar-blade","throat-chop","anchor-shot","lunge","fire-lash","power-trip","smart-strike","trop-kick","dragon-hammer","brutal-swing","malicious-moonsault","soul-stealing-7-star-strike","pulverizing-pancake","psychic-fangs","stomping-tantrum","accelerock","liquidation","spectral-thief","sunsteel-strike","zing-zap","multi-attack","plasma-fists","searing-sunraze-smash","lets-snuggle-forever","zippy-zap","floaty-fall","sizzly-slide","veevee-volley","double-iron-bash","shadow-rush","shadow-blitz","shadow-break","shadow-end"]);
+const DX_SOUND_MOVES=new Set(["growl","roar","sing","supersonic","screech","snore","perish-song","heal-bell","uproar","hyper-voice","metal-sound","grass-whistle","howl","bug-buzz","chatter","round","echoed-voice","relic-song","snarl","noble-roar","disarming-voice","parting-shot","boomburst","confide","sparkling-aria","clanging-scales","clangorous-soulblaze","shadow-panic","clangorous-soul","overdrive","psychic-noise","alluring-voice","torch-song"]);
+const DX_SCREENS = Object.freeze({reflect:'リフレクター','light-screen':'ひかりのかべ','aurora-veil':'オーロラベール'});
+const DX_BREAKERS=new Set(['brick-break','psychic-fangs','raging-bull']);
+const DX_EXPLOSIONS=new Set(['self-destruct','explosion','misty-explosion']);
+const DX_STRUGGLE=Object.freeze({slug:'struggle',name:'わるあがき',type:'normal',category:'physical',power:50,accuracy:100,pp:1,priority:0});
+let dxScreens=[{},{}],dxRocksCleared=[false,false];
+function dxScreenUp(side,slug){return dxScreens[side][slug]>=round}
+function dxScreenFactor(side,m,crit){
+ if(crit||DX_BREAKERS.has(m.slug))return 1;
+ return dxScreenUp(side,'aurora-veil')||dxScreenUp(side,m.category==='physical'?'reflect':'light-screen')?.5:1;
+}
+function dxCastScreen(p,m){
+ if(m.slug==='aurora-veil'&&SharedMoveEffects.weatherKind(weather)!=='snow')return say('ゆきが ふっていないので しっぱいした！');
+ if(dxScreenUp(p,m.slug))return say('すでに かべが ある！');
+ dxScreens[p][m.slug]=round+4;say(player(p)+'は '+m.name+'を はった！');
+}
+function dxBreakScreens(p){
+ for(const [s,name] of Object.entries(DX_SCREENS))if(dxScreenUp(p,s)){
+  delete dxScreens[p][s];say(player(p)+'の '+name+'が こわれた！');
+ }
+}
+function dxExpireScreens(){
+ for(const p of [0,1])for(const [slug,end] of Object.entries(dxScreens[p]))if(round>=end){
+  delete dxScreens[p][slug];say(player(p)+'の '+DX_SCREENS[slug]+'が きれた！');
+ }
+}
+function dxVolatileText(p,x){
+ const list=Object.keys(DX_SCREENS).filter(s=>dxScreenUp(p,s)).map(s=>DX_SCREENS[s]+' 残り'+(dxScreens[p][s]-round+1));
+ if(x.throatUntil>=round)list.push('音技封じ');
+ if(dxSwitchBlocked(x,current(1-p)))list.push('交代不可');
+ return list.length?'｜'+list.join('・'):'';
+}
+function dxCanSync(x,y,m){return m.slug!=='synchronoise'||dxEffectiveTypes(x).some(t=>dxEffectiveTypes(y).includes(t))}
+function dxAllyFainted(p,x){return round>1&&teams[p].some(a=>a!==x&&a.faintedRound===round-1)}
+function dxLastReady(x){
+ const rest=x.moves.filter(m=>m.slug!=='last-resort');
+ return rest.length>0&&rest.every(m=>x.usedSinceEntry?.has(m.slug||m.name));
+}
+function dxSoundBlocked(x,m){return x.throatUntil>=round&&DX_SOUND_MOVES.has(m.slug)}
+function dxUnavailable(x,m){
+ if(dxConsecutiveBlocked(x,m)||dxSoundBlocked(x,m))return true;
+ if(m.slug==='belch'&&!x.belchReady&&x.hp*2>x.maxHp)return true;
+ return !!(dxFix(m.slug).firstTurn&&x.activeTurnUsed||m.slug==='last-resort'&&!dxLastReady(x)||m.slug==='burn-up'&&!SharedMoveEffects.canBurnUp(dxEffectiveTypes(x))||m.slug==='dark-void'&&x.id!==491);
+}
+function dxFallback(x){
+ if(dxTurnLock(x)>=0||x.moves.some(m=>m.pp>0&&!dxUnavailable(x,m)))return null;
+ return x.moves.some(m=>m.pp>0&&(dxConsecutiveBlocked(x,m)||dxSoundBlocked(x,m)))?'wait':'struggle';
+}
+function dxCommandMove(x,c){return c?.kind==='struggle'?{...DX_STRUGGLE}:c?.kind==='move'?x.moves[c.index]:null}
+function dxSelfKO(m){return DX_EXPLOSIONS.has(m.slug)||m.slug==='final-gambit'}
+function dxMiss(x,m){
+ if(dxRampage(m.slug))cancelPetalDance(x);
+ if(DX_EXPLOSIONS.has(m.slug))x.hp=0;
+ if(dxFix(m.slug).crashOnMiss){
+  const loss=Math.min(x.hp,Math.max(1,Math.floor(x.maxHp/2)));
+  x.hp-=loss;say(x.name+'は けりを はずして '+loss+'ダメージ！');
+ }
+ if(!x.hp)say(x.name+'は 倒れた！');
+}
+function dxOnContact(x,y,m,other,acted){
+ if(!acted.has(other)&&y.rechargeIndex==null&&dxCommandMove(y,commands[other])?.slug==='beak-blast'&&DX_CONTACT_MOVES.has(m.slug))
+  applyStatus(x,{status:'burn'});
+}
+function dxObserveHp(x){
+ if(x.hp>0&&x.hp*2<=x.maxHp)x.belchReady=true;
+}
+function dxOnHit(p,x,y,m){
+ dxObserveHp(y);
+ if(m.slug==='fury-cutter')x.furyChain=m.power>=80?2:1;
+ if(m.slug==='smack-down'&&y.hp>0&&(y.types.includes('flying')||y.semiPhase==='air')){
+  y.grounded=true;
+  if(y.semiPhase==='air'){y.semiPhase=null;y.chargeIndex=null;y.flinched=true}
+  say(y.name+'は 地面に おとされた！');
+ }
+ if(m.slug==='rapid-spin'){
+  x.binding=null;x.leechSeeded=false;dxSpikes[p]=0;dxRocksCleared[p]=true;
+  say(x.name+'は しめつけ・やどりぎ・足元のしかけを はらった！');
+ }
+ if(y.hp<=0){
+  if(m.slug==='fell-stinger'&&x.hp>0)changeStages(x,[[0,3]]);
+  return;
+ }
+ if(['spirit-shackle','thousand-waves'].includes(m.slug)&&SharedMoveEffects.trapBlocks(dxEffectiveTypes(y))){
+  y.shackledBy=x;say(y.name+'は かげを ぬいつけられた！');
+ }
+ if(m.slug==='throat-chop'&&!(y.throatUntil>=round)){
+  y.throatUntil=round+1;say(y.name+'は 次のターン終了まで 音技が つかえない！');
+ }
+ if(m.slug==='sparkling-aria'&&y.status==='burn'){y.status=null;say(y.name+'の やけどが なおった！')}
+ if(m.slug==='clear-smog'){y.stages.fill(0);say(y.name+'の 能力変化が もとに もどった！')}
+}
+const DX_PIVOTS=new Set(['u-turn','volt-switch','flip-turn']);
+function dxChoosePivot(p,x,y){
+ const reserves=teams[p].map((mon,i)=>({mon,i})).filter(({mon})=>mon!==x&&mon.hp>0);
+ if(!reserves.length||dxSwitchBlocked(x,y))return;
+ if(cpuMode&&p===1){
+  if(storyMode||cpuDifficulty==='easy')return;
+  const i=cpuSwitchChoice(p);
+  if(i!==undefined&&dxMatchup(p,teams[p][i],y,true)>dxMatchup(p,x,y,false)+.2)return i;
+  return;
+ }
+ return new Promise(done=>{
+  const box=$('forcedChoices');
+  show(player(p)+'の交代',x.name+'を 控えと交代しますか？','そのまま戦う',()=>{box.hidden=true;done()});
+  box.innerHTML='';box.hidden=false;
+  for(const {mon,i} of reserves){
+   const button=document.createElement('button'),pic=document.createElement('img'),hp=document.createElement('small');
+   pic.src=mon.formSprite||img(mon.id);hp.textContent='HP '+mon.hp+'/'+mon.maxHp;
+   button.append(pic,mon.name,hp);
+   button.onclick=()=>{$('overlay').classList.remove('visible');box.hidden=true;done(i)};
+   box.append(button);
+  }
+ });
+}
+async function dxPivot(p,x,y){
+ const i=await dxChoosePivot(p,x,y);
+ if(i===undefined||current(p)!==x||finished)return;
+ dxLeave(x,y);active[p]=i;say(player(p)+'は '+current(p).name+'に 交代！');
+ applyStoryAceGimmick();render();showSendout(current(p));
+ if(dxEntryHazards(p))say(current(p).name+'は倒れた！');
+}
+function dxForceOut(p){
+ const x=current(p),choices=teams[p].map((a,i)=>a!==x&&a.hp>0?i:-1).filter(i=>i>=0);
+ if(!choices.length||x.gmax>0)return;
+ dxLeave(x,current(1-p));active[p]=choices[Math.floor(Math.random()*choices.length)];
+ say(x.name+'は はじきとばされた！ '+current(p).name+'が 出てきた！');
+ applyStoryAceGimmick();render();showSendout(current(p));
+ if(dxEntryHazards(p))say(current(p).name+'は倒れた！');
+}
 const DX_STAGE_KEYS=['attack','defense','special-attack','special-defense','speed','accuracy','evasion'];
 const DX_HISUI_EFFECTS=Object.freeze({
  'infernal-parade':Object.freeze({status:'burn',chance:30}),
@@ -402,14 +564,15 @@ function dxApplyStages(actor,target,m){
 function dxProtect(slug){return dxMoveRule(slug).protect||PROTECT_MOVES.has(slug)}
 function dxRecover(slug){return dxMoveRule(slug).recover||HEAL_MOVES[slug]}
 function dxRampage(slug){return dxMoveRule(slug).rampage||['petal-dance','outrage','thrash'].includes(slug)}
-function dxKnownStatus(m){return dxProtect(m.slug)||dxRecover(m.slug)||dxStages(m.slug,'self')||dxStages(m.slug,'target')||STATUS_ONLY_MOVES.has(m.slug)||dxMoveRule(m.slug).leechSeed||dxMoveRule(m.slug).confuse||dxMoveRule(m.slug).status;}
-function dxHitChance(att,def,m){return Math.min(100,stadiumAccuracy(m)*SharedMoveEffects.accuracyFactor(att.stages?.[5]||0,def.stages?.[6]||0))}
+function dxKnownStatus(m){return Object.hasOwn(DX_SCREENS,m.slug)||dxProtect(m.slug)||dxRecover(m.slug)||dxStages(m.slug,'self')||dxStages(m.slug,'target')||STATUS_ONLY_MOVES.has(m.slug)||dxMoveRule(m.slug).leechSeed||dxMoveRule(m.slug).confuse||dxMoveRule(m.slug).status;}
+function dxHitChance(att,def,m){
+ if(dxAlwaysHit(m)||m.slug==='struggle')return 100;
+ return Math.min(100,stadiumAccuracy(m)*SharedMoveEffects.accuracyFactor(att.stages?.[5]||0,dxFix(m.slug).ignoreTargetStages?0:def.stages?.[6]||0));
+}
 function dxFix(slug){return DX_DRAGON_CHARGE[slug]||SharedMoveEffects.fixedRules(slug)||{}}
 function dxAlwaysHit(m){return m.slug===STEAM_BURST||m.slug===MAGMA_AXE||!!dxFix(SharedMoveEffects.alwaysHitSlug(m)||m.slug).neverMiss}
 function dxConsecutiveBlocked(mon,m){return !!(m&&dxFix(m.slug).noConsecutive&&mon.lastRestrictedMove===m.slug)}
-function dxMayWait(mon){
- return dxTurnLock(mon)<0&&mon.moves.some(m=>m.pp>0&&dxConsecutiveBlocked(mon,m))&&!mon.moves.some(m=>m.pp>0&&!dxConsecutiveBlocked(mon,m));
-}
+function dxMayWait(mon){return dxFallback(mon)==='wait'}
 function dxPursuitIntercept(p,command){
  const own=current(p),out=current(1-p),reply=commands[1-p],reserve=reply?.kind==='switch'?teams[1-p][reply.index]:null;
  return command.kind==='move'&&own.moves[command.index]?.slug==='pursuit'&&own.moves[command.index].pp>0&&
@@ -434,11 +597,12 @@ function dxEffectiveTypes(mon){
  const base=mon.burnedUp&&!mon.terastallized?SharedMoveEffects.burnUpTypes(mon.types):mon.types;
  return mon.roosting&&base.includes('flying')?(base.length>1?base.filter(t=>t!=='flying'):['normal']):base;
 }
-function dxAdvanced(slug){return slug==='shadow-force'?DX_SHADOW_FORCE_RULE:SharedMoveEffects.advancedRule(slug)}
+function dxAdvanced(slug){return SharedMoveEffects.advancedRule(slug)}
 function dxSwitchBlocked(x,source){
- return !!(x?.binding?.source===source&&source?.hp>0&&SharedMoveEffects.trapBlocks(dxEffectiveTypes(x)));
+ return !!((x?.binding?.source===source||x?.shackledBy===source)&&source?.hp>0&&SharedMoveEffects.trapBlocks(dxEffectiveTypes(x)));
 }
 function dxLeave(x,y){
+ if(y?.shackledBy===x){y.shackledBy=null;say(y.name+'の かげが もとに もどった！')}
  if(y?.binding?.source===x){y.binding=null;say(y.name+'は とじこめから かいほうされた！')}
  clearOnSwitch(x);
 }
@@ -459,6 +623,17 @@ function dxScheduleFuture(side,source,move){
  say(source.name+'は みらいに こうげきを しかけた！');
  return true;
 }
+// Single-hit damage is shared by real moves, delayed attacks and CPU estimates.
+function dxHitDamage(x,y,m,side,eff,critical,roll){
+ const physical=m.category==='physical',attacker=m.slug==='foul-play'?y:x,slot=m.slug==='body-press'?1:physical?0:2;
+ const usesDefense=physical||['psystrike','psyshock','secret-sword'].includes(m.slug);
+ const atkStage=attacker.stages?.[slot]||0,defStage=y.stages?.[usesDefense?1:3]||0;
+ const ignore=m.slug==='light-of-ruin-zygarde',burn=x.status==='burn'&&physical&&!SharedMoveEffects.ignoresBurn(m.slug);
+ const atk=attacker.stats[slot+1]*(ignore?1:stageFactor(critical?Math.max(0,atkStage):atkStage))*(burn?.5:1);
+ const def=Math.max(1,y.stats[usesDefense?2:4]*(ignore||dxFix(m.slug).ignoreTargetStages?1:stageFactor(critical?Math.min(0,defStage):defStage))*stadiumDefenseMultiplier(y,usesDefense&&!physical?{...m,category:'physical'}:m));
+ const stab=m.slug==='struggle'?1:storyStab(x,m.type);
+ return Math.max(1,Math.floor(SharedMoveEffects.damageBase(x.level||50,m.power,atk,def)*stab*eff*stadiumDamageMultiplier(m)*(critical?1.5:1)*dxScreenFactor(side,m,critical)*roll));
+}
 function dxResolveFuture(){
  for(const p of [0,1]){
   const e=dxFuture[p];if(!e||e.round>round)continue;
@@ -468,10 +643,8 @@ function dxResolveFuture(){
   // Original user stays the attacker; an off-field user's stages were reset on departure.
   const type=factor(move.type,target,move.slug);
   if(type===0){say(move.name+'は '+target.name+'に こうかが ない！');continue}
-  const atk=source.stats[3]*stageFactor(source.stages?.[2]||0);
-  const def=Math.max(1,target.stats[4]*stageFactor(target.stages?.[3]||0)*stadiumDefenseMultiplier(target,move));
-  const crit=Math.random()<critChance(move)?1.5:1;
-  const damage=Math.min(target.hp,Math.max(1,Math.floor(SharedMoveEffects.damageBase(source.level||50,move.power,atk,def)*storyStab(source,move.type)*type*stadiumDamageMultiplier(move)*crit*(.85+Math.random()*.15))));
+  const crit=Math.random()<critChance(move);
+  const damage=Math.min(target.hp,dxHitDamage(source,target,move,p,type,crit,.85+Math.random()*.15));
   target.hp-=damage;
   if(damage>0)dxCountRageHits(target);
   say(move.name+'が '+target.name+'に 命中！ '+damage+'ダメージ！');
@@ -514,7 +687,7 @@ function dxCountRageHits(target,hits=1){
 function dxSpecializedMove(m,x,y,owner){
  const variant=SharedMoveEffects.weatherMove(m.slug,weather)||{};
  const advanced=dxAdvanced(m.slug);
- const power=dxScalingGhostPower(m.slug,x,owner)??(m.slug==='dragon-energy'?Math.max(1,Math.floor(150*x.hp/Math.max(1,x.maxHp))):advanced.stored?SharedMoveEffects.storedPower(x.stages||[]):advanced.rolling?SharedMoveEffects.rollingPower(x.rolling?.count||0,!!x.defenseCurl):SharedMoveEffects.movePower(m.slug,m.power,x.hp,x.maxHp,y.status,weather));
+ const power=(m.slug==='fury-cutter'?40*2**(x.furyChain||0):dxScalingGhostPower(m.slug,x,owner))??(m.slug==='dragon-energy'?Math.max(1,Math.floor(150*x.hp/Math.max(1,x.maxHp))):advanced.stored?SharedMoveEffects.storedPower(x.stages||[]):advanced.rolling?SharedMoveEffects.rollingPower(x.rolling?.count||0,!!x.defenseCurl):SharedMoveEffects.movePower(m.slug,m.power,x.hp,x.maxHp,y.status,weather));
  return {...m,...variant,power};
 }
 const names=['フシギダネ','フシギソウ','フシギバナ','ヒトカゲ','リザード','リザードン','ゼニガメ','カメール','カメックス','キャタピー','トランセル','バタフリー','ビードル','コクーン','スピアー','ポッポ','ピジョン','ピジョット','コラッタ','ラッタ','オニスズメ','オニドリル','アーボ','アーボック','ピカチュウ','ライチュウ','サンド','サンドパン','ニドラン♀','ニドリーナ','ニドクイン','ニドラン♂','ニドリーノ','ニドキング','ピッピ','ピクシー','ロコン','キュウコン','プリン','プクリン','ズバット','ゴルバット','ナゾノクサ','クサイハナ','ラフレシア','パラス','パラセクト','コンパン','モルフォン','ディグダ','ダグトリオ','ニャース','ペルシアン','コダック','ゴルダック','マンキー','オコリザル','ガーディ','ウインディ','ニョロモ','ニョロゾ','ニョロボン','ケーシィ','ユンゲラー','フーディン','ワンリキー','ゴーリキー','カイリキー','マダツボミ','ウツドン','ウツボット','メノクラゲ','ドククラゲ','イシツブテ','ゴローン','ゴローニャ','ポニータ','ギャロップ','ヤドン','ヤドラン','コイル','レアコイル','カモネギ','ドードー','ドードリオ','パウワウ','ジュゴン','ベトベター','ベトベトン','シェルダー','パルシェン','ゴース','ゴースト','ゲンガー','イワーク','スリープ','スリーパー','クラブ','キングラー','ビリリダマ','マルマイン','タマタマ','ナッシー','カラカラ','ガラガラ','サワムラー','エビワラー','ベロリンガ','ドガース','マタドガス','サイホーン','サイドン','ラッキー','モンジャラ','ガルーラ','タッツー','シードラ','トサキント','アズマオウ','ヒトデマン','スターミー','バリヤード','ストライク','ルージュラ','エレブー','ブーバー','カイロス','ケンタロス','コイキング','ギャラドス','ラプラス','メタモン','イーブイ','シャワーズ','サンダース','ブースター','ポリゴン','オムナイト','オムスター','カブト','カブトプス','プテラ','カビゴン','フリーザー','サンダー','ファイヤー','ミニリュウ','ハクリュー','カイリュー','ミュウツー','ミュウ'];
@@ -949,7 +1122,7 @@ $('allGens').onclick=()=>document.querySelectorAll('.gencheck').forEach(x=>x.che
 $('homeChanges').onclick=()=>{hidePages();$('changesPage').classList.remove('hide');window.scrollTo(0,0)};
 document.querySelectorAll('.goHome').forEach(b=>b.onclick=showHome);
 
-const CPU_DIFFICULTY_HELP={easy:'技をほぼランダムに選ぶよ。はじめての対戦におすすめ！',normal:'タイプ相性や技の威力を考えて攻撃するよ。ときどき違う技も使うよ。',hard:'タイプ相性やHPを考え、交代・回復・メガシンカ・キョダイマックスも使うよ。'};
+const CPU_DIFFICULTY_HELP={easy:'技をほぼランダムに選ぶよ。はじめての対戦におすすめ！',normal:'タイプ相性や技の威力を考えて攻撃するよ。ときどき違う技も使うよ。',hard:'相性・先制・能力アップや相手の攻撃を考えて、交代・回復・メガシンカ・キョダイマックスも使うよ。'};
 function updateCpuDifficultyHelp(){$('cpuDifficultyHelp').textContent=CPU_DIFFICULTY_HELP[$('cpuDifficulty').value]||CPU_DIFFICULTY_HELP.normal}
 $('cpuDifficulty').addEventListener('change',updateCpuDifficultyHelp);
 function chooseMegaVariant(x,p){
@@ -1036,7 +1209,7 @@ function resetPickerView(){
 }
 $('confirmPick').onclick=async()=>{if(picker===0&&!cpuMode){picker=1;resetPickerView();renderPick();window.scrollTo(0,0)}else{let btn=$('confirmPick');btn.disabled=true;btn.textContent='6匹を準備中…';try{if(storyMode)await pickStoryTeam();else if(cpuMode)await pickCpuTeam();await fetchSelected();start()}catch(e){$('loadMsg').textContent='⚠ '+e.message;alert('バトル開始エラー：'+e.message);console.error(e);btn.disabled=false}finally{btn.textContent='決定'}}};
 // v1.7.4: ポケモンごとのレベルアップ習得技をPokéAPIから取得（Lv.100までの習得技）。
-const MOVE_CACHE_KEY='parentbattle-levelmoves-v475';
+const MOVE_CACHE_KEY='parentbattle-levelmoves-v4110';
 let levelMoveCache={};try{levelMoveCache=JSON.parse(localStorage.getItem(MOVE_CACHE_KEY)||'{}')}catch(e){}
 const DX_CROSS_PARTNER=Object.freeze({'fusion-flare':'fusion-bolt','fusion-bolt':'fusion-flare'});
 const DX_DRAGON_CHARGE=Object.freeze({
@@ -1066,7 +1239,7 @@ function dxDragonMoves(id,form){
   id===646&&form==='kyurem-black'?['freeze-shock','fusion-bolt','dragon-claw','ice-beam']:null;
  return slugs?.map(slug=>decorateMove({...DX_DRAGON_MOVE_DATA[slug]}))||null;
 }
-const preferredMoves=new Set(['petal-dance','outrage','thrash','thunderbolt','flamethrower','hydro-pump','psychic','shadow-ball','earthquake','dragon-claw','air-slash','aura-sphere','close-combat','play-rough','water-shuriken','behemoth-blade','behemoth-bash','volt-tackle','quick-attack','iron-tail','moonblast','ice-beam','dark-pulse','leaf-blade','sludge-bomb','extreme-speed','surf','thunder','fire-blast']);
+const preferredMoves=new Set(['focus-punch','last-resort','synchronoise','sky-attack','reflect','light-screen','aurora-veil','brick-break','retaliate','assurance','dragon-tail','signal-beam','silver-wind','ominous-wind','extrasensory','will-o-wisp','explosion','petal-dance','outrage','thrash','thunderbolt','flamethrower','hydro-pump','psychic','shadow-ball','earthquake','dragon-claw','air-slash','aura-sphere','close-combat','play-rough','water-shuriken','behemoth-blade','behemoth-bash','volt-tackle','quick-attack','iron-tail','moonblast','ice-beam','dark-pulse','leaf-blade','sludge-bomb','extreme-speed','surf','thunder','fire-blast']);
 const SIGNATURE_MOVES={
  979:['rage-fist'],902:['last-respects'],972:['last-respects'],
   150:['psystrike'],384:['dragon-ascent'],483:['roar-of-time'],484:['spacial-rend'],487:['shadow-force'],
@@ -1091,7 +1264,6 @@ const STARTER_FINALS={
  water:new Set([9,160,260,395,503,658,730,818,914])
 };
 const ESPATHRA_LUMINA=Object.freeze({slug:'lumina-crash',name:'ルミナコリジョン',type:'psychic',category:'special',power:80,accuracy:100,pp:10,priority:0});
-const DX_SHADOW_FORCE_RULE=Object.freeze({semi:'shadow'});
 const DX_ADDED_SIGNATURE_RULES=Object.freeze({
  'dark-void':Object.freeze({status:'sleep',chance:100}),
  'fleur-cannon':Object.freeze({self:Object.freeze({'special-attack':-2})})
@@ -1170,7 +1342,7 @@ function ensureDxSignature(id,moves){
  const out=[...moves];out[slot]={...signature};return out;
 }
 function requiredMoveSlugs(id){let a=[...(SIGNATURE_MOVES[id]||[])];for(const [type,ids] of Object.entries(STARTER_FINALS))if(ids.has(id))a.push({grass:'frenzy-plant',fire:'blast-burn',water:'hydro-cannon'}[type]);return [...new Set(a)]}
-// v1.8.4: 溜め・反動休みは省略して即時攻撃。複数ターン管理が不可欠な技は除外。
+// Fixed damage and moves without a DX implementation.
 const FIXED_DAMAGE_MOVES={
  'dragon-rage':{kind:'fixed',value:40,label:'40ダメージ固定'},
  'sonic-boom':{kind:'fixed',value:20,label:'20ダメージ固定'},
@@ -1183,16 +1355,15 @@ const FIXED_DAMAGE_MOVES={
  'final-gambit':{kind:'selfhp',label:'自分の残りHP分のダメージ（自分はひんし）'}
 };
 const EXCLUDED_MOVE_SLUGS=new Set([
- 'final-gambit','bide',
- 'bounce','phantom-force',
+ 'bide',
  'uproar','rampage',
  'wish','yawn','perish-song',
  'sleep-talk','snore','substitute','endure','counter','mirror-coat',
- 'metal-burst','focus-punch','shell-trap','beak-blast','last-resort',
+ 'metal-burst','shell-trap',
  'reversal','flail','gyro-ball','electro-ball','power-trip','heavy-slam','heat-crash',
- 'low-kick','grass-knot','crush-grip','wring-out','trump-card','spit-up','present','magnitude',
- 'ohko','destiny-bond','grudge','self-destruct','explosion',
- 'memento','healing-wish','lunar-dance','steel-beam','mind-blown','misty-explosion',
+ 'low-kick','grass-knot','crush-grip','wring-out','trump-card','spit-up',
+ 'ohko','destiny-bond','grudge',
+ 'memento','healing-wish','lunar-dance','steel-beam','mind-blown',
  'struggle','transform','metronome','assist','copycat','mirror-move','sketch'
 ]);
 // HP absorption: recover a fraction of the HP actually lost by the target.
@@ -1218,7 +1389,11 @@ function specialDamage(m,attacker,defender){
  if(rule.kind==='selfhp')return attacker.hp;
  return null;
 }
-function movePowerText(m){return (m.slug===MAGMA_AXE||OHKO_MOVES.has(m.slug)?'一撃必殺':FIXED_DAMAGE_MOVES[m.slug]?.label)||('威力'+m.power+(MULTI_HIT_MOVES[m.slug]?' × 連続':'')+(SharedMoveEffects.recoilRule(m).percent?' / 反動あり':'')+(DRAIN_MOVES[m.slug]?' / HP吸収':''))}
+function movePowerText(m){
+ if(m.slug==='magnitude')return '威力10〜150';
+ if(m.slug==='present')return '威力40〜120 / 回復あり';
+ if(m.category==='status')return '変化技';
+ return (m.slug===MAGMA_AXE||OHKO_MOVES.has(m.slug)?'一撃必殺':FIXED_DAMAGE_MOVES[m.slug]?.label)||('威力'+m.power+(MULTI_HIT_MOVES[m.slug]?' × 連続':'')+(SharedMoveEffects.recoilRule(m).percent?' / 反動あり':'')+(DRAIN_MOVES[m.slug]?' / HP吸収':''))}
 // v1.9.3: simplified battle effects (stat stages, recovery, protect, flinch, critical hits).
 const STAGE_NAMES=['こうげき','ぼうぎょ','とくこう','とくぼう','すばやさ','命中','回避'];
 const STAGE_MOVES={
@@ -1238,6 +1413,7 @@ const HIGH_CRIT_MOVES=new Set(['slash','night-slash','leaf-blade','stone-edge','
 const ALWAYS_CRIT_MOVES=new Set(['flower-trick','frost-breath','storm-throw','surging-strikes','wicked-blow']);
 function stageFactor(v){return v>=0?(2+v)/2:2/(2-v)}
 function changeStages(x,changes){let msgs=[];for(const [i,n] of changes){const old=x.stages[i]||0;x.stages[i]=Math.max(-6,Math.min(6,old+n));if(x.stages[i]!==old)msgs.push(STAGE_NAMES[i]+'が'+(n>0?'上がった！':'下がった！'))}if(msgs.length)say(x.name+'の '+msgs.join(' '));return msgs.length>0}
+function dxFlinchChance(m){return dxMoveRule(m.slug).flinch??(FLINCH_MOVES[m.slug]||0)*100}
 function critChance(m){return ['triple-arrows','ivy-cudgel'].includes(m.slug)?1/8:SharedMoveEffects.critChance(m.slug)}
 const STATUS_EFFECTS={
  'flamethrower':['burn',.10],'fire-blast':['burn',.10],'ember':['burn',.10],
@@ -1257,7 +1433,54 @@ const STATUS_ONLY_MOVES=new Set(['toxic','will-o-wisp','thunder-wave','sleep-pow
 const STATUS_JP={toxic:'もうどく',poison:'どく',burn:'やけど',paralysis:'まひ',sleep:'ねむり',freeze:'こおり'};
 const DX_PURSUIT=Object.freeze({slug:'pursuit',name:'おいうち',type:'dark',category:'physical',power:40,accuracy:100,pp:20,priority:0});
 const DX_STAGED_MOVE_SLUGS=new Set(['brine','venoshock','facade','payback','revenge','avalanche','wake-up-slap','smelling-salts','triple-kick','population-bomb']);
+// Local metadata for effect moves. Learnset eligibility still comes from each form.
+const DX_EFFECT_MOVES=Object.freeze(Object.fromEntries([
+ ["focus-punch","きあいパンチ","fighting","physical",150,100,20,-3],
+ ["wicked-blow","あんこくきょうだ","dark","physical",80,100,5,0],
+ ["surging-strikes","すいりゅうれんだ","water","physical",25,100,5,0],
+ ["signal-beam","シグナルビーム","bug","special",75,100,15,0],
+ ["silver-wind","ぎんいろのかぜ","bug","special",60,100,5,0],
+ ["extrasensory","じんつうりき","psychic","special",80,100,20,0],
+ ["freeze-dry","フリーズドライ","ice","special",70,100,20,0],
+ ["muddy-water","だくりゅう","water","special",90,85,10,0],
+ ["ominous-wind","あやしいかぜ","ghost","special",60,100,5,0],
+ ["will-o-wisp","おにび","fire","status",0,85,15,0],
+ ["last-resort","とっておき","normal","physical",140,100,5,0],
+ ["dragon-tail","ドラゴンテール","dragon","physical",60,90,10,-6],
+ ["sky-attack","ゴッドバード","flying","physical",140,90,5,0],
+ ["phantom-force","ゴーストダイブ","ghost","physical",90,100,10,0],
+ ["shadow-force","シャドーダイブ","ghost","physical",120,100,5,0],
+ ["assurance","ダメおし","dark","physical",60,100,10,0],
+ ["bolt-beak","でんげきくちばし","electric","physical",85,100,10,0],
+ ["fishious-rend","エラがみ","water","physical",85,100,10,0],
+ ["retaliate","かたきうち","normal","physical",70,100,5,0],
+ ["synchronoise","シンクロノイズ","psychic","special",120,100,10,0],
+ ["psychic-fangs","サイコファング","psychic","physical",85,100,10,0],
+ ["brick-break","かわらわり","fighting","physical",75,100,15,0],
+ ["reflect","リフレクター","psychic","status",0,100,20,0],
+ ["light-screen","ひかりのかべ","psychic","status",0,100,30,0],
+ ["aurora-veil","オーロラベール","ice","status",0,100,20,0],
+ ["throat-chop","じごくづき","dark","physical",80,100,15,0],
+ ["sparkling-aria","うたかたのアリア","water","special",90,100,10,0],
+ ["beak-blast","くちばしキャノン","flying","physical",100,100,15,-3],
+ ["spirit-shackle","かげぬい","ghost","physical",80,100,10,0],
+ ["first-impression","であいがしら","bug","physical",90,100,10,2],
+ ["rapid-spin","こうそくスピン","normal","physical",50,100,40,0],
+ ["sucker-punch","ふいうち","dark","physical",70,100,5,1],
+ ["self-destruct","じばく","normal","physical",200,100,5,0],
+ ["explosion","だいばくはつ","normal","physical",250,100,5,0],
+ ["misty-explosion","ミストバースト","fairy","special",100,100,5,0],
+ ["final-gambit","いのちがけ","fighting","special",0,100,5,0]
+].map(([slug,name,type,category,power,accuracy,pp,priority])=>[slug,Object.freeze({slug,name,type,category,power,accuracy,pp,priority})])));
+// Presets and offline substitutes can have only a Japanese move name.
+const DX_PRESET_SLUGS=Object.freeze({
+ 'ドラゴンクロー':'dragon-claw','げきりん':'outrage','ストーンエッジ':'stone-edge','アイアンテール':'iron-tail','エアスラッシュ':'air-slash','だいもんじ':'fire-blast','ハイドロポンプ':'hydro-pump','ラスターカノン':'flash-cannon','ギガドレイン':'giga-drain','しんそく':'extreme-speed','インファイト':'close-combat','みずしゅりけん':'water-shuriken','あくのはどう':'dark-pulse','じゃれつく':'play-rough','ムゲンダイビーム':'eternabeam',
+ ...Object.fromEntries(Object.values(DX_EFFECT_MOVES).map(m=>[m.name,m.slug])),
+ 'たいあたり':'tackle','でんこうせっか':'quick-attack','のしかかり':'body-slam','かえんほうしゃ':'flamethrower','なみのり':'surf','10まんボルト':'thunderbolt','エナジーボール':'energy-ball','れいとうビーム':'ice-beam','ヘドロばくだん':'sludge-bomb','じしん':'earthquake','サイコキネシス':'psychic','シザークロス':'x-scissor','いわなだれ':'rock-slide','シャドーボール':'shadow-ball','りゅうのはどう':'dragon-pulse','かみくだく':'crunch','アイアンヘッド':'iron-head','マジカルシャイン':'dazzling-gleam',
+
+});
 function decorateMove(m){
+ if(!m.slug&&Object.hasOwn(DX_PRESET_SLUGS,m.name))m={...m,slug:DX_PRESET_SLUGS[m.name]};
  if(!m.slug&&Object.hasOwn(DX_ANTI_DYNAMAX_BY_NAME,m.name))m={...m,slug:DX_ANTI_DYNAMAX_BY_NAME[m.name]};
  if(!m.slug&&m.name==='サイコブレイク')m={...m,slug:'psystrike'};
  if(DX_ADDED_SIGNATURES.has(m.slug))m={...m,...DX_ADDED_SIGNATURE_METADATA[m.slug]};
@@ -1274,7 +1497,7 @@ function decorateMove(m){
  const status=rule.status?{status:rule.status,chance:(rule.chance??100)/100}:(effect?{status:effect[0],chance:effect[1]}:{});
  return {...m,...status,...overrides};
 }
-async function getMove(slug){if(DX_ANTI_DYNAMAX_MOVES.has(slug))return decorateMove({...DX_ANTI_DYNAMAX_METADATA[slug]});if(DX_HISUI_SIGNATURES.has(slug))return decorateMove({...DX_HISUI_ROWS[slug]});if(DX_ADDED_SIGNATURES.has(slug))return decorateMove({...DX_ADDED_SIGNATURE_METADATA[slug]});if(slug===DX_PURSUIT.slug)return {...DX_PURSUIT};const signature=Object.values(DX_SIGNATURE_FALLBACKS).find(m=>m.slug===slug);if(signature)return decorateMove({...signature});if(slug==='burn-up')return {...SharedMoveEffects.burnUp};if(slug==='skull-bash')return {...SharedMoveEffects.skullBash};if(slug==='petal-dance')return {slug,name:'はなびらのまい',type:'grass',power:120,pp:10,accuracy:100,category:'special',priority:0};let r=await fetch('https://pokeapi.co/api/v2/move/'+slug+'/');if(!r.ok)throw Error('技取得失敗 '+slug);let d=await r.json();return decorateMove({slug,name:d.names.find(n=>n.language.name==='ja-Hrkt')?.name||d.names.find(n=>n.language.name==='ja')?.name||slug,type:d.type.name,power:d.power||0,pp:d.pp||5,accuracy:d.accuracy??100,category:d.damage_class.name,priority:d.priority||0})}
+async function getMove(slug){if(Object.hasOwn(DX_EFFECT_MOVES,slug))return decorateMove({...DX_EFFECT_MOVES[slug]});if(DX_ANTI_DYNAMAX_MOVES.has(slug))return decorateMove({...DX_ANTI_DYNAMAX_METADATA[slug]});if(DX_HISUI_SIGNATURES.has(slug))return decorateMove({...DX_HISUI_ROWS[slug]});if(DX_ADDED_SIGNATURES.has(slug))return decorateMove({...DX_ADDED_SIGNATURE_METADATA[slug]});if(slug===DX_PURSUIT.slug)return {...DX_PURSUIT};const signature=Object.values(DX_SIGNATURE_FALLBACKS).find(m=>m.slug===slug);if(signature)return decorateMove({...signature});if(slug==='burn-up')return {...SharedMoveEffects.burnUp};if(slug==='skull-bash')return {...SharedMoveEffects.skullBash};if(slug==='petal-dance')return {slug,name:'はなびらのまい',type:'grass',power:120,pp:10,accuracy:100,category:'special',priority:0};let r=await fetch('https://pokeapi.co/api/v2/move/'+slug+'/');if(!r.ok)throw Error('技取得失敗 '+slug);let d=await r.json();return decorateMove({slug,name:d.names.find(n=>n.language.name==='ja-Hrkt')?.name||d.names.find(n=>n.language.name==='ja')?.name||slug,type:d.type.name,power:d.power||0,pp:d.pp||5,accuracy:d.accuracy??100,category:d.damage_class.name,priority:d.priority||0})}
 // v4.9.3: 可能な限り両方のタイプの攻撃技を確保する（専用技は優先して残す）。
 function hasSameTypeAttack(ms,type){return ms.some(m=>m.type===type&&m.category!=='status'&&m.power>0)}
 function ensureTypeCoverage(moves,types,options,protectedSlugs=[]){
@@ -1323,31 +1546,24 @@ async function fetchLevelMoves(id,pokemonData){
  const reserved=[...new Set([...(eligible('petal-dance')?['petal-dance']:[]),...requiredMoveSlugs(id)])].slice(0,4);
  const ownTypes=pokemonData.types.map(t=>t.type.name);
  // Only actual form-specific level-up moves qualify. Keep space for both offensive types.
- const additions=['pursuit','skull-bash','burn-up','sucker-punch','leech-seed','fire-spin','bind','wrap','whirlpool','sand-tomb','magma-storm','infestation','snap-trap','thunder-cage','clamp','fly','dig','dive','future-sight','doom-desire','rollout','ice-ball','stored-power','fissure','guillotine','horn-drill','sheer-cold'].filter(eligible).slice(0,Math.max(0,4-ownTypes.length-reserved.length));
- if([...reserved,...additions].every(slug=>levelMoveCache[key]?.some(m=>m.slug===slug))&&levelMoveCache[key]?.length===4&&levelMoveCache[key].every(supportedMove) && pokemonData.types.every(t=>hasSameTypeAttack(levelMoveCache[key],t.type.name)))return levelMoveCache[key];
+ const additions=['wicked-blow','surging-strikes','beak-blast','first-impression','fishious-rend','bolt-beak','freeze-dry','psychic-fangs','throat-chop','phantom-force','rapid-spin','pursuit','skull-bash','burn-up','sucker-punch','leech-seed','fire-spin','bind','wrap','whirlpool','sand-tomb','magma-storm','infestation','snap-trap','thunder-cage','clamp','fly','dig','dive','future-sight','doom-desire','rollout','ice-ball','stored-power','fissure','guillotine','horn-drill','sheer-cold'].filter(eligible).slice(0,Math.max(0,4-ownTypes.length-reserved.length));
+ if([...reserved,...additions].every(slug=>levelMoveCache[key]?.some(m=>m.slug===slug))&&levelMoveCache[key]?.length===4&&levelMoveCache[key].every(supportedMove) && pokemonData.types.every(t=>hasSameTypeAttack(levelMoveCache[key],t.type.name)))return levelMoveCache[key].map(decorateMove);
  const candidates=pokemonData.moves.map(entry=>{
    const versions=entry.version_group_details.filter(v=>v.move_learn_method.name==='level-up'&&v.level_learned_at<=100);
    if(!versions.length)return null;
    return {slug:entry.move.name,level:Math.max(...versions.map(v=>v.level_learned_at))};
  }).filter(Boolean);
  candidates.sort((a,b)=>Number(preferredMoves.has(b.slug))-Number(preferredMoves.has(a.slug))||b.level-a.level);
- const output=[];
- for(const slug of [...reserved,...additions].filter(slug=>!EXCLUDED_MOVE_SLUGS.has(slug))){try{const m=await getMove(slug);if(supportedMove(m)&&!output.some(x=>x.slug===m.slug))output.push(m)}catch(e){console.warn('専用技取得失敗',slug,e)}}
- // ステータス技も候補だが、まず攻撃技を中心に4枠を組む。
- for(const c of candidates.slice(0,32)){
-   if(output.length>=4)break;
-   try{const r=await fetch('https://pokeapi.co/api/v2/move/'+c.slug+'/');if(!r.ok)continue;const d=await r.json();
-     const name=d.names.find(n=>n.language.name==='ja-Hrkt')?.name||d.names.find(n=>n.language.name==='ja')?.name||c.slug;
-     const category=d.damage_class.name;
-     if((category==='status'&&!dxKnownStatus({slug:c.slug}))||EXCLUDED_MOVE_SLUGS.has(c.slug)||(d.power===null&&category!=='status'&&!FIXED_DAMAGE_MOVES[c.slug]&&!dxMoveRule(c.slug).fixedLevel&&!OHKO_MOVES.has(c.slug)))continue;
-     if(!output.some(m=>m.slug===c.slug))output.push(decorateMove({name,type:d.type.name,power:d.power||0,pp:d.pp||5,accuracy:d.accuracy??100,category,priority:d.priority||0,slug:c.slug}));
-   }catch(e){console.warn('技データ取得に失敗',c.slug,e)}
- }
- // 攻撃技が4つ未満のポケモンには、実際のレベルアップ技の変化技を補充する。
- if(output.length<4)for(const c of candidates){if(output.length>=4)break;if(output.some(m=>m.slug===c.slug)||EXCLUDED_MOVE_SLUGS.has(c.slug))continue;
-   try{const r=await fetch('https://pokeapi.co/api/v2/move/'+c.slug+'/');if(!r.ok)continue;const d=await r.json();
-   const name=d.names.find(n=>n.language.name==='ja-Hrkt')?.name||d.names.find(n=>n.language.name==='ja')?.name||c.slug;
-   if(d.damage_class.name==='status'||d.power>0||FIXED_DAMAGE_MOVES[c.slug]||OHKO_MOVES.has(c.slug))output.push(decorateMove({name,type:d.type.name,power:d.power||0,pp:d.pp||5,accuracy:d.accuracy??100,category:d.damage_class.name,priority:d.priority||0,slug:c.slug}));}catch(e){}
+ const output=[],lookedUp=new Map();
+ const lookup=slug=>{
+  if(!lookedUp.has(slug))lookedUp.set(slug,getMove(slug).catch(e=>{console.warn('技取得失敗',slug,e);return null}));
+  return lookedUp.get(slug);
+ };
+ // Apply the same effects and validity checks to signatures, level moves and coverage.
+ for(const slug of new Set([...reserved,...additions,...candidates.map(c=>c.slug)])){
+  if(output.length>=4)break;
+  if(EXCLUDED_MOVE_SLUGS.has(slug))continue;
+  const m=await lookup(slug);if(m&&supportedMove(m))output.push(m);
  }
  // Lv.100までに覚える技が4つ未満の場合のみ、暫定技で不足枠を埋める。
  const fallback=automaticMoves(id,pokemonData.types.map(t=>t.type.name));
@@ -1358,7 +1574,7 @@ async function fetchLevelMoves(id,pokemonData){
   if(hasSameTypeAttack(output,type))continue;
   for(const c of candidates){
    if(output.some(m=>m.slug===c.slug)||EXCLUDED_MOVE_SLUGS.has(c.slug))continue;
-   try{const m=await getMove(c.slug);if(m.type===type&&m.category!=='status'&&m.power>0&&supportedMove(m)){extras.push(m);break}}catch(e){}
+   const m=await lookup(c.slug);if(m&&m.type===type&&m.category!=='status'&&m.power>0&&supportedMove(m)){extras.push(m);break}
   }
  }
  const required=[...reserved,...additions];
@@ -1527,10 +1743,7 @@ if(kind==='mega'){x.mega=true;x.burnedUp=false;if(x.id===718){x.name='メガジ�
 function tickGmax(){for(let team of teams)for(let x of team){if(x.gmax>0){x.gmax--;if(x.gmax===0){x.specialSprite=null;x.maxHp=x.baseMaxHp;x.hp=x.hp>0?Math.max(1,Math.ceil(x.hp/2)):0;say(`${x.name}は もとの大きさにもどった！`)}}}}
 function applyStatus(x,m){
  if(!m.status||x.status||x.hp<=0||((m.chance??1)<1&&Math.random()>=(m.chance??1)))return;
- if(m.status==='burn'&&dxEffectiveTypes(x).includes('fire'))return;
- if(m.status==='freeze'&&dxEffectiveTypes(x).includes('ice'))return;
- if((m.status==='poison'||m.status==='toxic')&&(dxEffectiveTypes(x).includes('poison')||dxEffectiveTypes(x).includes('steel')))return;
- if(m.status==='paralysis'&&dxEffectiveTypes(x).includes('electric'))return;
+ if(!dxStatusAllowed(x,m.status))return;
  x.status=m.status;x.toxicTurns=0;x.sleepTurns=m.status==='sleep'?SharedMoveEffects.turns('sleep'):0;
  say(`${x.name}は ${STATUS_JP[x.status]} になった！`);
 }
@@ -1539,9 +1752,9 @@ function afterTurnStatus(){for(let p=0;p<2;p++){const x=current(p);if(!x||x.hp<=
  const d=x.status==='toxic'?SharedMoveEffects.toxicTick(x.maxHp,x.toxicTurns):Math.max(1,Math.floor(x.maxHp*(x.status==='poison'?1/8:1/16)));
  x.hp=Math.max(0,x.hp-d);say(`${x.name}は ${STATUS_JP[x.status]} で ${d}ダメージ！`);
 }}}
-function clearOnSwitch(x){gosaRevert(x);x.stages=[0,0,0,0,0,0,0];x.protectChain=0;x.confusionTurns=0;x.rampage=null;x.toxicTurns=0;x.activeTurnUsed=false;x.chargeIndex=null;x.rechargeIndex=null;x.roosting=false;x.leechSeeded=false;x.binding=null;x.semiPhase=null;x.rolling=null;x.defenseCurl=false;x.burnedUp=false;x.lastRestrictedMove=null}
+function clearOnSwitch(x){gosaRevert(x);x.shackledBy=null;x.grounded=false;x.furyChain=0;x.throatUntil=0;x.usedSinceEntry=null;x.protect=false;x.flinched=false;x.stages=[0,0,0,0,0,0,0];x.protectChain=0;x.confusionTurns=0;x.rampage=null;x.toxicTurns=0;x.activeTurnUsed=false;x.chargeIndex=null;x.rechargeIndex=null;x.roosting=false;x.leechSeeded=false;x.binding=null;x.semiPhase=null;x.rolling=null;x.defenseCurl=false;x.burnedUp=false;x.lastRestrictedMove=null}
 function dxAttackIntent(owner,acted){
- const cmd=commands[owner], target=current(owner), move=cmd?.kind==='move'?target.moves[cmd.index]:null;
+ const cmd=commands[owner], target=current(owner), move=dxCommandMove(target,cmd);
  return SharedMoveEffects.suckerPunchCanHit(move,acted.has(owner),target.rechargeIndex!=null);
 }
 function dxEndSeeds(){
@@ -1557,23 +1770,6 @@ function confuse(x,exhausted=false){if(x.confusionTurns>0||x.hp<=0)return false;
 function rampageMoveIndex(x){return x?.rampage?.slug?x.moves.findIndex(m=>m.slug===x.rampage.slug):-1}
 function cancelPetalDance(x){if(rampageMoveIndex(x)>=0){const confuseLast=x.rampage.remaining===1;x.rampage=null;if(confuseLast)confuse(x,true)}}
 function completePetalDance(x,m){if(rampageMoveIndex(x)<0)x.rampage={slug:m.slug,remaining:SharedMoveEffects.turns('rampage')};if(--x.rampage.remaining<=0){x.rampage=null;confuse(x,true)}}
-async function finishConfusionKO(p,x){
- say(x.name+'は倒れた！');await pause(400);
- dxProcessInterruptedRound(p);
-}
-function dxProcessInterruptedRound(defaultForced){
- dxResolveFuture();
- const living=[alive(0),alive(1)];
- commands=[null,null];busy=false;
- if(!living[0]||!living[1]){
-  finished=true;
-  if(!living[0]&&!living[1]){render();show('🤝 引き分け！','両チームのポケモンがすべて倒れた！','タイトルへ',()=>location.reload());return}
-  const winner=living[0]?0:1;wins[winner]++;saveWinnerTeam(winner);
-  if(!cpuMode)localStorage.setItem(WINSKEY,JSON.stringify(wins));
-  render();showVictory(winner);return;
- }
- forced=current(defaultForced).hp<=0?defaultForced:1-defaultForced;phase=forced;render();showForcedSwitch();
-}
 function oneHitKO(m,x,y){return Math.random()<SharedMoveEffects.ohkoChance(x.level||50,y.level||50,dxEffectiveTypes(x),dxEffectiveTypes(y),m.slug,y.gmax>0)}
 function chooseMoves(){let x=current(phase), pool=[...x.types.map(move),...Object.keys(movesByType).map(move),...fallbackMoves,{name:'でんじは',type:'electric',power:0,accuracy:90,category:'status',status:'paralysis'},{name:'どくどく',type:'poison',power:0,accuracy:90,category:'status',status:'poison'},{name:'おにび',type:'fire',power:0,accuracy:85,category:'status',status:'burn'}];let text=pool.map((m,i)=>`${i+1}: ${m.name}`).join('\n');let answer=prompt(`${x.name}の技を4つ選ぼう。番号をカンマで区切って入力（例: 1,2,3,4）\n※候補は簡易リストです。`,text);if(!answer)return;let ids=answer.split(/[,、，\s]+/).map(Number);if(ids.length!==4||ids.some(n=>!Number.isInteger(n)||n<1||n>pool.length)){alert('番号を4つ選んでね');return}x.moves=ids.map(n=>({...pool[n-1],pp:15}));let saved={};try{saved=JSON.parse(localStorage.getItem('parentbattle-moves-v15')||'{}')}catch(e){}saved[x.id]=x.moves;localStorage.setItem('parentbattle-moves-v15',JSON.stringify(saved));render()}
 $('saveTeam').onclick=()=>{let x={};try{x=JSON.parse(localStorage.getItem(TEAMKEY)||'{}')}catch(e){}x[picker]=[...picked[picker]];localStorage.setItem(TEAMKEY,JSON.stringify(x));$('teamStatus').textContent=`${player(picker)}のチームを保存したよ！`};
@@ -1588,22 +1784,147 @@ async function pickCpuTeam(){
  if(chosen.length!==3)throw Error('CPUのポケモンを3匹選べませんでした');
  picked[1]=chosen;formChoices[1]={};$('loadMsg').textContent='CPUのチーム：'+chosen.map(id=>displayName(dexMap.get(id))).join('、');
 }
-function cpuSwitchChoice(p=1){if(storyMode&&storyOpponent?.legend)return undefined;if(storyMode&&p===1){const next=teams[1].findIndex((mon,i)=>mon.hp>0&&i>active[1]);return next>=0?next:teams[1].findIndex((mon,i)=>mon.hp>0&&i!==active[1])>=0?teams[1].findIndex((mon,i)=>mon.hp>0&&i!==active[1]):undefined}const opponent=current(1-p);return teams[p].map((mon,i)=>({i,score:mon.hp>0&&i!==active[p]?mon.hp/mon.maxHp+Math.max(...mon.moves.filter(m=>m.pp>0&&m.category!=='status').map(m=>factor(m.type,opponent)*Math.max(1,m.power)/100),0): -Infinity})).sort((a,b)=>b.score-a.score)[0]?.i}
-function cpuPickAction(){
- const p=1,x=current(p),y=current(0);if(!x||!y||x.hp<=0)return null;
- const locked=dxTurnLock(x);if(locked>=0)return {kind:'move',index:locked};
- const moves=x.moves.map((m,index)=>({m,index})).filter(o=>o.m.pp>0&&!dxConsecutiveBlocked(x,o.m));if(!moves.length)return dxMayWait(x)?{kind:'wait'}:null;
- if((storyMode&&storyOpponent.order<4)||cpuDifficulty==='easy')return {kind:'move',index:moves[Math.floor(Math.random()*moves.length)].index};
- const score=({m})=>{if(m.slug==='burn-up'&&!SharedMoveEffects.canBurnUp(dxEffectiveTypes(x)))return -1;const mult=m.category==='status'?1:factor(m.type,y,m.slug);const attack=m.category==='physical'?x.stats[1]/Math.max(1,y.stats[2]):x.stats[3]/Math.max(1,y.stats[4]);let value=m.category==='status'? (y.status?4:35):(specialDamage(m,x,y)??dxSuperEffectiveSignaturePower(m,mult))*mult*dxAntiDynamaxDamage(m,y)*attack*(storyStab(x,m.type))*(m.accuracy??100)/100; if(m.pp<=1)value*=.9;if(m.category==='status'&&m.status&&y.status)value=0;return value};
- moves.sort((a,b)=>score(b)-score(a));
- if(cpuDifficulty==='hard'){
-  const best=score(moves[0]), switchTo=cpuSwitchChoice();
-  if(!storyMode&&!dxSwitchBlocked(x,y)&&switchTo!==undefined&&switchTo!==active[1]&&x.hp<x.maxHp*.55&&best<45&&Math.random()<.65)return {kind:'switch',index:switchTo};
-  if(!storyMode&&!usedSpecial[1]&&!pendingSpecial[1]){if(MEGA_IDS.has(x.id)){pendingSpecial[1]='mega';const opts=megaVariantsFor(x.id);if(opts.length)x.megaVariant=opts[Math.floor(Math.random()*opts.length)];}else if(GMAX_IDS.has(x.id))pendingSpecial[1]='gmax'}
-  if(!storyMode&&!usedPotion[1]&&x.hp<x.maxHp*.27&&Math.random()<.6)return {kind:'potion',index:active[1]};
-  return {kind:'move',index:moves[0].index};
+// Evaluate the visible position only. Never inspect the other player's command.
+function dxSpeed(x){return x.stats[5]*stageFactor(x.stages?.[4]||0)*(x.status==='paralysis'?.5:1)}
+function dxFaster(x,y,m,priority=0){return (m.priority||0)===priority?dxSpeed(x)>dxSpeed(y):(m.priority||0)>priority}
+function dxLegal(x){
+ const lock=dxTurnLock(x);
+ return x.moves.map((m,index)=>({m,index})).filter(({m,index})=>lock>=0?lock===index:m.pp>0&&!dxUnavailable(x,m));
+}
+function dxEstimate(x,y,move,p){
+ if(move.category==='status'||x.rechargeIndex!=null||!dxCanSync(x,y,move)||dxMoveRule(move.slug).requiresSleep&&y.status!=='sleep')return 0;
+ let m=dxSpecializedMove(move,x,y,p);
+ const eff=factor(m.type,y,m.slug),first=dxFaster(x,y,m),adv=dxAdvanced(m.slug);
+ if(!eff||adv.delayed&&dxFuture[1-p]||y.semiPhase&&first&&!SharedMoveEffects.semiMultiplier(m.slug,y.semiPhase))return 0;
+ if(m.slug===MAGMA_AXE)return y.hp;
+ if(OHKO_MOVES.has(m.slug))return y.hp*SharedMoveEffects.ohkoChance(x.level||50,y.level||50,dxEffectiveTypes(x),dxEffectiveTypes(y),m.slug,y.gmax>0);
+ m.power=SharedMoveEffects.conditionalPower(m.slug,dxSuperEffectiveSignaturePower(m,eff),{
+  targetHp:y.hp,targetMaxHp:y.maxHp,targetStatus:y.status,userStatus:x.status,
+  targetActed:!first,allyFaintedLastTurn:dxAllyFainted(p,x)
+ });
+ const fixed=specialDamage(m,x,y);
+ if(fixed!==null)return fixed;
+ const multi=MULTI_HIT_MOVES[m.slug],hits=multi?.kind==='population'?6:multi?.kind==='ramp'?5:multi?.hits??(multi?3:1);
+ const crit=m.slug===STEAM_BURST||critChance(m)===1;
+ const raw=dxHitDamage(x,y,m,1-p,eff,crit,.925)*hits*dxAntiDynamaxDamage(m,y);
+ return SharedMoveEffects.conserveHp(m.slug,raw,y.hp);
+}
+function dxThreat(x,y,p){
+ let best=0,priority=-Infinity,physical=0,special=0,attacks=0;
+ const choices=dxLegal(x);
+ if(!choices.length&&dxFallback(x)==='struggle')choices.push({m:DX_STRUGGLE});
+ for(const {m} of choices){
+  if(m.category!=='status'&&x.rechargeIndex==null)attacks++;
+  const damage=dxEstimate(x,y,m,p)*dxHitChance(x,y,m)/100;
+  if(!damage)continue;
+  if(m.category==='physical')physical=Math.max(physical,damage);else special=Math.max(special,damage);
+  if(damage>=y.hp&&!dxAdvanced(m.slug).delayed&&(!dxFix(m.slug).charge&&!dxAdvanced(m.slug).semi||x.chargeIndex!=null))priority=Math.max(priority,m.priority||0);
+  best=Math.max(best,damage);
  }
- return {kind:'move',index:(Math.random()<(storyMode&&storyOpponent.order<8?.35:.75)?moves[0]:moves[Math.floor(Math.random()*moves.length)]).index};
+ return {best,priority,physical,special,attackRate:attacks/Math.max(1,choices.length)};
+}
+function dxEntryCost(p,x){
+ const rock=stadium==='cave'&&!dxRocksCleared[p]?Math.max(1,Math.floor(x.maxHp*factor('rock',x)/8)):0;
+ const spikes=dxSpikes[p]&&!dxEffectiveTypes(x).includes('flying')?Math.max(1,Math.floor(x.maxHp/[0,8,6,4][dxSpikes[p]])):0;
+ return rock+spikes;
+}
+function dxMatchup(p,x,y,entering){
+ const hp=x.hp-(entering?dxEntryCost(p,x):0);
+ if(hp<=0)return -100;
+ const offense=dxThreat(x,y,p),danger=dxThreat(y,x,1-p);
+ return Math.min(1.2,offense.best/Math.max(1,y.hp))+.4*hp/x.maxHp-Math.min(2,danger.best/hp)-(x.status==='sleep'||x.status==='freeze'?.4:0);
+}
+function cpuSwitchChoice(p=1){
+ const reserves=teams[p].map((mon,i)=>({mon,i})).filter(({mon,i})=>mon.hp>0&&i!==active[p]);
+ if(storyMode&&p===1)return (reserves.find(o=>o.i>active[p])||reserves[0])?.i;
+ const y=current(1-p);
+ return reserves.map(({mon,i})=>({i,value:dxMatchup(p,mon,y,true)})).sort((a,b)=>b.value-a.value)[0]?.i;
+}
+function dxStatusAllowed(x,status){
+ const types=dxEffectiveTypes(x);
+ return !x.status&&x.hp>0&&!({burn:['fire'],freeze:['ice'],poison:['poison','steel'],toxic:['poison','steel'],paralysis:['electric']}[status]||[]).some(t=>types.includes(t));
+}
+function dxStatusScore(x,y,m,danger){
+ const s=m.slug,r=dxMoveRule(s),risk=danger.best/x.hp,first=dxFaster(x,y,m),hit=dxHitChance(x,y,m)/100;
+ if(dxRecover(s)){
+  const heal=Math.min(x.maxHp-x.hp,x.maxHp*(SharedMoveEffects.healingFraction(s,weather)??dxRecover(s)));
+  if(!heal||!first&&risk>=1||heal<=danger.best&&x.hp>x.maxHp*.45)return 0;
+  return heal/x.maxHp*165;
+ }
+ if(dxProtect(s))return x.protectChain?0:y.chargeIndex!=null||y.leechSeeded||['poison','burn','toxic'].includes(y.status)?52:6;
+ if(Object.hasOwn(DX_SCREENS,s)){
+  if(dxScreenUp(1,s)||dxScreenUp(1,'aurora-veil')||s==='aurora-veil'&&SharedMoveEffects.weatherKind(weather)!=='snow')return 0;
+  const relevant=s==='reflect'?danger.physical:s==='light-screen'?danger.special:danger.best;
+  return relevant&&risk<1?30+Math.min(30,50*relevant/x.hp):0;
+ }
+ if(SharedMoveEffects.incomingImmunity(s,dxEffectiveTypes(y)))return 0;
+ if(r.leechSeed)return SharedMoveEffects.canLeechSeed(dxEffectiveTypes(y),y.leechSeeded)?hit*43:0;
+ if(m.status)return dxStatusAllowed(y,m.status)?hit*(m.status==='sleep'?68:m.status==='burn'&&danger.physical>danger.special?56:39):0;
+ if(CONFUSE_MOVES.has(s)||r.confuse)return y.confusionTurns?0:hit*35;
+ let benefit=0;
+ for(const side of ['self','target']){
+  const self=side==='self',a=self?x:y;
+  for(const [i,n] of dxStages(s,side)||[]){
+   const stage=a.stages?.[i]||0;
+   if(n*(self?1:-1)<=0||Math.abs(stage)>=6&&stage*n>0)continue;
+   if((i===0||i===2)&&!a.moves.some(v=>v.pp>0&&v.category===(i===0?'physical':'special')))continue;
+   if(self&&(i===1&&!danger.physical||i===3&&!danger.special))continue;
+   if(i===4&&dxSpeed(x)>dxSpeed(y))continue;
+   benefit+=Math.min(2,Math.abs(n))*24/(1+Math.max(0,stage*Math.sign(n)));
+  }
+ }
+ return risk>=.9?0:Math.min(68,benefit)*(risk>.45?.45:1)*(dxSelfStatus(m)?1:hit);
+}
+function dxCpuValue(x,y,m,danger,solo){
+ if(m.category==='status')return dxStatusScore(x,y,m,danger);
+ const s=m.slug,adv=dxAdvanced(s),damage=dxEstimate(x,y,m,1);
+ if(!damage||solo&&dxSelfKO(m))return 0;
+ const fast=dxFaster(x,y,m),hit=dxHitChance(x,y,m)/100;
+ const charge=(adv.semi||dxFix(s).charge)&&!(s==='solar-beam'&&SharedMoveEffects.weatherKind(weather)==='sun'||s==='electro-shot'&&SharedMoveEffects.weatherKind(weather)==='rain');
+ const ko=damage>=y.hp&&!charge&&!adv.delayed;
+ const beatsThreat=danger.priority===-Infinity||dxFaster(x,y,m,danger.priority);
+ let value=Math.min(1,damage/y.hp)*100+(ko?(beatsThreat?100:25):0);
+ if(!beatsThreat)value*=.35;
+ if(fast)value+=.24*dxFlinchChance(m);
+ if(charge)value*=.55;
+ if(adv.delayed)value*=.48;
+ if(dxFix(s).recharge&&!ko)value*=.7;
+ if(s==='sucker-punch')value*=danger.attackRate*(fast?1:0);
+ if(s==='focus-punch')value*=1-.94*danger.attackRate;
+ if(s==='rapid-spin'&&(x.binding||x.leechSeeded||dxEntryCost(1,x)))value+=22;
+ if(m.status&&dxStatusAllowed(y,m.status))value+=15*(m.chance??1);
+ if(dxSelfKO(m))value*=ko&&x.hp<x.maxHp*.3?.6:.12;
+ const lost=SharedMoveEffects.recoilDamage(m,Math.min(y.hp,damage),x);
+ if(lost>=x.hp)value*=solo?.03:.5;else value-=lost/x.maxHp*35;
+ value+=Math.min(x.maxHp-x.hp,Math.min(y.hp,damage)*(dxMoveRule(s).drain??DRAIN_MOVES[s]??0))/x.maxHp*65;
+ return Math.max(0,value*hit);
+}
+function cpuPickAction(){
+ const x=current(1),y=current(0);if(!x||!y||x.hp<=0)return null;
+ const locked=dxTurnLock(x);if(locked>=0)return {kind:'move',index:locked};
+ const hard=cpuDifficulty==='hard',easy=cpuDifficulty==='easy',solo=!teams[1].some(a=>a!==x&&a.hp>0);
+ const danger=dxThreat(y,x,0),moves=dxLegal(x).filter(({m})=>!(solo&&dxSelfKO(m))&&m.slug!==GOSA_MOVE.slug);
+ const ranked=moves.map(o=>({...o,value:dxCpuValue(x,y,o.m,danger,solo)})).sort((a,b)=>b.value-a.value);
+ const good=ranked.filter(o=>o.value>0),best=good[0]?.value||0;
+ if(!storyMode&&!solo&&!dxSwitchBlocked(x,y)&&(!good.length||hard&&best<80)){
+  const i=cpuSwitchChoice(),next=teams[1][i];
+  if(next&&next.hp>dxEntryCost(1,next)){
+   const improvement=dxMatchup(1,next,y,true)-dxMatchup(1,x,y,false);
+   const safe=dxThreat(y,next,0).best<next.hp-dxEntryCost(1,next);
+   if(safe&&(improvement>.65||!good.length&&dxThreat(next,y,1).best>0))return {kind:'switch',index:i};
+  }
+ }
+ if(hard&&!storyMode&&!usedPotion[1]&&best<100&&danger.best<x.maxHp*.75&&
+   (x.hp<x.maxHp*.32||['sleep','freeze','toxic'].includes(x.status)&&x.hp<x.maxHp*.75))return {kind:'potion',index:active[1]};
+ if(!moves.length)return {kind:dxFallback(x)||'struggle'};
+ if(hard&&!storyMode&&!usedSpecial[1]&&!pendingSpecial[1]){
+  if(MEGA_IDS.has(x.id)){pendingSpecial[1]='mega';const opts=megaVariantsFor(x.id);if(opts.length)x.megaVariant=opts[Math.floor(Math.random()*opts.length)]}
+  else if(GMAX_IDS.has(x.id))pendingSpecial[1]='gmax';
+ }
+ const pool=good.length?good:ranked;
+ const random=easy||!hard&&Math.random()<(storyMode&&storyOpponent?.order<8?.5:.22);
+ const choice=random?pool[Math.floor(Math.random()*pool.length)]:pool[0];
+ return {kind:'move',index:choice.index};
 }
 function cpuTakeTurn(){if(!cpuMode||finished||busy||forced!==null)return;phase=1;render();say('CPUが 行動を考えている……');setTimeout(()=>{if(!cpuMode||finished||busy||forced!==null)return;const action=cpuPickAction();if(action)selectCommand(action)},450)}
 function cpuForcedSwitch(){const index=cpuSwitchChoice();if(index===undefined)return;selectCommand({kind:'switch',index})}
@@ -1650,30 +1971,77 @@ function applyStoryAceGimmick(){
 }
 function storyStab(x,moveType){return x.terastallized?(x.teraOriginalTypes?.includes(moveType)?1.5:1)*(x.types.includes(moveType)?1.5:1):dxEffectiveTypes(x).includes(moveType)?1.5:1}
 
-function start(){dxFuture=[null,null];dxSpikes=[0,0];if(cpuMode){wins=[0,0]}else{try{wins=JSON.parse(localStorage.getItem(WINSKEY)||'[0,0]')}catch(e){wins=[0,0]}}teams=picked.map((arr,owner)=>arr.map(id=>makePoke(id,owner)));if(storyMode&&storyOpponent?.region==='legend'&&storyOpponent.legendCount<3){for(let i=0;i<3-storyOpponent.legendCount;i++){teams[1][i].hp=0;teams[1][i].dxRosterPadding=true;}active=[0,3-storyOpponent.legendCount]}if(teams.length!==2||teams.some(t=>t.length!==3||t.some(p=>!p.moves||(isGosa(p.id)?p.moves.length!==1:p.moves.length!==4)||!p.stats||!p.types)))throw Error('バトル用データの準備に失敗しました。もう一度ポケモンを選んでね。');hidePages();$('game').classList.remove('hide');$('restartWrap').classList.remove('hide');commands=[null,null];usedSpecial=[false,false];pendingSpecial=[null,null];usedPotion=[false,false];$('itemTargetOverlay').hidden=true;$('moveInfo').hidden=true;$('megaChoiceOverlay').hidden=true;phase=0;forced=null;finished=false;round=1;busy=false;active=storyMode&&storyOpponent?.region==='legend'?[0,3-storyOpponent.legendCount]:[0,0];$('log').innerHTML='';$('battlefeed').textContent='バトル開始！ 技を選ぼう！';note((storyMode?'🏅 '+storyOpponent.gym+' '+storyOpponent.name+'戦':cpuMode?'🤖 CPU戦（'+({easy:'かんたん',normal:'ふつう',hard:'つよい'}[cpuDifficulty]+'）'):'👥 2人対戦')+(storyMode&&storyOpponent?.legend?'：伝説ポケモン1匹を倒したら勝ち！':'：'+(storyMode?'相手の':'先に相手の')+(3-storyRosterStart(storyMode?storyOpponent:null))+'匹を倒したら勝ち！'));stadiumBegin();applyStoryAceGimmick();render();showSendout(current(0));setTimeout(()=>showSendout(current(1)),740);promptPlayer(0)}
-function current(p){return teams[p][active[p]]}function alive(p){return teams[p].some(x=>x.hp>0)}function bar(p,reverse){let x=current(p),pct=Math.max(0,x.hp/x.maxHp*100);return `<div class="fighter ${reverse?'reverse':''}"><img src="${x.specialSprite||(reverse?(x.formBackSprite||x.formSprite):(x.formSprite))||img(x.id,reverse)}" onerror="this.onerror=null;this.src='${img(x.gosaTarget??x.id)}'" alt="${x.name}"><div class="stats"><b>${x.name}</b> <span class="tag">Lv.${x.level||50}</span>${x.leechSeeded?'<span class="tag">🌱 やどりぎ</span>':''}<p class="muted">${dxEffectiveTypes(x).map(t=>typeJP[t]).join(' / ')||'タイプなし'}</p><div class="hp"><div class="hp-fill" style="width:${pct}%;background:${pct>50?'#39b87b':pct>20?'#eab64c':'#e26b67'}"></div></div><small>HP ${x.hp} / ${x.maxHp} ${x.status?'｜'+({toxic:'もうどく',poison:'どく',burn:'やけど',paralysis:'まひ',sleep:'ねむり',freeze:'こおり'}[x.status]||x.status):''} ${x.isTotem?'｜👑 ぬし HP×1.5':''}${x.gmax?'｜キョダイマックス':''}${x.terastallized?'｜テラスタル':''}${x.mega?'｜メガシンカ':''} ${x.stages?.some(v=>v!==0)?'｜能力 '+x.stages.map((v,i)=>v?STAGE_NAMES[i]+(v>0?'+':'')+v:'').filter(Boolean).join(' '):''}</small></div></div>`}
+function start(){dxScreens=[{},{}];dxRocksCleared=[false,false];dxFuture=[null,null];dxSpikes=[0,0];if(cpuMode){wins=[0,0]}else{try{wins=JSON.parse(localStorage.getItem(WINSKEY)||'[0,0]')}catch(e){wins=[0,0]}}teams=picked.map((arr,owner)=>arr.map(id=>makePoke(id,owner)));if(storyMode&&storyOpponent?.region==='legend'&&storyOpponent.legendCount<3){for(let i=0;i<3-storyOpponent.legendCount;i++){teams[1][i].hp=0;teams[1][i].dxRosterPadding=true;}active=[0,3-storyOpponent.legendCount]}if(teams.length!==2||teams.some(t=>t.length!==3||t.some(p=>!p.moves||(isGosa(p.id)?p.moves.length!==1:p.moves.length!==4)||!p.stats||!p.types)))throw Error('バトル用データの準備に失敗しました。もう一度ポケモンを選んでね。');hidePages();$('game').classList.remove('hide');$('restartWrap').classList.remove('hide');commands=[null,null];usedSpecial=[false,false];pendingSpecial=[null,null];usedPotion=[false,false];$('itemTargetOverlay').hidden=true;$('moveInfo').hidden=true;$('megaChoiceOverlay').hidden=true;phase=0;forced=null;finished=false;round=1;busy=false;active=storyMode&&storyOpponent?.region==='legend'?[0,3-storyOpponent.legendCount]:[0,0];$('log').innerHTML='';$('battlefeed').textContent='バトル開始！ 技を選ぼう！';note((storyMode?'🏅 '+storyOpponent.gym+' '+storyOpponent.name+'戦':cpuMode?'🤖 CPU戦（'+({easy:'かんたん',normal:'ふつう',hard:'つよい'}[cpuDifficulty]+'）'):'👥 2人対戦')+(storyMode&&storyOpponent?.legend?'：伝説ポケモン1匹を倒したら勝ち！':'：'+(storyMode?'相手の':'先に相手の')+(3-storyRosterStart(storyMode?storyOpponent:null))+'匹を倒したら勝ち！'));stadiumBegin();applyStoryAceGimmick();render();showSendout(current(0));setTimeout(()=>showSendout(current(1)),740);promptPlayer(0)}
+function current(p){return teams[p][active[p]]}function alive(p){return teams[p].some(x=>x.hp>0)}function bar(p,reverse){let x=current(p),pct=Math.max(0,x.hp/x.maxHp*100);return `<div class="fighter ${reverse?'reverse':''}"><img src="${x.specialSprite||(reverse?(x.formBackSprite||x.formSprite):(x.formSprite))||img(x.id,reverse)}" onerror="this.onerror=null;this.src='${img(x.gosaTarget??x.id)}'" alt="${x.name}"><div class="stats"><b>${x.name}</b> <span class="tag">Lv.${x.level||50}</span>${x.leechSeeded?'<span class="tag">🌱 やどりぎ</span>':''}<p class="muted">${dxEffectiveTypes(x).map(t=>typeJP[t]).join(' / ')||'タイプなし'}</p><div class="hp"><div class="hp-fill" style="width:${pct}%;background:${pct>50?'#39b87b':pct>20?'#eab64c':'#e26b67'}"></div></div><small>HP ${x.hp} / ${x.maxHp} ${x.status?'｜'+({toxic:'もうどく',poison:'どく',burn:'やけど',paralysis:'まひ',sleep:'ねむり',freeze:'こおり'}[x.status]||x.status):''} ${dxVolatileText(p,x)}${x.isTotem?'｜👑 ぬし HP×1.5':''}${x.gmax?'｜キョダイマックス':''}${x.terastallized?'｜テラスタル':''}${x.mega?'｜メガシンカ':''} ${x.stages?.some(v=>v!==0)?'｜能力 '+x.stages.map((v,i)=>v?STAGE_NAMES[i]+(v>0?'+':'')+v:'').filter(Boolean).join(' '):''}</small></div></div>`}
 function renderComparison(){
  const me=current(phase),foe=current(1-phase),root=$('battleCompare');if(!me||!foe){root.innerHTML='';return}
  const stat=(mon,i)=>Math.round(mon.stats?.[i]||0);
  const item=(label,value,kind)=>`<div class="compare-line"><span>${label}</span><div class="compare-track"><div class="compare-fill ${kind}" style="width:${Math.min(100,value/180*100)}%"></div></div><b>${value}</b></div>`;
  root.innerHTML=`<div class="compare-title">⚔️ 能力の比較 <small>数値は種族値（目安）</small></div><div class="compare-grid"><div class="compare-side"><strong>じぶん：${me.name}</strong>${item('💥 こうげき',stat(me,1),'physical')}${item('🌀 とくこう',stat(me,3),'special')}</div><div class="compare-side"><strong>あいて：${foe.name}</strong>${item('🛡️ ぼうぎょ',stat(foe,2),'physical')}${item('🔮 とくぼう',stat(foe,4),'special')}</div></div><p class="compare-hint">💥 物理技 → こうげき 対 ぼうぎょ　／　🌀 特殊技 → とくこう 対 とくぼう</p>`;
 }
-function moveDescription(m){const lines=[`${dxMoveTypeLabel(m)} / ${m.category==='physical'?'物理':m.category==='special'?'特殊':'変化'}`,`${movePowerText(m)}　${dxAlwaysHit(m)?'必中':'命中 '+(m.accuracy??100)+'%'}　PP ${m.pp}`];if(m.slug==='light-of-ruin-zygarde')lines.push('フェアリーにも命中し、能力ランク変化を無視する');if(m.slug==='thousand-arrows')lines.push('ひこうタイプにも命中する');if(m.status)lines.push(`${STATUS_JP[m.status]}：${Math.round((m.chance??1)*100)}%`);if(m.slug==='toxic')lines.push('もうどく：毎ターン受けるダメージが増える');if(CONFUSE_MOVES.has(m.slug))lines.push('相手を2〜4ターンこんらんさせる。自分を攻撃することがある');if(dxFix(m.slug).firstTurn)lines.push('出てきて さいしょのターンだけ成功する');
- if(dxFix(m.slug).chargeDefense)lines.push('1ターン目に自分のぼうぎょを1段階上げ、次のターンに攻撃する');
- else if(dxFix(m.slug).charge&&m.slug!=='electro-shot')lines.push('1ターンためてから攻撃する'+(m.slug==='solar-beam'?'。強い日差しではすぐ攻撃する':''));
+const DX_MOVE_NOTES=Object.freeze({
+ 'belch':'この対戦で一度でも自分のHPが半分以下になると使える。回復・交代後も使える',
+ 'smack-down':'ひこうタイプにもじめん技が当たるようになる。相手が交代すると戻る',
+ 'thousand-waves':'自分が場を離れるまで、ゴースト以外の相手の交代を封じる',
+ 'fury-cutter':'連続で当てると威力が40→80→160と上がる。外す、別の行動をとる、交代するともとに戻る',
+ 'magnitude':'マグニチュード4〜10で威力が変化。7（威力70）が最も出やすい。地中の相手には2倍',
+ 'present':'40%で威力40、30%で80、10%で120。残り20%は相手の最大HPの1/4を回復する',
+ 'focus-punch':'遅く攻撃する。技を出す前に相手の攻撃でダメージを受けると失敗する',
+ 'last-resort':'場に出てから、ほかの技をすべて1回以上使うと成功。これしか覚えていないと失敗する',
+ 'freeze-dry':'みずタイプにもこうかばつぐん。もう一方のタイプの相性もかけ合わせる',
+ synchronoise:'自分と同じタイプを1つでも持つ相手にだけ当たる',
+ 'throat-chop':'命中すると、そのターンと次のターンは相手の音技を封じる。交代で解除',
+ 'sparkling-aria':'当たった相手のやけどを治す',
+ 'spirit-shackle':'自分が場を離れるまで相手の交代を封じる。ゴーストには無効',
+ 'beak-blast':'遅く攻撃する。攻撃前に接触技を当ててきた相手をやけどにする',
+ 'rapid-spin':'命中すると自分のやどりぎ・しめつけと、自分側のまきびし・ステルスロックを取り除く',
+ 'clear-smog':'当たった相手の能力ランクをすべて元に戻す',
+ 'fell-stinger':'この技で相手を倒すと自分のこうげきが3段階上がる',
+ 'flying-press':'かくとう・ひこう両方のタイプ相性をかけ合わせる',
+ 'body-press':'自分のこうげきの代わりにぼうぎょを使って攻撃する',
+ 'foul-play':'相手のこうげきとその能力ランクを使って攻撃する',
+ 'assurance':'このターンにすでにダメージを受けた相手には威力2倍',
+ 'retaliate':'前のターンに味方がひんしになっていると威力2倍',
+ 'reflect':'使ったターンを含め5ターン、味方への物理ダメージを半分にする',
+ 'light-screen':'使ったターンを含め5ターン、味方への特殊ダメージを半分にする',
+ 'aurora-veil':'ゆきのときだけ成功。使ったターンを含め5ターン、味方への物理・特殊ダメージを半分にする'
+});
+function moveDescription(m){
+ const s=m.slug,rule=dxMoveRule(s),multi=MULTI_HIT_MOVES[s];
+ const lines=[`${dxMoveTypeLabel(m)} / ${m.category==='physical'?'物理':m.category==='special'?'特殊':'変化'}`,`${movePowerText(m)}　${OHKO_MOVES.has(s)?'命中はレベル差などで変化':dxAlwaysHit(m)?'必中':m.category==='status'&&(dxSelfStatus(m)||dxRecover(s)||dxProtect(s)||Object.hasOwn(DX_SCREENS,s))?'命中判定なし':'命中 '+(m.accuracy??100)+'%'}　PP ${m.pp}`];if(m.slug==='light-of-ruin-zygarde')lines.push('フェアリーにも命中し、能力ランク変化を無視する');if(m.slug==='will-o-wisp')lines.push('やけどで物理攻撃が弱くなり、毎ターン最大HPの1/16のダメージを受ける');if(m.slug==='thousand-arrows')lines.push('ひこうタイプにも命中する');if(m.status)lines.push(`${STATUS_JP[m.status]}：${Math.round((m.chance??1)*100)}%`);if(m.slug==='toxic')lines.push('もうどく：毎ターン受けるダメージが増える');if(CONFUSE_MOVES.has(m.slug))lines.push('相手を2〜4ターンこんらんさせる。自分を攻撃することがある');if(dxFix(m.slug).firstTurn)lines.push('出てきて さいしょのターンだけ成功する');
+ if(DX_MOVE_NOTES[s])lines.push(DX_MOVE_NOTES[s]);
+ if(DX_SOUND_MOVES.has(s))lines.push('音技。じごくづきで封じられる');
+ if(DX_CONTACT_MOVES.has(s))lines.push('相手に接触する技');
+ if(DX_PIVOTS.has(s))lines.push('相手を倒さずにダメージを与えると、交代できる場合は控えと交代するか選べる');
+ if(Object.hasOwn(DX_SCREENS,s))lines.push('交代しても続く。急所・固定ダメージは軽減しない。壁の効果は重複しない');
+ if(DX_BREAKERS.has(s))lines.push('命中し、相性で無効にならなければ相手の壁をすべて壊してから攻撃する');
+ if(['dragon-tail','circle-throw'].includes(s))lines.push('遅く攻撃し、相手をランダムな控えと交代させる。控えがいない場合や巨大化中はダメージだけ');
+ if(['bolt-beak','fishious-rend'].includes(s))lines.push('相手より先に行動するか、交代して出た相手なら威力2倍');
+ if(DX_EXPLOSIONS.has(s))lines.push('技を出すと自分もひんし。外れたり、まもられたり、無効でもひんしになる');
+ if(dxFix(s).crashOnMiss)lines.push('外れたときや、まもる・タイプ相性などで当たらないと最大HPの半分のダメージを受ける');
+ if((m.priority||0)>0)lines.push('先制しやすい（優先度＋'+m.priority+'）');
+ if(critChance(m)===1&&s!=='flower-trick')lines.push('必ず急所に当たる。相手の壁・防御ランク上昇と自分の攻撃ランク低下を無視する');
+ else if(critChance(m)===1/8&&!['ivy-cudgel','triple-arrows'].includes(s))lines.push('急所に当たりやすい（12.5%）');
+ if(rule.confuse>0&&rule.confuse<100)lines.push(rule.confuse+'%で相手をこんらんさせる');
+ if(multi?.kind==='fixed')lines.push(multi.hits+'回連続で攻撃する');
+ if(multi?.kind==='random')lines.push('2〜5回連続で攻撃する');
+ if(s==='triple-axel')lines.push('威力20・40・60の順で最大3回。当たらなければそこで止まる');
+ if(s==='geomancy')lines.push('1ターンためてから能力が上がる');
+ else if(dxFix(m.slug).chargeDefense)lines.push('1ターン目に自分のぼうぎょを1段階上げ、次のターンに攻撃する');
+ else if(dxFix(m.slug).charge&&m.slug!=='electro-shot')lines.push('1ターンためてから攻撃する'+(m.slug==='solar-beam'?'。強い日差しではすぐ攻撃し、雨・砂・雪では威力が半分になる':''));
  if(DX_CROSS_PARTNER[m.slug])lines.push('同じターンに '+DX_DRAGON_MOVE_DATA[DX_CROSS_PARTNER[m.slug]].name+' が先に命中していると 威力2倍');
  if(m.slug==='electro-shot')lines.push('最初にとくこうを1段階上げ、次のターンに攻撃する。雨ならそのターンに攻撃する');
  if(dxFix(m.slug).recharge)lines.push('命中した次のターンは反動で動けない');
  if(dxFix(m.slug).poisonNeverMiss)lines.push('どくタイプが使うと命中判定を省く（無効にはできない）');
  if(dxFix(m.slug).roost)lines.push('回復したターンだけ ひこうタイプを失う');
  if(dxMoveRule(m.slug).confuse===100&&!CONFUSE_MOVES.has(m.slug))lines.push('相手を2〜4ターンこんらんさせる');
- if(dxMoveRule(m.slug).suckerPunch)lines.push('相手がまだ行動しておらず、攻撃技を出す場合だけ成功する');
+ if(dxMoveRule(m.slug).suckerPunch)lines.push('相手がまだ行動しておらず、攻撃技を選んだ場合だけ成功する。反動で動けない相手には失敗する');
  const advanced=dxAdvanced(m.slug);
  if(m.slug==='rage-fist')lines.push('こうげきを受けるたびに威力が50上がる。最初は50、最大350。こうたいしても数は残る');
  if(m.slug==='last-respects')lines.push('ひんしになった味方1匹につき威力が50上がる。最初は50');
- if(m.slug==='psystrike')lines.push('自分のとくこうと、相手のぼうぎょでダメージを計算する');
+ if(['psystrike','psyshock','secret-sword'].includes(s))lines.push('自分のとくこうと、相手のぼうぎょでダメージを計算する');
  if(m.slug==='dragon-energy')lines.push('自分のHPが満タンなら威力150。残りHPの割合に応じて威力が下がる（最低1）');
- if(m.slug==='darkest-lariat')lines.push('相手のぼうぎょの能力ランク変化を無視して攻撃する');
+ if(dxFix(s).ignoreTargetStages)lines.push('相手のぼうぎょ・回避ランクの変化を無視する');
  if(DX_ANTI_DYNAMAX_MOVES.has(m.slug))lines.push('相手がダイマックス・キョダイマックス中なら、与えるダメージが2倍');
  if(DX_SUPER_EFFECTIVE_SIGNATURES.has(m.slug))lines.push('こうかばつぐんのときだけ、威力がさらに約1.33倍');
  if(m.slug==='ivy-cudgel')lines.push('おめんに合わせて技のタイプが変わり、急所に当たりやすい（12.5%）');
@@ -1682,13 +2050,14 @@ function moveDescription(m){const lines=[`${dxMoveTypeLabel(m)} / ${m.category==
  if(m.slug===STEAM_BURST)lines.push('ほのお・みず両方のタイプ相性をかけ合わせる。必中で必ず急所に当たる');
  if(m.slug==='dark-void')lines.push('ダークライだけが使える。命中すると相手をねむらせる');
  if(m.slug===GOSA_MOVE.slug)lines.push('くさ・ほのお・みずを持つポケモンの見た目と技をコピー。自分のタイプ・能力・HPは変わらない。交代で元に戻る');
- if(m.slug==='steam-eruption')lines.push('30%でやけど。使うと自分のこおりがとけ、命中すると相手のこおりもとける');
+ if(m.slug==='steam-eruption')lines.push('使うと自分のこおりがとけ、命中すると相手のこおりもとける');
+ if(m.slug==='fusion-flare')lines.push('使うと自分のこおりがとける');
  if(m.slug==='infernal-parade')lines.push('相手が状態異常なら威力2倍');
  if(m.slug==='ceaseless-edge')lines.push('命中したら まきびしを1段まく（最大3段）。ひこう以外は交代で出るとダメージ');
- if(m.slug==='triple-arrows')lines.push('急所に当たりやすい。50%でぼうぎょを1段階下げ、30%でひるませる。攻撃は1回');
+ if(m.slug==='triple-arrows')lines.push('急所に当たりやすい。先に攻撃すると30%でひるませる。攻撃は1回');
  if(m.slug==='gigaton-hammer')lines.push('2ターン連続では使えない。次のターンは別の技や交代ができる');
  if(m.slug==='flower-trick')lines.push('命中・回避にかかわらず当たり、必ず急所に当たる');
- if(m.slug==='burn-up')lines.push('ほのおタイプだけが使える。命中すると自分のほのおタイプが消え、交代すると戻る');
+ if(m.slug==='burn-up')lines.push('ほのおタイプだけが使える。自分のこおりをとかし、命中すると相手のこおりもとかす。命中するとテラスタル中を除き自分のほのおタイプが消え、交代すると戻る');
  if(m.slug==='brine')lines.push('相手の残りHPが半分以下なら威力2倍');
  if(m.slug==='venoshock')lines.push('相手がどく・もうどくなら威力2倍');
  if(m.slug==='facade')lines.push('自分がどく・もうどく・まひ・やけどなら威力2倍。やけどで威力は落ちない');
@@ -1699,7 +2068,9 @@ function moveDescription(m){const lines=[`${dxMoveTypeLabel(m)} / ${m.category==
  if(m.slug==='triple-kick')lines.push('威力10・20・30の順で最大3回。当たらなければそこで止まる');
  if(m.slug==='population-bomb')lines.push('最大10回。1発ごとに命中を判定し、外れたらそこで止まる');
  if(advanced.trap)lines.push('4〜5ターン とじこめ、毎ターン最大HPの1/8をへらす（ゴーストは交代できる）');
- if(m.slug==='shadow-force')lines.push('1ターンすがたを消し、次のターンに まもるを貫いて攻撃する');
+ if(s==='spiky-shield')lines.push('防いだ接触技の相手に最大HPの1/8のダメージ');
+ if(['feint','hyper-drill','mighty-cleave'].includes(s))lines.push('まもるを貫いて攻撃する');
+ if(advanced.breakProtect)lines.push('1ターンすがたを消し、次のターンに まもるを貫いて攻撃する');
  else if(advanced.semi)lines.push('1ターン身をかくし、次のターンに攻撃。身をかくしている間、多くの技が当たらない');
  if(advanced.delayed)lines.push('2ターン後の終わりに、その場所にいる相手を攻撃する');
  if(advanced.stored)lines.push('自分の能力ランクのプラス1段階ごとに威力が20上がる');
@@ -1711,13 +2082,14 @@ function moveDescription(m){const lines=[`${dxMoveTypeLabel(m)} / ${m.category==
  if(m.slug==='weather-ball')lines.push('天候でタイプが変わり、威力が2倍になる');
  const secondary=SharedMoveEffects.secondaryKind(m.slug);
  if(secondary)lines.push(Math.round(100*secondary.chance)+'%で '+(secondary.kind==='confusion'?'こんらん':'やけど・こおり・まひのいずれか'));
- if(dxRampage(m.slug))lines.push('2〜3ターン続けて攻撃し、その間は技・交代・回復を選べない。終わると自分がこんらんする');if(OHKO_MOVES.has(m.slug))lines.push('一撃必殺：同レベルなら命中約30%（ぜったいれいどの非こおり使用者は20%）');if(dxRecover(m.slug))lines.push('最大HPの'+Math.round(dxRecover(m.slug)*100)+'%を回復');if(dxProtect(m.slug))lines.push('そのターンの攻撃を防ぐ。連続使用で失敗しやすい');if(dxMoveRule(m.slug).requiresSleep)lines.push('ねむっている相手にだけ有効');if(FLINCH_MOVES[m.slug])lines.push(`ひるみ：${Math.round(FLINCH_MOVES[m.slug]*100)}%`);for(const side of ['self','target']){
+ if(dxRampage(m.slug))lines.push('2〜3ターン続けて攻撃し、その間は技・交代・回復を選べない。終わると自分がこんらんする');if(OHKO_MOVES.has(m.slug))lines.push('一撃必殺：同レベルなら命中約30%（ぜったいれいどの非こおり使用者は20%）');if(dxRecover(s))lines.push(SharedMoveEffects.healingFraction(s,'normal')!=null&&s!=='roost'?'最大HPの半分を回復。日差しが強いと約2/3、雨・砂・雪では1/4':'最大HPの'+Math.round(dxRecover(s)*100)+'%を回復');if(dxProtect(m.slug))lines.push('そのターンの攻撃を防ぐ。連続使用で失敗しやすい');if(dxMoveRule(m.slug).requiresSleep)lines.push('ねむっている相手にだけ有効');if(dxFlinchChance(m)&&s!=='triple-arrows')lines.push('先に攻撃すると'+Math.round(dxFlinchChance(m))+'%で相手をひるませる');for(const side of ['self','target']){
  const changes=dxStages(m.slug,side);
  if(changes?.length){
   const chance=dxMoveRule(m.slug).chance??100;
   lines.push((chance<100?chance+'%で ':'')+(side==='self'?'自分':'相手')+'の '+changes.map(([i,n])=>STAGE_NAMES[i]+(n>0?'＋':'−')+Math.abs(n)).join('・'));
  }
-}if(DRAIN_MOVES[m.slug])lines.push('与えたダメージの一部を吸収');const {percent,basis}=SharedMoveEffects.recoilRule(m);if(percent)lines.push(`${basis==='damage'?'与えたダメージ':'自分の最大HP'}の${percent}%を反動で受ける`);return lines.join('\n')}
+}
+ const drain=rule.drain??DRAIN_MOVES[s];if(drain)lines.push('与えたダメージの'+Math.round(drain*100)+'%を吸収');const {percent,basis}=SharedMoveEffects.recoilRule(m);if(percent)lines.push(`${basis==='damage'?'与えたダメージ':'自分の最大HP'}の${percent}%を反動で受ける`);return lines.join('\n')}
 function showMoveInfo(m){$('moveInfoTitle').textContent=m.name;$('moveInfoBody').textContent=moveDescription(m);$('moveInfo').hidden=false}
 $('moveInfoClose').onclick=()=>{$('moveInfo').hidden=true};$('moveInfo').addEventListener('click',e=>{if(e.target===$('moveInfo'))$('moveInfo').hidden=true});
 function bindMovePress(b,m,i){b.onclick=()=>{if(m.slug===GOSA_MOVE.slug){openGosaTargets(i);return}selectCommand({kind:'move',index:i})}}
@@ -1826,9 +2198,10 @@ for(const [id,owner] of [['enemy',opp],['ally',me]]){
   const target=fill.style.width;fill.style.transition='none';fill.style.width=previous.width;
   void fill.offsetWidth;fill.style.transition='width .65s ease,background-color .65s ease';requestAnimationFrame(()=>{if(box.dataset.monKey===key)fill.style.width=target});
  }
-}$('turnTitle').textContent=`${player(me)} の番（${wins[0]}勝 - ${wins[1]}勝）`;let x=current(me);$('moves').innerHTML='';x.moves.forEach((m,i)=>{let b=document.createElement('button');b.className='btn secondary movebtn';b.dataset.moveType=dxMoveCardType(m);let mult=m.category==='status'?1:factor(m.type,current(opp),m.slug);let sym=mult===0?'×':mult>=4?'◎◎':mult>1?'◎':mult<1?'△':'○';let label=mult===0?'こうかなし':mult>1?'ばつぐん':mult<1?'いまひとつ':'ふつう';let cls=mult===0?'none':mult>1?'super':mult<1?'weak':'normal';let cat=m.category==='physical'?'💥 物理':m.category==='special'?'🌀 特殊':'◯ 変化';b.setAttribute('aria-label',`${m.name} ${label} ${dxMoveTypeLabel(m)} ${movePowerText(m)} PP${m.pp}`);b.innerHTML=`<span class="move-top"><span>${m.name}</span><span class="effect-symbol effect-${cls}">${sym}</span></span><span class="effect-label effect-${cls}">${label}</span><span class="move-meta"><span class="move-category ${m.category}">${cat}</span> ${dxMoveTypeLabel(m)} / ${movePowerText(m)} / PP${m.pp}${m.status?' / '+STATUS_JP[m.status]+' '+Math.round((m.chance??1)*100)+'%':''}</span>`;b.disabled=dxTurnLock(x)>=0||m.pp<=0||dxConsecutiveBlocked(x,m)||forced!==null||busy||(cpuMode&&phase===1);bindMovePress(b,m,i);const slot=document.createElement('div');slot.className='move-slot';slot.append(b);const info=document.createElement('button');info.type='button';info.className='move-info-button';info.textContent='ⓘ';info.setAttribute('aria-label',m.name+'の説明を見る');info.title=m.name+'の説明';info.onclick=()=>showMoveInfo(m);slot.append(info);$('moves').append(slot)});if(dxMayWait(x)&&forced===null&&!busy&&!(cpuMode&&phase===1)){
- const wait=document.createElement('button');wait.className='btn secondary';wait.textContent='このターンの行動を見送る';
- wait.onclick=()=>selectCommand({kind:'wait'});$('moves').append(wait);
+}$('turnTitle').textContent=`${player(me)} の番（${wins[0]}勝 - ${wins[1]}勝）`;let x=current(me);$('moves').innerHTML='';x.moves.forEach((m,i)=>{let b=document.createElement('button');b.className='btn secondary movebtn';b.dataset.moveType=dxMoveCardType(m);let mult=m.category==='status'?1:!dxCanSync(x,current(opp),m)?0:factor(SharedMoveEffects.weatherMove(m.slug,weather)?.type||m.type,current(opp),m.slug);let sym=mult===0?'×':mult>=4?'◎◎':mult>1?'◎':mult<1?'△':'○';let label=mult===0?'こうかなし':mult>1?'ばつぐん':mult<1?'いまひとつ':'ふつう';let cls=mult===0?'none':mult>1?'super':mult<1?'weak':'normal';let cat=m.category==='physical'?'💥 物理':m.category==='special'?'🌀 特殊':'◯ 変化';b.setAttribute('aria-label',`${m.name} ${label} ${dxMoveTypeLabel(m)} ${movePowerText(m)} PP${m.pp}`);b.innerHTML=`<span class="move-top"><span>${m.name}</span><span class="effect-symbol effect-${cls}">${sym}</span></span><span class="effect-label effect-${cls}">${label}</span><span class="move-meta"><span class="move-category ${m.category}">${cat}</span> ${dxMoveTypeLabel(m)} / ${movePowerText(m)} / PP${m.pp}${m.status?' / '+STATUS_JP[m.status]+' '+Math.round((m.chance??1)*100)+'%':''}</span>`;b.disabled=dxTurnLock(x)>=0||m.pp<=0||dxUnavailable(x,m)||forced!==null||busy||(cpuMode&&phase===1);bindMovePress(b,m,i);const slot=document.createElement('div');slot.className='move-slot';slot.append(b);const info=document.createElement('button');info.type='button';info.className='move-info-button';info.textContent='ⓘ';info.setAttribute('aria-label',m.name+'の説明を見る');info.title=m.name+'の説明';info.onclick=()=>showMoveInfo(m);slot.append(info);$('moves').append(slot)});if(dxFallback(x)&&forced===null&&!busy&&!(cpuMode&&phase===1)){
+ const fallback=dxFallback(x);
+ const wait=document.createElement('button');wait.className='btn secondary';wait.textContent=fallback==='wait'?'このターンの行動を見送る':'わるあがき（反動あり）';
+ wait.onclick=()=>selectCommand({kind:fallback});$('moves').append(wait);
 }
 $('switches').innerHTML='';teams[me].forEach((p,i)=>{let b=document.createElement('button');b.innerHTML=`<img src="${img(p.id)}"><br><small>${p.name}<br>HP ${p.hp}/${p.maxHp}</small>`;b.disabled=dxTurnLock(x)>=0||dxSwitchBlocked(x,current(opp))||p.hp<=0||i===active[me]||(cpuMode&&phase===1);b.onclick=()=>selectCommand({kind:'switch',index:i});$('switches').append(b)});renderSpecial();renderItemAction();$('actionTitle').textContent=forced!==null?'倒れたポケモンの代わりを選んでね':'技を選ぶか、ポケモンを交代しよう'}
 function renderItemAction(){
@@ -1858,19 +2231,34 @@ function playCry(mon){if(!$('soundOn').checked||!mon||isDaiki(mon.id))return;try
 function showVictory(winner){if(storyMode&&winner===0&&!adminMode)storyClear();const storyWon=storyMode&&winner===0&&!adminMode;show(storyWon?'🏅 '+storyOpponent.gym+'クリア！':`🏆 ${player(winner)} の勝ち！`,storyWon?storyOpponent.name+'に勝った！ おめでとう！ クリア記録を保存したよ。':(3-(winner===0&&storyMode?storyRosterStart(storyOpponent):0))+'匹を倒した！ おめでとう！',storyMode?(adminMode?'管理者モードへ':'ストーリーへ'):'タイトルへ',()=>{if(storyMode){showStory();if(!adminMode)renderHomeTeam()}else location.reload()});const h=$('overlayTitle');h.classList.add('victory-title');if(storyWon&&!adminMode&&GYM_BADGE_REGIONS.has(storyOpponent.region)&&storyOpponent.rank>=0){const region=storyOpponent.region;const roundIndex=region==='galar'?ROUNDS.galar.findIndex(round=>round.includes(storyOpponent.rank)):storyOpponent.rank;const idx=roundIndex;const roundComplete=region!=='galar'||(idx>=0&&ROUNDS.galar[idx].every(j=>storyProgress()[REGION_TRAINERS.galar[j].id]));if(idx>=0&&idx<rewardNames(region).length&&roundComplete){const badge=document.createElement('div');badge.className='badge-win';badge.innerHTML=badgeSvg(region,idx)+'<strong>'+rewardNames(region)[idx]+(GYM_BADGE_REGIONS.has(region)?'バッジ':'クリアメダル')+'をゲット！</strong>';const txt=$('overlayText');txt.after(badge);$('overlayButton').addEventListener('click',()=>badge.remove(),{once:true})}}const d=$('overlayText');const mons=document.createElement('div');mons.className='victory-mons';for(const mon of teams[winner].slice(storyMode&&winner===1?storyRosterStart(storyOpponent):0)){const pic=document.createElement('img');pic.src=mon.formSprite||img(mon.id);pic.alt=mon.name;mons.append(pic)}d.after(mons);$('overlayButton').addEventListener('click',()=>mons.remove(),{once:true})}
 function showForcedSwitch(){let p=forced;if(cpuMode&&p===1){phase=1;render();setTimeout(cpuForcedSwitch,450);return}let box=$('forcedChoices');box.innerHTML='';teams[p].forEach((mon,i)=>{if(mon.hp<=0||i===active[p])return;let b=document.createElement('button');let pic=document.createElement('img');pic.src=img(mon.id);pic.alt=mon.name;b.append(pic);let name=document.createElement('span');name.textContent=mon.name;b.append(name);let hp=document.createElement('small');hp.textContent=`HP ${mon.hp} / ${mon.maxHp}`;b.append(hp);b.onclick=()=>{$('overlay').classList.remove('visible');box.hidden=true;selectCommand({kind:'switch',index:i})};box.append(b)});$('overlayTitle').textContent=`${player(p)}！`; $('overlayText').textContent='次に出すポケモンをタップしてね！';$('overlayButton').hidden=true;box.hidden=false;$('overlay').classList.add('visible')}
 function scrollToBattle(){const target=$('arenaScene');if(!target)return;const top=target.getBoundingClientRect().top+window.scrollY-12;window.scrollTo({top:Math.max(0,top),behavior:'smooth'})}
-function selectCommand(cmd){if(busy||finished)return;let p=phase;if(forced!==null){if(cmd.kind!=='switch')return;dxLeave(current(p),current(1-p));active[p]=cmd.index;note(`${player(p)}は${current(p).name}を出した！`);applyStoryAceGimmick();render();showSendout(current(p));if(dxEntryHazards(p)){note(current(p).name+'は倒れた！');if(!alive(p)){finished=true;wins[1-p]++;saveWinnerTeam(1-p);if(!cpuMode)localStorage.setItem(WINSKEY,JSON.stringify(wins));showVictory(1-p);return}showForcedSwitch();return}forced=null;commands=[null,null];const other=1-p;if(current(other).hp<=0&&alive(other)){forced=other;phase=other;render();showForcedSwitch();return}round++;promptPlayer(0);return}if(cmd.kind==='switch'&&dxSwitchBlocked(current(p),current(1-p)))return;if(cmd.kind==='move'&&current(p).moves[cmd.index]?.slug===GOSA_MOVE.slug&&!cmd.gosaTarget)return;if(cmd.kind==='wait'&&!dxMayWait(current(p)))return;if(cmd.kind==='move'&&dxConsecutiveBlocked(current(p),current(p).moves[cmd.index]))return;const locked=dxTurnLock(current(p));if(locked>=0&&(cmd.kind!=='move'||cmd.index!==locked))return;if(cmd.kind==='potion'&&(usedPotion[p]||!teams[p][cmd.index]||teams[p][cmd.index].hp<=0))return;commands[p]=cmd;if(cmd.kind==='move')scrollToBattle();if(p===0){promptPlayer(1)}else resolve()}
-function factor(moveType,def,slug){if(slug===MAGMA_AXE)return def.gmax>0?0:1;if(slug===STEAM_BURST)return factor('fire',def)*factor('water',def);if(def.roosting||def.burnedUp)def={...def,types:dxEffectiveTypes(def)};if(dxMoveRule(slug).fixedLevel||FIXED_DAMAGE_MOVES[slug]?.kind==='level')return def.types.some(t=>effectiveness[moveType]?.[t]===0)?0:1;if(slug==='light-of-ruin-zygarde'&&def.types.includes('fairy'))return def.types.filter(t=>t!=='fairy').reduce((v,t)=>v*(effectiveness[moveType]?.[t]??1),1);if(slug==='thousand-arrows')return def.types.filter(t=>t!=='flying').reduce((v,t)=>v*(effectiveness[moveType]?.[t]??1),1);return def.types.reduce((v,t)=>v*(effectiveness[moveType]?.[t]??1),1)}function speed(p){let x=current(p);return x.stats[5]*stageFactor(x.stages?.[4]||0)*(x.status==='paralysis'?.5:1)}function note(t){let div=document.createElement('div');div.textContent=t;$('log').append(div);$('log').scrollTop=$('log').scrollHeight}
+function selectCommand(cmd){if(busy||finished)return;let p=phase;if(cmd.kind==='switch'&&(!teams[p][cmd.index]||teams[p][cmd.index].hp<=0||cmd.index===active[p]))return;if(forced!==null){if(cmd.kind!=='switch')return;dxLeave(current(p),current(1-p));active[p]=cmd.index;note(`${player(p)}は${current(p).name}を出した！`);applyStoryAceGimmick();render();showSendout(current(p));if(dxEntryHazards(p)){current(p).faintedRound=round;note(current(p).name+'は倒れた！');if(!alive(p)){finished=true;wins[1-p]++;saveWinnerTeam(1-p);if(!cpuMode)localStorage.setItem(WINSKEY,JSON.stringify(wins));showVictory(1-p);return}showForcedSwitch();return}forced=null;commands=[null,null];const other=1-p;if(current(other).hp<=0&&alive(other)){forced=other;phase=other;render();showForcedSwitch();return}round++;promptPlayer(0);return}if(cmd.kind==='switch'&&dxSwitchBlocked(current(p),current(1-p)))return;if(cmd.kind==='move'&&dxTurnLock(current(p))<0&&current(p).moves[cmd.index]?.slug===GOSA_MOVE.slug&&!cmd.gosaTarget)return;if(cmd.kind==='wait'&&!dxMayWait(current(p)))return;
+ if(cmd.kind==='struggle'&&dxFallback(current(p))!=='struggle'&&!(p===1&&cpuMode))return;
+ if(cmd.kind==='move'&&dxTurnLock(current(p))<0){
+  const m=current(p).moves[cmd.index];if(!m||m.pp<=0||dxUnavailable(current(p),m))return;
+ }
+ const locked=dxTurnLock(current(p));if(locked>=0&&(cmd.kind!=='move'||cmd.index!==locked))return;if(cmd.kind==='potion'&&(usedPotion[p]||!teams[p][cmd.index]||teams[p][cmd.index].hp<=0))return;commands[p]=cmd;if(cmd.kind==='move')scrollToBattle();if(p===0){promptPlayer(1)}else resolve()}
+function factor(moveType,def,slug){
+ if(slug==='struggle')return 1;
+ if(slug==='freeze-dry')return dxEffectiveTypes(def).reduce((v,t)=>v*(t==='water'?2:effectiveness.ice[t]??1),1);
+ if(slug==='flying-press')return factor('fighting',def)*factor('flying',def);
+ if(OHKO_MOVES.has(slug))return def.gmax>0||slug==='sheer-cold'&&dxEffectiveTypes(def).includes('ice')||!factor(moveType,def)?0:1;
+ if(slug===MAGMA_AXE)return def.gmax>0?0:1;if(slug===STEAM_BURST)return factor('fire',def)*factor('water',def);if(def.roosting||def.burnedUp)def={...def,types:dxEffectiveTypes(def)};if(dxMoveRule(slug).fixedLevel||FIXED_DAMAGE_MOVES[slug]?.kind==='level')return def.types.some(t=>effectiveness[moveType]?.[t]===0)?0:1;if(slug==='light-of-ruin-zygarde'&&def.types.includes('fairy'))return def.types.filter(t=>t!=='fairy').reduce((v,t)=>v*(effectiveness[moveType]?.[t]??1),1);if(slug==='thousand-arrows'||moveType==='ground'&&def.grounded)return def.types.filter(t=>t!=='flying').reduce((v,t)=>v*(effectiveness[moveType]?.[t]??1),1);return def.types.reduce((v,t)=>v*(effectiveness[moveType]?.[t]??1),1)}function speed(p){return dxSpeed(current(p))}function note(t){let div=document.createElement('div');div.textContent=t;$('log').append(div);$('log').scrollTop=$('log').scrollHeight}
 const pause=ms=>new Promise(r=>setTimeout(r,$('fastMode').checked?Math.min(120,ms):ms));
 function say(t){note(t);$('battlefeed').textContent=t}
 async function animateMove(p,m,damage,eff){let attacker=p===phase?'ally':'enemy',target=p===phase?'enemy':'ally';// field order depends on phase
 let a=$(attacker),b=$(target);a.classList.add('attack');await pause(360);a.classList.remove('attack');let fx=$('effect');fx.className='effect active '+(fx.classList.contains(m.type)?m.type:(['fire','water','electric','grass','psychic','ice'].includes(m.type)?m.type:'other'));b.classList.add('hit');if(eff>1){$('arenaScene').classList.add('flash-super');setTimeout(()=>$('arenaScene').classList.remove('flash-super'),600)}await pause(500);fx.className='effect';b.classList.remove('hit')}
-async function resolve(){if(busy)return;busy=true;for(let p=0;p<2;p++){const index=dxTurnLock(current(p));if(index>=0)commands[p]={kind:'move',index}}let order=[0,1].sort((a,b)=>{let ca=commands[a],cb=commands[b];let pa=dxActionPriority(a,ca),pb=dxActionPriority(b,cb);return pb-pa||speed(b)-speed(a)||(Math.random()<.5?-1:1)});for(const team of teams)for(const mon of team){mon.protect=false;mon.flinched=false;mon.roosting=false}phase=0;for(let p=0;p<2;p++){if(commands[p]?.kind==='move'&&current(p)?.hp>0)activateSpecial(p)}render();$('moves').querySelectorAll('.movebtn').forEach(b=>b.disabled=true);$('switches').querySelectorAll('button').forEach(b=>b.disabled=true);
-const acted=new Set(), moveActed=new Set(), damagingSource=new Map();
+async function resolve(){if(busy)return;busy=true;for(let p=0;p<2;p++){const index=dxTurnLock(current(p));if(index>=0)commands[p]={kind:'move',index}}let order=[0,1].sort((a,b)=>{let ca=commands[a],cb=commands[b];let pa=dxActionPriority(a,ca),pb=dxActionPriority(b,cb);return pb-pa||speed(b)-speed(a)||(Math.random()<.5?-1:1)});for(const team of teams)for(const mon of team){mon.protect=false;mon.spikyShield=false;mon.flinched=false;mon.roosting=false}phase=0;for(let p=0;p<2;p++){if(commands[p]?.kind==='move'&&current(p)?.hp>0)activateSpecial(p)}render();$('moves').querySelectorAll('.movebtn').forEach(b=>b.disabled=true);$('switches').querySelectorAll('button').forEach(b=>b.disabled=true);
+// Commands belong to the original combatant, never a forced replacement.
+const actors=active.map((_,p)=>current(p)),acted=new Set(),damagingSource=new Map();
+const hpBefore=new Map(teams.flat().map(mon=>[mon,mon.hp]));
 let lastCrossHit=null;
-for(let p of order){if(finished)break;acted.add(p);let c=commands[p],x=current(p);if(x.hp<=0)continue;
- if(c.kind==='move')moveActed.add(x);
+for(let p of order){
+ if(finished||current(0).hp<=0||current(1).hp<=0)break;
+ let c=commands[p],x=current(p);if(x!==actors[p])continue;
+ acted.add(p);
  const firstActiveTurn=!x.activeTurnUsed;
- x.activeTurnUsed=true;
+ x.activeTurnUsed=true;dxObserveHp(x);
+ if(dxCommandMove(x,c)?.slug!=='fury-cutter')x.furyChain=0;
  if(c.kind==='wait'){x.lastRestrictedMove=null;x.protectChain=0;say(x.name+'は ようすを みている！');continue}
  if(c.kind==='potion'){x.protectChain=0;
  const target=teams[p][c.index];if(usedPotion[p]||!target||target.hp<=0)continue;
@@ -1878,20 +2266,19 @@ for(let p of order){if(finished)break;acted.add(p);let c=commands[p],x=current(p
  const healed=target.maxHp-target.hp;target.hp=target.maxHp;target.status=null;target.sleepTurns=0;target.toxicTurns=0;
  say(`${player(p)}は ${target.name}に かいふくのくすりを使った！ HPを${healed}回復し、状態異常も治った！`);
  render();await pause(850);continue;
-}if(c.kind==='switch'){if(dxSwitchBlocked(x,current(1-p))){say(x.name+'は とじこめられて こうたいできない！');continue}x.protectChain=0;pendingSpecial[p]=null;dxLeave(current(p),current(1-p));active[p]=c.index;say(`${player(p)}は${current(p).name}に交代！`);applyStoryAceGimmick();render();showSendout(current(p));if(dxEntryHazards(p)){say(current(p).name+'は倒れた！');if(!alive(p)){finished=true;busy=false;wins[1-p]++;saveWinnerTeam(1-p);if(!cpuMode)localStorage.setItem(WINSKEY,JSON.stringify(wins));showVictory(1-p);return}forced=p;phase=p;busy=false;showForcedSwitch();return}render();await pause(700);continue}activateSpecial(p);x=current(p);if(x.rechargeIndex!=null){
+}if(c.kind==='switch'){if(dxSwitchBlocked(x,current(1-p))){say(x.name+'は とじこめられて こうたいできない！');continue}x.protectChain=0;pendingSpecial[p]=null;dxLeave(current(p),current(1-p));active[p]=c.index;say(`${player(p)}は${current(p).name}に交代！`);applyStoryAceGimmick();render();showSendout(current(p));if(dxEntryHazards(p)){say(current(p).name+'は倒れた！');break}render();await pause(700);continue}activateSpecial(p);x=current(p);if(x.rechargeIndex!=null){
   x.rechargeIndex=null;x.protectChain=0;say(x.name+'は 反動で 動けない！');await pause(450);continue;
  }
- const selected=x.moves[c.index],charging=x.chargeIndex===c.index;
+ const selected=dxCommandMove(x,c),charging=x.chargeIndex!=null&&x.chargeIndex===c.index;
  if(charging){x.chargeIndex=null;x.semiPhase=null;}
  let m=selected&&dxSpecializedMove(selected,x,current(1-p),p);
+ if(m?.slug==='fury-cutter')x.furyChain=0;
  const petal=dxRampage(m?.slug),continuing=petal&&rampageMoveIndex(x)>=0;
  const rolling=!!x.rolling,rollingCount=x.rolling?.count||0;
  x.rolling=null; // only a landed hit restores rolling lock below
  const advanced=dxAdvanced(m?.slug);
  if(!m||(!continuing&&!rolling&&!charging&&selected.pp<=0))continue;
  if(dxConsecutiveBlocked(x,m)){say(m.name+'は れんぞくで だせない！');continue}
- // Preserve the old PP behavior for other moves; the dancing move spends one PP on its first action only.
- if(!petal&&!rolling&&!charging)selected.pp--;
  if(!dxProtect(m.slug))x.protectChain=0;
  if(x.flinched){say(`${x.name}は ひるんで うごけない！`);if(petal)cancelPetalDance(x);continue}
  if(x.status==='sleep'){x.sleepTurns=(x.sleepTurns||1)-1;if(x.sleepTurns<=0){x.status=null;say(`${x.name}は 目をさました！`)}else{say(`${x.name}は ねむっている！`);if(petal)cancelPetalDance(x);continue}}
@@ -1905,14 +2292,19 @@ for(let p of order){if(finished)break;acted.add(p);let c=commands[p],x=current(p
    say(`${x.name}は わけもわからず 自分を攻撃！ ${selfDamage}ダメージ！`);
   }
   if(x.confusionTurns===0)say(`${x.name}は こんらんがとけた！`);
-  if(selfHit){if(petal)cancelPetalDance(x);render();await pause(500);if(x.hp<=0){await finishConfusionKO(p,x);return}continue}
+  if(selfHit){if(petal)cancelPetalDance(x);render();await pause(500);if(x.hp<=0){say(x.name+'は倒れた！');break}continue}
  }
  x.lastRestrictedMove=dxFix(m.slug).noConsecutive?m.slug:null;
- if(petal&&!continuing)selected.pp--;
+ if(dxSoundBlocked(x,m)){say(x.name+'は じごくづきで 音技が つかえない！');continue}
+ if(!continuing&&!rolling&&!charging)selected.pp--;
+ (x.usedSinceEntry??=new Set()).add(m.slug||m.name);
+ if(m.slug==='belch'&&!x.belchReady){say('まだ使えない！');continue}
+ if(m.slug==='focus-punch'&&damagingSource.has(x)){say(x.name+'は 攻撃を受けて 集中が きれた！');continue}
+ if(m.slug==='last-resort'&&!dxLastReady(x)){say('ほかの技を すべて使っていないので しっぱいした！');continue}
  if(dxFix(m.slug).firstTurn&&!firstActiveTurn){say(x.name+'の '+m.name+'！ しかし しっぱいした！');await pause(450);continue;}
  if(advanced.semi&&!charging){
   x.semiPhase=advanced.semi;x.chargeIndex=c.index;
-  say(x.name+({air:'は そらへ とびあがった！',ground:'は じめんに もぐった！',water:'は みずのなかに もぐった！',shadow:'は すがたを けした！'}[advanced.semi]));
+  say(x.name+({air:'は そらへ とびあがった！',ground:'は じめんに もぐった！',water:'は みずのなかに もぐった！',vanish:'は すがたを けした！'}[advanced.semi]));
   await pause(450);continue;
  }
  const charge=dxFix(m.slug);
@@ -1921,7 +2313,7 @@ for(let p of order){if(finished)break;acted.add(p);let c=commands[p],x=current(p
  if(charge.charge&&!charging&&(m.slug!=='solar-beam'||chargeWeather!=='sun')&&(!charge.skipInRain||chargeWeather!=='rain')){
   x.chargeIndex=c.index;
   if(charge.chargeDefense){say(x.name+'は くびを ひっこめた！');changeStages(x,[[1,charge.chargeDefense]])}
-  else say(x.name+(charge.chargeText||'は ひかりを あつめている！'));
+  else say(x.name+(charge.chargeText||(m.slug==='sky-attack'?'は はげしいオーラに つつまれた！':'は ひかりを あつめている！')));
   render();await pause(450);continue;
  }
  if(m.slug===GOSA_MOVE.slug){
@@ -1937,30 +2329,41 @@ for(let p of order){if(finished)break;acted.add(p);let c=commands[p],x=current(p
  if(pursuitIntercept){m={...m,power:m.power*2};say(y.name+'の こうたいを おいうちで ねらった！')}
  m={...m,power:SharedMoveEffects.conditionalPower(m.slug,m.power,{
   targetHp:y.hp,targetMaxHp:y.maxHp,targetStatus:y.status,userStatus:x.status,
-  targetActed:moveActed.has(y),targetDamagedUser:damagingSource.get(x)===y
+  targetActed:acted.has(1-p)&&actors[1-p]===y,targetDamagedUser:damagingSource.get(x)===y,
+  targetDamagedThisTurn:y.hp<hpBefore.get(y),allyFaintedLastTurn:dxAllyFainted(p,x)
  })};
  say(`${x.name}の ${m.name}！`);await pause(450);
 if(m.slug==='burn-up'&&!SharedMoveEffects.canBurnUp(dxEffectiveTypes(x))){
  say('ほのおタイプではないので しっぱいした！');await pause(450);continue;
 }
 if(dxMoveRule(m.slug).suckerPunch&&!dxAttackIntent(1-p,acted)){say('しかし しっぱいした！');await pause(450);continue}
+if(!dxCanSync(x,y,m)){say('同じタイプが ないので しっぱいした！');continue}
+if(Object.hasOwn(DX_SCREENS,m.slug)){dxCastScreen(p,m);render();await pause(450);continue}
 if(advanced.delayed){
  if(!dxScheduleFuture(1-p,x,m))say('しかし しっぱいした！');
  await pause(450);continue;
 }
 if(dxProtect(m.slug)){
- const chance=SharedMoveEffects.protectChance(x.protectChain);x.protectChain++;x.protect=Math.random()<chance;
+ const chance=SharedMoveEffects.protectChance(x.protectChain);x.protectChain++;x.protect=Math.random()<chance;x.spikyShield=x.protect&&m.slug==='spiky-shield';
  say(x.protect?`${x.name}は まもりの体勢に入った！`:`${x.name}の まもるは失敗した！`);render();await pause(450);continue;
 }
 if(dxRecover(m.slug)){const amount=Math.min(x.maxHp-x.hp,Math.max(1,Math.floor(x.maxHp*(SharedMoveEffects.healingFraction(m.slug,weather)??dxRecover(m.slug)))));x.hp+=amount;if(dxFix(m.slug).roost&&amount>0)x.roosting=true;say(amount?`${x.name}の HPが ${amount} 回復した！`:`${x.name}の HPは満タンだ！`);render();await pause(450);continue}
 if(m.slug==='dark-void'&&x.id!==491){say('ダークライにしか つかえない！');await pause(450);continue}
 if(dxMoveRule(m.slug).requiresSleep&&y.status!=='sleep'){say('相手がねむっていないので しっぱいした！');await pause(500);continue}
-if(y.protect&&m.slug!=='shadow-force'&&!dxSelfStatus(m)){say(`${y.name}は 攻撃をまもった！`);if(petal)cancelPetalDance(x);await pause(500);continue}
-const semi=dxSelfStatus(m)?1:(y.semiPhase==='shadow'?0:SharedMoveEffects.semiMultiplier(m.slug,y.semiPhase));
-if(semi===0){say(y.name+'には とどかない！');if(petal)cancelPetalDance(x);await pause(450);continue}
+const bypass=advanced.breakProtect||['feint','hyper-drill','mighty-cleave'].includes(m.slug);
+if(y.protect&&!bypass&&!dxSelfStatus(m)){
+ say(y.name+'は 攻撃をまもった！');
+ if(y.spikyShield&&DX_CONTACT_MOVES.has(m.slug)){
+  const loss=Math.min(x.hp,Math.max(1,Math.floor(x.maxHp/8)));
+  x.hp-=loss;say(x.name+'は トゲで '+loss+'ダメージ！');
+ }
+ dxMiss(x,m);await pause(500);continue;
+}
+const semi=dxSelfStatus(m)?1:SharedMoveEffects.semiMultiplier(m.slug,y.semiPhase);
+if(semi===0){say(y.name+'には とどかない！');dxMiss(x,m);await pause(450);continue}
 const poisonToxic=dxFix(m.slug).poisonNeverMiss&&dxEffectiveTypes(x).includes('poison');
 if(m.category==='status'&&SharedMoveEffects.incomingImmunity(m.slug,dxEffectiveTypes(y))){say('こうかが ないようだ……');await pause(450);continue}
-if(!pursuitIntercept&&!dxAlwaysHit(m)&&!dxSelfStatus(m)&&!poisonToxic&&!OHKO_MOVES.has(m.slug)&&Math.random()*100>=dxHitChance(x,y,m)){say(`${x.name}の攻撃は外れた！`);if(petal)cancelPetalDance(x);await pause(650);continue}if(m.slug==='shadow-force'&&y.protect){y.protect=false;say(y.name+'の まもりを うちやぶった！')}
+if(!pursuitIntercept&&!dxAlwaysHit(m)&&!dxSelfStatus(m)&&!poisonToxic&&!OHKO_MOVES.has(m.slug)&&Math.random()*100>=dxHitChance(x,y,m)){say(`${x.name}の攻撃は外れた！`);dxMiss(x,m);await pause(650);continue}
 if(m.category==='status'){
  if(dxMoveRule(m.slug).leechSeed){
   if(!SharedMoveEffects.canLeechSeed(dxEffectiveTypes(y),y.leechSeeded))say('しかし しっぱいした！');
@@ -1974,30 +2377,49 @@ if(m.category==='status'){
  render();await pause(500);continue;
 }if(m.slug===MAGMA_AXE||OHKO_MOVES.has(m.slug)){const magmaAxe=m.slug===MAGMA_AXE;
 const immune=y.gmax>0||(!magmaAxe&&(factor(m.type,y)===0||(m.slug==='sheer-cold'&&dxEffectiveTypes(y).includes('ice'))));
-if(immune||(!magmaAxe&&!oneHitKO(m,x,y))){say(immune?'こうかが ないようだ……':'しかし こうげきは はずれた！');await pause(500);continue}y.hp=0;say(`${m.name}が 命中！ ${y.name}は 一撃で倒れた！`);gosaRevert(x,true);render();await pause(500);dxProcessInterruptedRound(1-p);return}let eff=factor(m.type,y,m.slug);
+if(immune||(!magmaAxe&&!oneHitKO(m,x,y))){say(immune?'こうかが ないようだ……':'しかし こうげきは はずれた！');await pause(500);continue}dxOnContact(x,y,m,1-p,acted);y.hp=0;say(`${m.name}が 命中！ ${y.name}は 一撃で倒れた！`);gosaRevert(x,true);render();await pause(500);break}
+let eff=factor(m.type,y,m.slug);
+if(!eff){say('こうかが ないようだ……');dxMiss(x,m);await pause(450);continue}
+if((advanced.breakProtect||m.slug==='feint')&&y.protect){y.protect=false;say(y.name+'の まもりを うちやぶった！')}
+if(DX_BREAKERS.has(m.slug))dxBreakScreens(1-p);
+if(m.slug==='magnitude'){
+ const roll=Math.random()*100,i=[5,15,35,65,85,95,100].findIndex(v=>roll<v);
+ m.power=[10,30,50,70,90,110,150][i];say('マグニチュード'+(i+4)+'！');
+}
+if(m.slug==='present'){
+ const roll=Math.random();
+ if(roll<.2){
+  const heal=Math.min(y.maxHp-y.hp,Math.max(1,Math.floor(y.maxHp/4)));y.hp+=heal;
+  say(y.name+'の HPが '+heal+' 回復した！');render();await pause(450);continue;
+ }
+ m.power=roll<.6?40:roll<.9?80:120;
+}
 const bonusPower=dxSuperEffectiveSignaturePower(m,eff);
 if(bonusPower!==m.power){m={...m,power:bonusPower};say(m.name+'は こうかばつぐんで さらに いりょくが あがった！');}
-const alwaysCrit=m.slug===STEAM_BURST||!!dxFix(m.slug).alwaysCrit,physical=m.category==='physical';
-const attackStage=x.stages?.[physical?0:2]||0,usesDefense=physical||m.slug==='psystrike',defenseStage=y.stages?.[usesDefense?1:3]||0;
-const atk=x.stats[physical?1:3]*(m.slug==='light-of-ruin-zygarde'?1:stageFactor(alwaysCrit?Math.max(0,attackStage):attackStage))*(x.status==='burn'&&physical&&!SharedMoveEffects.ignoresBurn(m.slug)?.5:1);
-const def=Math.max(1,y.stats[usesDefense?2:4]*(['light-of-ruin-zygarde','darkest-lariat'].includes(m.slug)?1:stageFactor(alwaysCrit?Math.min(0,defenseStage):defenseStage))*stadiumDefenseMultiplier(y,usesDefense&&!physical?{...m,category:'physical'}:m));
-let crit=(alwaysCrit||Math.random()<critChance(m))?1.5:1;let fixed=specialDamage(m,x,y);let dmg=eff===0?0:fixed!==null?fixed:Math.max(1,Math.floor(SharedMoveEffects.damageBase(x.level||50,m.power,atk,def)*storyStab(x,m.type)*eff*stadiumDamageMultiplier(m)*crit*(.85+Math.random()*.15)));if(fixed!==null)crit=1;if(crit>1){$('arenaScene').classList.add('flash-crit');setTimeout(()=>$('arenaScene').classList.remove('flash-crit'),550)}
-let hitCount=1,hitNote='';const perHit=SharedMoveEffects.perHitRule(m.slug),multi=perHit||MULTI_HIT_MOVES[m.slug];
-if(multi&&eff>0&&fixed===null){const planned=perHit?.hits??multiHitCount(multi);let sum=0;hitCount=0;for(let hit=0;hit<planned;hit++){
+const fixed=specialDamage(m,x,y),perHit=SharedMoveEffects.perHitRule(m.slug),multi=perHit||MULTI_HIT_MOVES[m.slug];
+const planned=multi?(perHit?.hits??multiHitCount(multi)):1;
+let dmg=0,crit=1,hitCount=0;
+for(let hit=0;hit<planned;hit++){
  if(hit>0&&(perHit||multi.kind==='ramp'||multi.kind==='population')&&Math.random()*100>=dxHitChance(x,y,m))break;
- const powerMultiplier=(perHit?perHit.ramp:multi.kind==='ramp')?hit+1:1;
- const one=Math.max(1,Math.floor(SharedMoveEffects.damageBase(x.level||50,m.power*powerMultiplier,atk,def)*storyStab(x,m.type)*eff*stadiumDamageMultiplier(m)*(Math.random()<critChance(m)?1.5:1)*(.85+Math.random()*.15)));
- sum+=Math.min(one,Math.max(0,y.hp-sum));hitCount++;if(sum>=y.hp)break;
- }dmg=sum;crit=1;hitNote=` ${hitCount}回あたった！`;
+ const power=m.power*((perHit?perHit.ramp:multi?.kind==='ramp')?hit+1:1);
+ const critical=fixed===null&&(m.slug===STEAM_BURST||dxFix(m.slug).alwaysCrit||Math.random()<critChance(m));
+ if(critical)crit=1.5;
+ dmg+=fixed??dxHitDamage(x,y,{...m,power},1-p,eff,critical,.85+Math.random()*.15);
+ hitCount++;
+ if(dmg*semi*dxAntiDynamaxDamage(m,y)>=y.hp)break;
 }
+const hitNote=multi?' '+hitCount+'回あたった！':'';
+if(crit>1){$('arenaScene').classList.add('flash-crit');setTimeout(()=>$('arenaScene').classList.remove('flash-crit'),550)}
 dmg=SharedMoveEffects.conserveHp(m.slug,dmg*semi*dxAntiDynamaxDamage(m,y),y.hp);
 await animateMove(p,m,dmg,eff);
 const actualDamage=Math.min(y.hp,dmg);
 y.hp=Math.max(0,y.hp-dmg);
 if(eff>0&&(actualDamage>0||m.slug==='false-swipe'))dxCountRageHits(y,hitCount);
 if(eff>0&&actualDamage>0&&dxFix(m.slug).recharge)x.rechargeIndex=c.index;
-if(m.slug==='final-gambit'&&eff>0)x.hp=0;
+if(dxSelfKO(m))x.hp=0;
 if(eff>0&&actualDamage>0){
+ dxOnContact(x,y,m,1-p,acted);
+ dxOnHit(p,x,y,m);
  if(m.slug==='ceaseless-edge')dxAddSpikes(1-p);
  if(m.slug==='burn-up'){
   if(!x.terastallized){x.burnedUp=true;say(x.name+'は ほのおタイプでは なくなった！')}
@@ -2017,8 +2439,8 @@ if(eff>0&&actualDamage>0){
  if(advanced.trap&&y.hp>0&&!y.binding){y.binding={source:x,name:m.name,turns:SharedMoveEffects.trapTurns()};say(y.name+'は '+m.name+'に とじこめられた！')}
  if(advanced.rolling&&rollingCount<4)x.rolling={index:c.index,count:rollingCount+1};
  dxApplyStages(x,y,m);
- const flinch=(dxMoveRule(m.slug).flinch??(FLINCH_MOVES[m.slug]||0)*100)/100;
- if(y.hp>0&&flinch>0&&Math.random()<flinch)y.flinched=true;
+ const flinch=dxFlinchChance(m)/100;
+ if(y.hp>0&&!acted.has(1-p)&&flinch>0&&Math.random()<flinch)y.flinched=true;
  const extra=SharedMoveEffects.secondaryKind(m.slug);
  if(y.hp>0&&extra&&Math.random()<extra.chance){
   if(extra.kind==='confusion')confuse(y);
@@ -2047,25 +2469,18 @@ if(recoil>0){
 if(y.hp===0||x.hp===0){
  if(y.hp===0){say(`${y.name}は倒れた！`);if(actualDamage>0&&gosaRevert(x,true))render();$(p===phase?'enemy':'ally').classList.add('fainted');await pause(400)}
  if(x.hp===0){say(`${x.name}は倒れた！`);await pause(400)}
- dxResolveFuture();
- const pAlive=alive(p),qAlive=alive(1-p);
- if(!pAlive||!qAlive){
-  finished=true;busy=false;
-  if(!pAlive&&!qAlive){show('🤝 引き分け！','両チームのポケモンがすべて倒れた！','タイトルへ',()=>location.reload());return}
-  const winner=pAlive?p:1-p;wins[winner]++;saveWinnerTeam(winner);
-  try{localStorage.setItem(WINSKEY,JSON.stringify(wins))}catch(e){}
-  showVictory(winner);return;
- }
- // If recoil knocks out the attacker too, both sides must choose replacements.
- // The forced-switch handler checks the other side after the first replacement.
- forced=y.hp===0?1-p:p;
- commands=[null,null];phase=forced;busy=false;render();showForcedSwitch();return;
+ break;
 }
+if(actualDamage>0&&['dragon-tail','circle-throw'].includes(m.slug))dxForceOut(1-p);
+if(actualDamage>0&&DX_PIVOTS.has(m.slug))await dxPivot(p,x,y);
 }
 
+// Resolve turn-end effects exactly once, including KO turns, before replacements.
 dxResolveFuture();
 const aliveAtTurnEnd=[current(0).hp>0,current(1).hp>0];
-afterTurnStatus();stadiumTurnEnd();dxEndSeeds();dxTraps();tickGmax();
+afterTurnStatus();stadiumTurnEnd();dxEndSeeds();dxTraps();tickGmax();dxExpireScreens();
+for(const [mon,hp] of hpBefore)if(hp>0&&mon.hp<=0)mon.faintedRound=round;
+for(const p of [0,1]){dxObserveHp(current(p));current(p).roosting=false;current(p).protect=false}
 for(const p of [0,1])if(aliveAtTurnEnd[p]&&current(p).hp<=0)say(current(p).name+'は倒れた！');
 const living=[alive(0),alive(1)];
 commands=[null,null];busy=false;
@@ -2136,10 +2551,10 @@ function dxEntryHazards(p){
  x.hp=Math.max(0,x.hp-damage);say('まきびし！ '+x.name+'に '+damage+'ダメージ！');
  return x.hp===0;
 }
-function entryRocks(p){if(stadium!=='cave')return false;let x=current(p);if(!x||x.hp<=0)return false;let d=Math.max(1,Math.floor(x.maxHp*factor('rock',x)/8));x.hp=Math.max(0,x.hp-d);say('🪨 ステルスロック！ '+x.name+'に '+d+'ダメージ！');return x.hp===0}
+function entryRocks(p){if(dxRocksCleared[p]||stadium!=='cave')return false;let x=current(p);if(!x||x.hp<=0)return false;let d=Math.max(1,Math.floor(x.maxHp*factor('rock',x)/8));x.hp=Math.max(0,x.hp-d);say('🪨 ステルスロック！ '+x.name+'に '+d+'ダメージ！');return x.hp===0}
 function stadiumDamageMultiplier(m){if(m.slug===STEAM_BURST)return 1;if(weather==='sea')return m.type==='water'?1.5:m.type==='fire'?.5:1;if(weather==='volcano')return m.type==='fire'?1.5:m.type==='water'?.5:1;return 1}
 function stadiumDefenseMultiplier(y,m){if(weather==='desert'&&m.category==='special'&&dxEffectiveTypes(y).includes('rock'))return 1.5;if(weather==='snow'&&m.category==='physical'&&dxEffectiveTypes(y).includes('ice'))return 1.5;return 1}
-function stadiumAccuracy(m){return weather==='fog'?m.accuracy*.8:m.accuracy}
+function stadiumAccuracy(m){return (m.accuracy??100)*(weather==='fog'?.8:1)}
 
 /* v4.9.0: Firebase story progress sync; other settings remain device-local. */
 const PB_FIREBASE_CONFIG={
